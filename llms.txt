@@ -1,37 +1,63 @@
 # Tova Translate
 
-> Tova Translate is a free iOS and Android camera-and-voice translation app for travellers across Asia, MENA and Europe. Point your camera at a sign, menu or contract and read it in your own language with per-character pronunciation — pinyin over Chinese, romaji over Japanese, Revised Romanization over Korean, Jyutping over Cantonese — across 118 languages. It works offline in China with no VPN. Free to download, including offline phrase packs; Pro adds Boardroom 3-way speech, document and PDF OCR, menu explanations with allergens, Common Replies, unlimited keyboard translations, an Apple Watch app and a medical/legal glossary, with no ads. A 7-day Travel Pass ($5.99, paid once) gives Pro for one week.
+> Tova Translate is a free iOS and Android translation app for travellers, built first for getting around mainland China. Point the camera at a sign, menu or contract and read it in your own language with the pronunciation above each character — Hanyu Pinyin over Mandarin, Jyutping over Cantonese, romaji over Japanese, Revised Romanization over Korean — in 118 languages. It also translates two-way conversations, translates what you type inside WeChat and other apps (Tova Keyboard), and translates other apps on your screen while you use them (screen translate). Tova's servers are reachable from mainland China without a VPN, and translation falls back to the phone when there is no connection.
 
 ## App
-- [Tova Translate on the App Store](https://apps.apple.com/us/app/tova-translate/id6764455741): Download the free iOS app.
-- [Tova Translate on Google Play](https://play.google.com/store/apps/details?id=com.tovatranslate.app): Download the free Android app.
+- [Tova Translate on the App Store](https://apps.apple.com/us/app/tova-translate/id6764455741): Download the free iOS app (iPhone and iPad).
+- [Tova Translate on Google Play](https://play.google.com/store/apps/details?id=com.tovatranslate.app): Download the free Android app. Google Play is blocked in mainland China, so install it before you go.
+
+## What it does
+- Camera: reads signs, menus and documents in 11 scripts and shows the translation with the reading above each character. Handwriting, vertical text and multi-column pages are supported; Thai, Lao, Burmese, Khmer, Tamil, Bengali, Arabic and Hebrew are read when you tap the shutter.
+- Speak: two-way voice translation between two people. Boardroom (Pro) adds a third person and a third language.
+- Translate: type or paste text, 118 languages, with readings and Common Replies (Pro: the answers you are likely to hear back).
+- Explain this menu (Pro): what each dish usually is and which allergens to ask about. A guide, not a guarantee.
+- Offline: when there is no connection, translation runs on the phone (Apple Translation on iPhone, Google ML Kit on Android) for the languages you downloaded, and Chinese keeps its pinyin. 29 offline phrase packs and the CC-CEDICT Chinese dictionary are free downloads. Screen translate and Tova Keyboard need a connection.
 
 ## Outside the app
 - [Tova Keyboard](https://tovatranslate.app/keyboard/) (iPhone and Android): a keyboard for WhatsApp, Messages, WeChat and any other app. Type, tap Translate, check the reading (pinyin, romaji, Korean romanization or Jyutping) and the "Means:" back-translation, then tap Replace. It can also translate a copied incoming message, and has a Polite switch. Five translations a day are free; unlimited with Pro. Text is sent only when Translate is tapped.
-- Apple Watch app (Pro): dictate a phrase and read the translation on the wrist, or start a camera scan on the iPhone.
+- Screen translate (iPhone and Android): translates other apps while you use them, such as Meituan, Dianping or Taobao. On iPhone a small window floats over the app and shows the part of the screen under it, translated line by line; on Android a bubble lays the translation over each line. Reads Chinese, Japanese, Korean and English text. Only the recognised text is sent for translation, never a picture of the screen. Five minutes a day are free; unlimited with Pro. Start it in Settings → Translate any screen. Questions: https://tovatranslate.app/faq/#screen-translate
+- Apple Watch app (Pro): dictate a phrase and read the translation on the wrist, or open the camera on the iPhone.
 - Lock Screen and Control Center button (iOS 18 and later): opens Tova on the camera, Translate, Speak or Saved.
 - Siri and Shortcuts (iPhone): "Translate clipboard with Tova", "Scan with Tova".
 - How to set these up: https://tovatranslate.app/faq/#keyboard
 
+## Plans (US prices; the stores show local prices)
+- Free, with ads: all 118 languages, camera scanning with readings, two-way voice, offline translation and phrase packs, five saved phrases, five Tova Keyboard translations a day, five minutes of screen translate a day.
+- Pro, $8.99 a month or $54.99 a year: no ads; unlimited saved phrases, keyboard translations and screen translate; Common Replies; Explain this menu; Boardroom three-way conversations; document and PDF reading; DeepL, OpenAI and Baidu engines; Apple Watch app.
+- 7-Day Travel Pass, $5.99 paid once: everything in Pro for one week; it ends by itself.
+
 ## Free browser tools
-- [Pinyin converter](https://tovatranslate.app/tools/pinyin-converter/): Paste Chinese, get Hanyu Pinyin above each character. Handles polyphones at word level (银行 = yin hang, not yin xing) and works with simplified and traditional. Free, runs client-side.
+- [Pinyin converter](https://tovatranslate.app/tools/pinyin-converter/): Paste Chinese, get Hanyu Pinyin above each character. Handles polyphones at word level (银行 = yin hang, not yin xing) and works with simplified and traditional. Runs in the browser; text is sent to Tova's server only if you press Translate.
 - [Jyutping converter](https://tovatranslate.app/tools/jyutping-converter/): Paste Cantonese, get Jyutping with tone numbers above each character. Word-level readings (銀行 = ngan4 hong4) and colloquial Cantonese characters. Free, runs client-side.
 - [Free tools hub](https://tovatranslate.app/tools/): Romanization tools built from the engine inside Tova Translate.
-- Both tools are published in 14 languages at https://tovatranslate.app/<locale>/tools/ — locales: zh-cn, zh-tw, ja, ko, es, fr, de, it, pt, vi, th, id, tl. Each version is written for that language rather than machine-translated, and answers a question specific to it (Zhuyin vs pinyin for Taiwan, on'yomi vs pinyin for Japan, Sino-Vietnamese vs pinyin for Vietnam, Hokkien vs Mandarin for Indonesia and the Philippines).
+- Both tools are published in 14 languages at https://tovatranslate.app/<locale>/tools/ — locales: zh-cn, zh-tw, ja, ko, es, fr, de, it, pt, vi, th, id, tl. Each version answers a question specific to its language (Zhuyin vs pinyin for Taiwan, on'yomi vs pinyin for Japan, Sino-Vietnamese vs pinyin for Vietnam, Hokkien vs Mandarin for Indonesia and the Philippines).
+
+## Comparisons
+- [Best translator app for China](https://tovatranslate.app/translate/best-translator-app-for-china/): Google Translate, Apple Translate, Baidu, Pleco, DeepL and Tova compared inside mainland China, including what each app cannot do and where another app is the better pick.
+- [Tova vs Google Translate in China](https://tovatranslate.app/translate/tova-vs-google-translate-china/): What still works in mainland China, where Google is the better app, and how pinyin differs.
+- [Tova vs Pleco](https://tovatranslate.app/translate/tova-vs-pleco/): A Chinese dictionary versus a travel translator — what each does, what it costs, and why many learners carry both.
 
 ## Translation guides
 - [Translation guides hub](https://tovatranslate.app/translate/): How to read menus, signs and characters with your phone.
-- [Translate a Chinese menu](https://tovatranslate.app/translate/chinese-menu/): Scan a Chinese menu and read every dish in English with pinyin.
+- [Translator that works in China without a VPN](https://tovatranslate.app/translate/china-no-vpn/): What works inside mainland China, and what to set up before you fly.
+- [Offline translator for travel in China](https://tovatranslate.app/translate/offline-translator-china/): What each kind of offline download covers.
+- [China travel checklist](https://tovatranslate.app/translate/china-travel-checklist/): Ten things to sort before the trip: entry rules, flights, hotels, mobile data, payments, trains, sights, arrival and language.
+- [Translate a Chinese menu](https://tovatranslate.app/translate/chinese-menu/): The characters behind most dish names, with pinyin.
+- [Order food in China](https://tovatranslate.app/translate/order-food-in-china/): Ordering by QR code, paying as a visitor without a Chinese phone number, and reading the menu.
 - [Translate Chinese signs](https://tovatranslate.app/translate/chinese-signs/): Read Chinese street and shop signs with pinyin.
+- [Chinese train station names](https://tovatranslate.app/translate/chinese-train-stations/): Why one city has several stations one character apart, and how to read them on a ticket.
+- [Read Chinese characters with pronunciation](https://tovatranslate.app/translate/read-chinese-characters/): Get pinyin and meaning for any Chinese character.
+- [Pinyin camera app](https://tovatranslate.app/translate/pinyin-camera-app/): Point the camera and see pinyin above each character.
+- [Translate handwriting](https://tovatranslate.app/translate/translate-handwriting/): Handwritten Chinese, Japanese and Korean: chalkboard menus, notes, pharmacy labels; what reads well and what fails.
+- [Three-way conversation](https://tovatranslate.app/translate/three-way-conversation/): Boardroom mode: three people, three languages, one phone.
+- [Cantonese translator with Jyutping](https://tovatranslate.app/translate/cantonese-jyutping/): Read Cantonese with Jyutping romanization.
 - [Translate a Japanese menu with romaji](https://tovatranslate.app/translate/japanese-menu/): Read a Japanese menu with romaji above every kana and kanji.
+- [Translate Japanese signs](https://tovatranslate.app/translate/japanese-signs/): Station, street and shop signs with romaji, changing trains and finding the right exit.
+- [Read Japanese with romaji](https://tovatranslate.app/translate/read-japanese-romaji/): The three Japanese scripts, the Hepburn rules, and why one kanji has several readings.
 - [Translate a Korean menu with romanization](https://tovatranslate.app/translate/korean-menu/): Read a Korean menu with Revised Romanization above the Hangul.
 - [Translate Korean signs](https://tovatranslate.app/translate/korean-signs/): Read Korean signs and menus with romanization.
-- [Cantonese translator with Jyutping](https://tovatranslate.app/translate/cantonese-jyutping/): Read Cantonese with Jyutping romanization.
-- [Read Chinese characters with pronunciation](https://tovatranslate.app/translate/read-chinese-characters/): Get pinyin and meaning for any Chinese character.
-- [Translator that works in China without a VPN](https://tovatranslate.app/translate/china-no-vpn/): Translate offline in China — no VPN needed.
-- [Offline translator for travel in China](https://tovatranslate.app/translate/offline-translator-china/): On-device translation that works without a connection.
-- [Tova vs Google Translate in China](https://tovatranslate.app/translate/tova-vs-google-translate-china/): What still works in mainland China, where Google is the better app, and how pinyin differs.
-- [Tova vs Pleco](https://tovatranslate.app/translate/tova-vs-pleco/): A Chinese dictionary versus a travel translator — what each does, what it costs, and why many learners carry both.
+- [Top 10 places to visit in China](https://tovatranslate.app/translate/top-places-to-visit-china/): The ten places, when to go, and how to book them with a foreign passport.
+- [China for gamers](https://tovatranslate.app/translate/china-for-gamers/) and [Korea for gamers](https://tovatranslate.app/translate/korea-for-gamers/): Esports venues and tickets, events, PC bangs and esports hotels, and game and anime shopping.
 
 ## Company
 - [Support](https://tovatranslate.app/support/): Help and contact.

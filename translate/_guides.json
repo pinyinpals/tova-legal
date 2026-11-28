@@ -3115,7 +3115,7 @@
         "a": "Tova covers 118 languages for voice and text and 11 camera scripts; the on-device fallback handles common travel pairs (including English and Chinese) when servers are unreachable."
       }
     ],
-    "updated": "2026-09-30",
+    "updated": "2026-11-28",
     "sections": [
       {
         "h2": "\"Offline\" means three different things",
@@ -3195,6 +3195,61 @@
           "A full offline setup is a few hundred megabytes, which is a real amount on a 64 GB phone that is mostly photos. It is also less than one downloaded film.",
           "If you are short: offload the film, not the language pack. The film is a two-hour inconvenience; the language pack is the difference between reading the platform sign and missing the stop."
         ]
+      },
+      {
+        "h2": "What works in Tova with no connection",
+        "p": [
+          "Feature by feature. Download your languages on home Wi-Fi first: the packs in Settings → Offline packs, plus the on-device translation languages your phone offers. Then test in aeroplane mode before you fly."
+        ],
+        "table": {
+          "head": [
+            "Feature",
+            "With no connection",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Typed text",
+              "Yes, translated on the phone",
+              "For the languages you downloaded. Chinese, Cantonese and Korean keep their readings; Japanese shows no romaji offline."
+            ],
+            [
+              "Camera scan",
+              "Yes",
+              "The text is read on the phone, then translated as above."
+            ],
+            [
+              "Phrase packs and Chinese dictionary",
+              "Yes",
+              "Free downloads: 29 phrase packs and CC-CEDICT."
+            ],
+            [
+              "Common Replies (Pro)",
+              "Yes",
+              "They are stored in the app."
+            ],
+            [
+              "Two-way voice and Boardroom",
+              "Usually",
+              "Your phone recognises speech offline for many languages, not all. Test the languages you need in aeroplane mode."
+            ],
+            [
+              "Explain this menu (Pro)",
+              "No",
+              "It needs Tova's servers."
+            ],
+            [
+              "Tova Keyboard",
+              "No",
+              "It needs a connection, like WeChat itself."
+            ],
+            [
+              "Screen translate",
+              "No",
+              "The text is read on the phone, but translated on Tova's servers."
+            ]
+          ]
+        }
       }
     ],
     "images": [

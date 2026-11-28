@@ -699,7 +699,7 @@
     "text": "Pega cualquier texto en chino y léelo con el Hanyu Pinyin encima de cada carácter. Resuelve los caracteres con varias lecturas y admite chino simplificado y tradicional; funciona en tu navegador y solo envía el texto si pulsas «Traducir»."
    }
   },
-  "offline-translator-china": {
+  "offline-translator-china": { "updated": "2026-09-30",
    "title": "El mejor traductor sin conexión para viajar a China",
    "metaDesc": "Tova traduce cámara, voz y texto en el dispositivo, así que funciona en toda China sin señal y sin VPN. Pinyin encima de cada carácter, 118 idiomas. Gratis.",
    "keywords": "traductor sin conexión China, traductor offline China, traductor sin internet para China, traducir sin internet en China, traductor sin VPN, traductor para viajar a China",
