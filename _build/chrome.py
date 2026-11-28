@@ -408,6 +408,52 @@ def footer(prefix, src):
         f'<a href="https://zetstudios.ca/apps/tova/">{esc(t["made"])}</a></div></footer>')
 
 
+# App Store campaign tags (owner, 2026-11-28). App Store Connect → Analytics → Campaigns shows installs per
+# ct value, so every App Store link to OUR apps gets pt=<provider token> and ct=<where on the site>:
+# "header" / "footer" for the shared chrome, otherwise the page ("home", "ja-home", "chinese-menu", "ja-keyboard").
+# JSON-LD keeps the plain store URL. Re-tagging replaces any existing pt/ct/mt, so a page generated from
+# another page's HTML (the 13 locale homepages come from index.html) still ends up with its own ct.
+APPLE_PT = '128837304'
+OUR_APPLE_IDS = ('6764455741', '6774709525', '6774891868')   # Tova Translate, Tova Learn Chinese, Tova Learn Japanese
+_LOCS = {'zh-cn', 'zh-tw', 'ja', 'ko', 'es', 'fr', 'de', 'pt', 'it', 'th', 'vi', 'id', 'tl'}
+
+
+def _store_ct(rel_dir, where):
+    parts = [p for p in rel_dir.strip('/').split('/') if p and p != '.']
+    loc = parts[0] if parts and parts[0] in _LOCS else ''
+    rest = parts[1:] if loc else parts
+    name = where if where != 'body' else (rest[-1] if rest else 'home')
+    return f'{loc}-{name}' if loc else name
+
+
+def _tag_links(chunk, ct):
+    def fix(m):
+        url = m.group(2)
+        if not any(('id' + i) in url for i in OUR_APPLE_IDS):
+            return m.group(0)
+        base, _, q = url.partition('?')
+        keep = [x for x in re.split(r'&amp;|&', q) if x and not x.startswith(('pt=', 'ct=', 'mt='))]
+        params = keep + [f'pt={APPLE_PT}', f'ct={ct[:40]}', 'mt=8']
+        return f'{m.group(1)}{base}?{"&amp;".join(params)}{m.group(3)}'
+    return re.sub(r'(href=")(https://apps\.apple\.com/[^"]*)(")', fix, chunk)
+
+
+def tag_store_links(src, rel_dir):
+    out, pos = [], 0
+    for m in re.finditer(r'<!--tv:header-->.*?<!--/tv:header-->|<!--tv:footer-->.*?<!--/tv:footer-->'
+                         r'|<script type="application/ld\+json">.*?</script>', src, flags=re.S):
+        out.append(_tag_links(src[pos:m.start()], _store_ct(rel_dir, 'body')))
+        block = m.group(0)
+        if block.startswith('<!--tv:header-->'):
+            block = _tag_links(block, _store_ct(rel_dir, 'header'))
+        elif block.startswith('<!--tv:footer-->'):
+            block = _tag_links(block, _store_ct(rel_dir, 'footer'))
+        out.append(block)
+        pos = m.end()
+    out.append(_tag_links(src[pos:], _store_ct(rel_dir, 'body')))
+    return ''.join(out)
+
+
 def process(path, rel_dir):
     src = open(path, encoding='utf-8').read()
     if '<!--tv:header-->' not in src or '<!--tv:footer-->' not in src:
@@ -429,6 +475,7 @@ def process(path, rel_dir):
                       '<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">', 1)
     src = src.replace('</head>', f'<style id="tv-chrome">{CSS}</style>\n</head>', 1)
     src = src.replace('</body>', f'<script id="tv-chrome-js">{JS}</script>\n</body>', 1)
+    src = tag_store_links(src, rel_dir)
     open(path, 'w', encoding='utf-8').write(src)
     return True
 
