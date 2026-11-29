@@ -84,723 +84,811 @@
 },
  "guides": {
   "chinese-menu": {
-   "title": "Speisekarte auf Chinesisch: 50 Zeichen mit Pinyin übersetzen",
-   "metaDesc": "Chinesische Speisekarte lesen ohne Chinesisch: 50 Schriftzeichen mit Pinyin, Allergie-Sätze, Schärfe-Warnungen und Bestellen per Fingerzeig. Offline in China.",
-   "keywords": "chinesische Speisekarte übersetzen, Speisekarte übersetzen App, Speisekarte scannen, Kamera Übersetzer Chinesisch, Pinyin Speisekarte, Essen bestellen China",
-   "breadcrumb": "Chinesische Speisekarte übersetzen",
-   "h1": "Eine chinesische Speisekarte mit dem Handy übersetzen",
-   "lede": "Richten Sie die Kamera auf die Karte und tippen Sie auf den Auslöser – Tova zeigt jedes Gericht auf Deutsch und setzt echtes Hanyu Pinyin über jedes Schriftzeichen, damit Sie es der Bedienung sagen können. Kein Tippen, kein Empfang nötig.",
-   "query": "chinesische Speisekarte übersetzen",
-   "steps": [
+  "title": "Speisekarte auf Chinesisch: 50 Zeichen mit Pinyin übersetzen",
+  "metaDesc": "Chinesische Speisekarte lesen ohne Chinesisch: 50 Schriftzeichen mit Pinyin, Allergie-Sätze, Schärfe-Warnungen und Bestellen per Fingerzeig. Offline in China.",
+  "keywords": "chinesische Speisekarte übersetzen, Speisekarte übersetzen App, Speisekarte scannen, Kamera Übersetzer Chinesisch, Pinyin Speisekarte, Essen bestellen China",
+  "breadcrumb": "Chinesische Speisekarte übersetzen",
+  "h1": "Eine chinesische Speisekarte mit dem Handy übersetzen",
+  "lede": "Richten Sie die Kamera auf die Karte und tippen Sie auf den Auslöser – Tova zeigt jedes Gericht auf Deutsch und setzt echtes Hanyu Pinyin über jedes Schriftzeichen, damit Sie es der Bedienung sagen können. Kein Tippen, kein Empfang nötig.",
+  "query": "chinesische Speisekarte übersetzen",
+  "steps": [
     "Tova öffnen, die Kamera auf die Speisekarte richten und zum Übersetzen auf den Auslöser tippen.",
     "Tova zeigt jedes Gericht übersetzt, mit echtem Hanyu Pinyin über jedem Zeichen und Audio zum Anhören.",
     "Gerichte, die Ihnen schmecken, unter „Gespeichert“ ablegen – zum Zeigen oder für die nächste Bestellung."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "Eine chinesische Speisekarte ist eine Formel, keine Liste",
-     "p": [
-      "Die meisten Gerichtnamen sind gleich aufgebaut: **Zubereitungsart + Hauptzutat + Schnitt oder Geschmack**. 红烧牛肉 ist rot geschmortes (红烧) Rindfleisch (牛肉). 清蒸鱼 ist pur gedämpfter (清蒸) Fisch (鱼). 麻辣豆腐 ist betäubend scharfer (麻辣) Tofu (豆腐).",
-      "Wer rund vierzig Schriftzeichen kennt, liest keine Gerichtnamen mehr, sondern Rezepte. Sie wissen dann nicht genau, was kommt – aber ob es frittiert oder gedämpft ist, ob Schwein oder Fisch, und ob es wehtut.",
-      "Die Tabellen unten enthalten die Zeichen, die sich lohnen, in der Reihenfolge, in der sie meist im Namen stehen."
-     ]
-    },
-    {
-     "h2": "Zuerst die Zubereitungsart",
-     "table": {
-      "head": [
-       "Schriftzeichen",
-       "Pinyin",
-       "Bedeutung"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "炒",
-        "chǎo",
-        "Unter Rühren gebraten – der Standard, schnell und heiß"
-       ],
-       [
-        "炸",
-        "zhá",
-        "Frittiert"
-       ],
-       [
-        "蒸",
-        "zhēng",
-        "Gedämpft"
-       ],
-       [
-        "煮",
-        "zhǔ",
-        "Gekocht"
-       ],
-       [
-        "烤",
-        "kǎo",
-        "Geröstet oder gegrillt"
-       ],
-       [
-        "红烧",
-        "hóngshāo",
-        "Rot geschmort in Sojasoße und Zucker – kräftig, dunkel, süß-herzhaft"
-       ],
-       [
-        "清蒸",
-        "qīngzhēng",
-        "Pur gedämpft, meist ganzer Fisch"
-       ],
-       [
-        "干煸",
-        "gānbiān",
-        "Trocken gebraten, bis die Ränder knusprig sind"
-       ],
-       [
-        "凉拌",
-        "liángbàn",
-        "Kalt angemacht – gekühlt serviert, oft roh"
-       ],
-       [
-        "火锅",
-        "huǒguō",
-        "Feuertopf – Sie garen selbst am Tisch"
-       ]
+      "h2": "Eine chinesische Speisekarte ist eine Formel, keine Liste",
+      "p": [
+        "Die meisten Gerichtnamen sind gleich aufgebaut: **Zubereitungsart + Hauptzutat + Schnitt oder Geschmack**. 红烧牛肉 ist rot geschmortes (红烧) Rindfleisch (牛肉). 清蒸鱼 ist pur gedämpfter (清蒸) Fisch (鱼). 麻辣豆腐 ist betäubend scharfer (麻辣) Tofu (豆腐).",
+        "Wer rund vierzig Schriftzeichen kennt, liest keine Gerichtnamen mehr, sondern Rezepte. Sie wissen dann nicht genau, was kommt – aber ob es frittiert oder gedämpft ist, ob Schwein oder Fisch, und ob es wehtut.",
+        "Die Tabellen unten enthalten die Zeichen, die sich lohnen, in der Reihenfolge, in der sie meist im Namen stehen."
       ]
-     }
     },
     {
-     "h2": "Dann das Fleisch oder der Fisch",
-     "table": {
-      "head": [
-       "Schriftzeichen",
-       "Pinyin",
-       "Bedeutung"
+      "h2": "Zuerst die Zubereitungsart",
+      "table": {
+        "head": [
+          "Schriftzeichen",
+          "Pinyin",
+          "Bedeutung"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "炒",
+            "chǎo",
+            "Unter Rühren gebraten – der Standard, schnell und heiß"
+          ],
+          [
+            "炸",
+            "zhá",
+            "Frittiert"
+          ],
+          [
+            "蒸",
+            "zhēng",
+            "Gedämpft"
+          ],
+          [
+            "煮",
+            "zhǔ",
+            "Gekocht"
+          ],
+          [
+            "烤",
+            "kǎo",
+            "Geröstet oder gegrillt"
+          ],
+          [
+            "红烧",
+            "hóngshāo",
+            "Rot geschmort in Sojasoße und Zucker – kräftig, dunkel, süß-herzhaft"
+          ],
+          [
+            "清蒸",
+            "qīngzhēng",
+            "Pur gedämpft, meist ganzer Fisch"
+          ],
+          [
+            "干煸",
+            "gānbiān",
+            "Trocken gebraten, bis die Ränder knusprig sind"
+          ],
+          [
+            "凉拌",
+            "liángbàn",
+            "Kalt angemacht – gekühlt serviert, oft roh"
+          ],
+          [
+            "火锅",
+            "huǒguō",
+            "Feuertopf – Sie garen selbst am Tisch"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Dann das Fleisch oder der Fisch",
+      "table": {
+        "head": [
+          "Schriftzeichen",
+          "Pinyin",
+          "Bedeutung"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "牛肉",
+            "niúròu",
+            "Rindfleisch"
+          ],
+          [
+            "猪肉",
+            "zhūròu",
+            "Schweinefleisch"
+          ],
+          [
+            "肉",
+            "ròu",
+            "Fleisch – allein meint es fast immer Schwein"
+          ],
+          [
+            "鸡",
+            "jī",
+            "Huhn"
+          ],
+          [
+            "鸭",
+            "yā",
+            "Ente"
+          ],
+          [
+            "羊肉",
+            "yángròu",
+            "Lamm oder Hammel"
+          ],
+          [
+            "鱼",
+            "yú",
+            "Fisch"
+          ],
+          [
+            "虾",
+            "xiā",
+            "Garnele"
+          ],
+          [
+            "蟹",
+            "xiè",
+            "Krebs"
+          ],
+          [
+            "排骨",
+            "páigǔ",
+            "Schweinerippchen"
+          ],
+          [
+            "肉丝",
+            "ròusī",
+            "Fleisch in Streifen"
+          ],
+          [
+            "肉片",
+            "ròupiàn",
+            "Fleisch in Scheiben"
+          ],
+          [
+            "肉末",
+            "ròumò",
+            "Hackfleisch"
+          ],
+          [
+            "鸡蛋",
+            "jīdàn",
+            "Ei"
+          ],
+          [
+            "内脏",
+            "nèizàng",
+            "Innereien"
+          ],
+          [
+            "腰花",
+            "yāohuā",
+            "Niere"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Gemüse, Tofu und Beilagen",
+      "table": {
+        "head": [
+          "Schriftzeichen",
+          "Pinyin",
+          "Bedeutung"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "米饭",
+            "mǐfàn",
+            "Gedämpfter Reis"
+          ],
+          [
+            "炒饭",
+            "chǎofàn",
+            "Gebratener Reis"
+          ],
+          [
+            "面",
+            "miàn",
+            "Nudeln"
+          ],
+          [
+            "粥",
+            "zhōu",
+            "Congee – Reisbrei"
+          ],
+          [
+            "饺子",
+            "jiǎozi",
+            "Teigtaschen (Jiaozi)"
+          ],
+          [
+            "包子",
+            "bāozi",
+            "Gedämpfte, gefüllte Brötchen"
+          ],
+          [
+            "馒头",
+            "mántou",
+            "Einfaches Dampfbrot, ohne Füllung"
+          ],
+          [
+            "汤",
+            "tāng",
+            "Suppe"
+          ],
+          [
+            "豆腐",
+            "dòufu",
+            "Tofu"
+          ],
+          [
+            "青菜",
+            "qīngcài",
+            "Blattgemüse"
+          ],
+          [
+            "白菜",
+            "báicài",
+            "Chinakohl"
+          ],
+          [
+            "土豆",
+            "tǔdòu",
+            "Kartoffel"
+          ],
+          [
+            "茄子",
+            "qiézi",
+            "Aubergine"
+          ],
+          [
+            "黄瓜",
+            "huángguā",
+            "Gurke"
+          ],
+          [
+            "蘑菇",
+            "mógū",
+            "Pilze"
+          ],
+          [
+            "木耳",
+            "mù'ěr",
+            "Mu-Err-Pilz – schwarz, knackig"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Die Wörter, die Sie warnen",
+      "p": [
+        "Nach diesen Zeichen sollten Sie suchen, bevor Sie bestellen – nicht danach."
       ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "牛肉",
-        "niúròu",
-        "Rindfleisch"
-       ],
-       [
-        "猪肉",
-        "zhūròu",
-        "Schweinefleisch"
-       ],
-       [
-        "肉",
-        "ròu",
-        "Fleisch – allein meint es fast immer Schwein"
-       ],
-       [
-        "鸡",
-        "jī",
-        "Huhn"
-       ],
-       [
-        "鸭",
-        "yā",
-        "Ente"
-       ],
-       [
-        "羊肉",
-        "yángròu",
-        "Lamm oder Hammel"
-       ],
-       [
-        "鱼",
-        "yú",
-        "Fisch"
-       ],
-       [
-        "虾",
-        "xiā",
-        "Garnele"
-       ],
-       [
-        "蟹",
-        "xiè",
-        "Krebs"
-       ],
-       [
-        "排骨",
-        "páigǔ",
-        "Schweinerippchen"
-       ],
-       [
-        "肉丝",
-        "ròusī",
-        "Fleisch in Streifen"
-       ],
-       [
-        "肉片",
-        "ròupiàn",
-        "Fleisch in Scheiben"
-       ],
-       [
-        "肉末",
-        "ròumò",
-        "Hackfleisch"
-       ],
-       [
-        "鸡蛋",
-        "jīdàn",
-        "Ei"
-       ],
-       [
-        "内脏",
-        "nèizàng",
-        "Innereien"
-       ],
-       [
-        "腰花",
-        "yāohuā",
-        "Niere"
-       ]
+      "table": {
+        "head": [
+          "Schriftzeichen",
+          "Pinyin",
+          "Bedeutung"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "辣",
+            "là",
+            "Scharf"
+          ],
+          [
+            "麻辣",
+            "málà",
+            "Betäubend scharf – Sichuanpfeffer plus Chili"
+          ],
+          [
+            "微辣",
+            "wēilà",
+            "Leicht scharf"
+          ],
+          [
+            "特辣",
+            "tèlà",
+            "Extra scharf"
+          ],
+          [
+            "花椒",
+            "huājiāo",
+            "Sichuanpfeffer – das Kribbeln, nicht die Schärfe"
+          ],
+          [
+            "香菜",
+            "xiāngcài",
+            "Koriandergrün"
+          ],
+          [
+            "孜然",
+            "zīrán",
+            "Kreuzkümmel"
+          ],
+          [
+            "酸",
+            "suān",
+            "Sauer"
+          ],
+          [
+            "甜",
+            "tián",
+            "Süß"
+          ],
+          [
+            "咸",
+            "xián",
+            "Salzig"
+          ],
+          [
+            "花生",
+            "huāshēng",
+            "Erdnuss"
+          ],
+          [
+            "海鲜",
+            "hǎixiān",
+            "Meeresfrüchte"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Sagen, was Sie nicht essen können",
+      "callout": "**Verlassen Sie sich bei einer schweren Allergie nicht auf ein Handy.** Maschinelle Übersetzung verschluckt Verneinungen, in Küchen gibt es Kreuzkontamination, und 花生油 (Erdnussöl) ist in weiten Teilen Chinas das Standard-Bratfett. Wenn eine Reaktion Sie ins Krankenhaus bringen würde, tragen Sie eine von Muttersprachlern geschriebene Allergiekarte bei sich und zeigen Sie diese vor – verlassen Sie sich nicht auf einen Bildschirm, eine App oder diese Seite.",
+      "table": {
+        "head": [
+          "Das sagen Sie",
+          "Pinyin",
+          "Bedeutung"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "我对花生过敏",
+            "wǒ duì huāshēng guòmǐn",
+            "Ich bin allergisch gegen Erdnüsse"
+          ],
+          [
+            "我对海鲜过敏",
+            "wǒ duì hǎixiān guòmǐn",
+            "Ich bin allergisch gegen Meeresfrüchte"
+          ],
+          [
+            "我不吃肉",
+            "wǒ bù chī ròu",
+            "Ich esse kein Fleisch"
+          ],
+          [
+            "我吃素",
+            "wǒ chī sù",
+            "Ich esse vegetarisch"
+          ],
+          [
+            "不要辣",
+            "bú yào là",
+            "Bitte ohne Chili"
+          ],
+          [
+            "不要香菜",
+            "bú yào xiāngcài",
+            "Bitte ohne Koriander"
+          ],
+          [
+            "这个有肉吗？",
+            "zhège yǒu ròu ma",
+            "Ist da Fleisch drin?"
+          ],
+          [
+            "有素食吗？",
+            "yǒu sùshí ma",
+            "Haben Sie vegetarische Gerichte?"
+          ],
+          [
+            "买单",
+            "mǎidān",
+            "Die Rechnung, bitte"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Bestellen, wenn Sie nichts davon aussprechen können",
+      "ol": [
+        "**Scannen Sie erst die ganze Seite, nicht eine Zeile.** Tova liest die gesamte Karte mit einer Aufnahme und zeigt das Pinyin über jedem Zeichen, sodass Sie den Aufbau der Karte sehen, bevor Sie sich festlegen. Derselbe Scan funktioniert auch bei [koreanischen Speisekarten](/translate/korean-menu/) und [japanischen Speisekarten](/translate/japanese-menu/).",
+        "**Zeigen Sie auf die Schriftzeichen, nicht auf Ihr Handy.** Das Personal liest die eigene Karte viel schneller als Ihren Bildschirm. Gericht finden, dann auf das Papier zeigen.",
+        "**Nutzen Sie die Nummer, falls es eine gibt.** Die meisten chinesischen Speisekarten sind nummeriert. Die Nummer auf Englisch sagen und mit den Fingern zeigen – das klappt fast überall.",
+        "**Bei allem, was wichtig ist: zeigen, nicht sagen.** Ernährungseinschränkungen gehören auf eine Karte oder einen Bildschirm, in chinesischen Schriftzeichen, hochgehalten – nicht in ungefährem Pinyin ausgesprochen.",
+        "**Fotografieren Sie die Karte, bevor Sie gehen.** Sie werden den Namen dessen wissen wollen, was gut war, und der ist weg, sobald Sie zur Tür hinaus sind.",
+        "**Keine Speisekarte, nur ein QR-Code auf dem Tisch?** Diese Karte öffnet sich in WeChat oder Alipay auf Ihrem eigenen Handy. Wie Sie sie scannen, lesen und darüber bezahlen, erklärt unser Ratgeber [Essen bestellen in China](/translate/order-food-in-china/)."
       ]
-     }
     },
     {
-     "h2": "Gemüse, Tofu und Beilagen",
-     "table": {
-      "head": [
-       "Schriftzeichen",
-       "Pinyin",
-       "Bedeutung"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "米饭",
-        "mǐfàn",
-        "Gedämpfter Reis"
-       ],
-       [
-        "炒饭",
-        "chǎofàn",
-        "Gebratener Reis"
-       ],
-       [
-        "面",
-        "miàn",
-        "Nudeln"
-       ],
-       [
-        "粥",
-        "zhōu",
-        "Congee – Reisbrei"
-       ],
-       [
-        "饺子",
-        "jiǎozi",
-        "Teigtaschen (Jiaozi)"
-       ],
-       [
-        "包子",
-        "bāozi",
-        "Gedämpfte, gefüllte Brötchen"
-       ],
-       [
-        "馒头",
-        "mántou",
-        "Einfaches Dampfbrot, ohne Füllung"
-       ],
-       [
-        "汤",
-        "tāng",
-        "Suppe"
-       ],
-       [
-        "豆腐",
-        "dòufu",
-        "Tofu"
-       ],
-       [
-        "青菜",
-        "qīngcài",
-        "Blattgemüse"
-       ],
-       [
-        "白菜",
-        "báicài",
-        "Chinakohl"
-       ],
-       [
-        "土豆",
-        "tǔdòu",
-        "Kartoffel"
-       ],
-       [
-        "茄子",
-        "qiézi",
-        "Aubergine"
-       ],
-       [
-        "黄瓜",
-        "huángguā",
-        "Gurke"
-       ],
-       [
-        "蘑菇",
-        "mógū",
-        "Pilze"
-       ],
-       [
-        "木耳",
-        "mù'ěr",
-        "Mu-Err-Pilz – schwarz, knackig"
-       ]
+      "h2": "Warum die Lesungen am Tisch zählen",
+      "p": [
+        "Eine Übersetzung sagt Ihnen, dass 宫保鸡丁 Kung-Pao-Huhn ist. Sie sagt Ihnen nicht, wie man es ausspricht – also zeigen Sie, und damit endet der Austausch.",
+        "Steht gōng bǎo jī dīng über den Zeichen, können Sie den Namen laut versuchen. Die Töne werden falsch sein. Das macht nichts – das Personal korrigiert Sie, und aus einem Geschäftsvorgang wird ein Gespräch. So bleiben die Zeichen auch hängen, und die zweite Reisewoche ist leichter als die erste. Genau das spricht für eine [Pinyin-Kamera-App](/translate/pinyin-camera-app/) statt eines reinen Übersetzers."
       ]
-     }
-    },
-    {
-     "h2": "Die Wörter, die Sie warnen",
-     "p": [
-      "Nach diesen Zeichen sollten Sie suchen, bevor Sie bestellen – nicht danach."
-     ],
-     "table": {
-      "head": [
-       "Schriftzeichen",
-       "Pinyin",
-       "Bedeutung"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "辣",
-        "là",
-        "Scharf"
-       ],
-       [
-        "麻辣",
-        "málà",
-        "Betäubend scharf – Sichuanpfeffer plus Chili"
-       ],
-       [
-        "微辣",
-        "wēilà",
-        "Leicht scharf"
-       ],
-       [
-        "特辣",
-        "tèlà",
-        "Extra scharf"
-       ],
-       [
-        "花椒",
-        "huājiāo",
-        "Sichuanpfeffer – das Kribbeln, nicht die Schärfe"
-       ],
-       [
-        "香菜",
-        "xiāngcài",
-        "Koriandergrün"
-       ],
-       [
-        "孜然",
-        "zīrán",
-        "Kreuzkümmel"
-       ],
-       [
-        "酸",
-        "suān",
-        "Sauer"
-       ],
-       [
-        "甜",
-        "tián",
-        "Süß"
-       ],
-       [
-        "咸",
-        "xián",
-        "Salzig"
-       ],
-       [
-        "花生",
-        "huāshēng",
-        "Erdnuss"
-       ],
-       [
-        "海鲜",
-        "hǎixiān",
-        "Meeresfrüchte"
-       ]
-      ]
-     }
-    },
-    {
-     "h2": "Sagen, was Sie nicht essen können",
-     "callout": "**Verlassen Sie sich bei einer schweren Allergie nicht auf ein Handy.** Maschinelle Übersetzung verschluckt Verneinungen, in Küchen gibt es Kreuzkontamination, und 花生油 (Erdnussöl) ist in weiten Teilen Chinas das Standard-Bratfett. Wenn eine Reaktion Sie ins Krankenhaus bringen würde, tragen Sie eine von Muttersprachlern geschriebene Allergiekarte bei sich und zeigen Sie diese vor – verlassen Sie sich nicht auf einen Bildschirm, eine App oder diese Seite.",
-     "table": {
-      "head": [
-       "Das sagen Sie",
-       "Pinyin",
-       "Bedeutung"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "我对花生过敏",
-        "wǒ duì huāshēng guòmǐn",
-        "Ich bin allergisch gegen Erdnüsse"
-       ],
-       [
-        "我对海鲜过敏",
-        "wǒ duì hǎixiān guòmǐn",
-        "Ich bin allergisch gegen Meeresfrüchte"
-       ],
-       [
-        "我不吃肉",
-        "wǒ bù chī ròu",
-        "Ich esse kein Fleisch"
-       ],
-       [
-        "我吃素",
-        "wǒ chī sù",
-        "Ich esse vegetarisch"
-       ],
-       [
-        "不要辣",
-        "bú yào là",
-        "Bitte ohne Chili"
-       ],
-       [
-        "不要香菜",
-        "bú yào xiāngcài",
-        "Bitte ohne Koriander"
-       ],
-       [
-        "这个有肉吗？",
-        "zhège yǒu ròu ma",
-        "Ist da Fleisch drin?"
-       ],
-       [
-        "有素食吗？",
-        "yǒu sùshí ma",
-        "Haben Sie vegetarische Gerichte?"
-       ],
-       [
-        "买单",
-        "mǎidān",
-        "Die Rechnung, bitte"
-       ]
-      ]
-     }
-    },
-    {
-     "h2": "Bestellen, wenn Sie nichts davon aussprechen können",
-     "ol": [
-      "**Scannen Sie erst die ganze Seite, nicht eine Zeile.** Tova liest die gesamte Karte mit einer Aufnahme und zeigt das Pinyin über jedem Zeichen, sodass Sie den Aufbau der Karte sehen, bevor Sie sich festlegen. Derselbe Scan funktioniert auch bei [koreanischen Speisekarten](/translate/korean-menu/) und [japanischen Speisekarten](/translate/japanese-menu/).",
-      "**Zeigen Sie auf die Schriftzeichen, nicht auf Ihr Handy.** Das Personal liest die eigene Karte viel schneller als Ihren Bildschirm. Gericht finden, dann auf das Papier zeigen.",
-      "**Nutzen Sie die Nummer, falls es eine gibt.** Die meisten chinesischen Speisekarten sind nummeriert. Die Nummer auf Englisch sagen und mit den Fingern zeigen – das klappt fast überall.",
-      "**Bei allem, was wichtig ist: zeigen, nicht sagen.** Ernährungseinschränkungen gehören auf eine Karte oder einen Bildschirm, in chinesischen Schriftzeichen, hochgehalten – nicht in ungefährem Pinyin ausgesprochen.",
-      "**Fotografieren Sie die Karte, bevor Sie gehen.** Sie werden den Namen dessen wissen wollen, was gut war, und der ist weg, sobald Sie zur Tür hinaus sind."
-     ]
-    },
-    {
-     "h2": "Warum die Lesungen am Tisch zählen",
-     "p": [
-      "Eine Übersetzung sagt Ihnen, dass 宫保鸡丁 Kung-Pao-Huhn ist. Sie sagt Ihnen nicht, wie man es ausspricht – also zeigen Sie, und damit endet der Austausch.",
-      "Steht gōng bǎo jī dīng über den Zeichen, können Sie den Namen laut versuchen. Die Töne werden falsch sein. Das macht nichts – das Personal korrigiert Sie, und aus einem Geschäftsvorgang wird ein Gespräch. So bleiben die Zeichen auch hängen, und die zweite Reisewoche ist leichter als die erste. Genau das spricht für eine [Pinyin-Kamera-App](/translate/pinyin-camera-app/) statt eines reinen Übersetzers."
-     ]
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Welche App übersetzt eine chinesische Speisekarte am besten?",
-     "a": "Tova Translate ist genau dafür gemacht: Kamera auf die Karte richten, auf den Auslöser tippen, und Tova zeigt jedes Gericht übersetzt, mit echtem Hanyu Pinyin über jedem Zeichen und Audio zum Anhören. Und es funktioniert offline in Festlandchina, ohne VPN. Der Download ist kostenlos."
+      "q": "Welche App übersetzt eine chinesische Speisekarte am besten?",
+      "a": "Tova Translate ist genau dafür gemacht: Kamera auf die Karte richten, auf den Auslöser tippen, und Tova zeigt jedes Gericht übersetzt, mit echtem Hanyu Pinyin über jedem Zeichen und Audio zum Anhören. Und es funktioniert offline in Festlandchina, ohne VPN. Der Download ist kostenlos."
     },
     {
-     "q": "Kann ich eine chinesische Speisekarte ohne Internet übersetzen?",
-     "a": "Ja. Ohne Verbindung wechselt Tova auf Übersetzung direkt auf dem Gerät, funktioniert also auch in Restaurants ohne WLAN und in Festlandchina ohne VPN. Die Texterkennung der Kamera und das Pinyin pro Zeichen laufen vollständig auf Ihrem Handy."
+      "q": "Kann ich eine chinesische Speisekarte ohne Internet übersetzen?",
+      "a": "Ja. Ohne Verbindung wechselt Tova auf Übersetzung direkt auf dem Gerät, funktioniert also auch in Restaurants ohne WLAN und in Festlandchina ohne VPN. Die Texterkennung der Kamera und das Pinyin pro Zeichen laufen vollständig auf Ihrem Handy."
     },
     {
-     "q": "Zeigt die App Pinyin, damit ich das Gericht aussprechen kann?",
-     "a": "Nach der Aufnahme zeigt Tova echtes Hanyu Pinyin über jedem Mandarin-Zeichen, und Sie können jede Übersetzung antippen, um sie vorgelesen zu bekommen. So können Sie laut bestellen, statt nur zu zeigen."
+      "q": "Zeigt die App Pinyin, damit ich das Gericht aussprechen kann?",
+      "a": "Nach der Aufnahme zeigt Tova echtes Hanyu Pinyin über jedem Mandarin-Zeichen, und Sie können jede Übersetzung antippen, um sie vorgelesen zu bekommen. So können Sie laut bestellen, statt nur zu zeigen."
     },
     {
-     "q": "Ist die App kostenlos?",
-     "a": "Tova ist kostenlos, mit Kamera-Übersetzung, Sprachübersetzung und 118 Sprachen. Pro bietet Extras wie den Boardroom-Modus für Dreiergespräche und unbegrenzt gespeicherte Sätze, aber eine Speisekarte zu lesen kostet nichts."
+      "q": "Wie bestelle ich ein Gericht mild oder ganz ohne Schärfe?",
+      "a": "Zeigen Sie auf das Gericht und sagen Sie 微辣 (wēilà) für leicht scharf, 中辣 (zhōnglà) für mittelscharf oder 特辣 (tèlà) für extra scharf. Ganz ohne Chili sagen Sie 不要辣 (bú yào là). In Sichuan und Chongqing kann schon 微辣 kräftig scharf sein – bitten Sie also um 不要辣, wenn Schärfe für Sie ein Problem ist."
+    },
+    {
+      "q": "Ist die App kostenlos?",
+      "a": "Tova ist kostenlos, mit Kamera-Übersetzung, Sprachübersetzung und 118 Sprachen. Pro bietet Extras wie den Boardroom-Modus für Dreiergespräche und unbegrenzt gespeicherte Sätze, aber eine Speisekarte zu lesen kostet nichts."
     }
-   ],
-   "toolCta": {
+  ],
+  "toolCta": {
     "title": "Kostenloser Pinyin-Konverter",
     "text": "Chinesischen Text einfügen und mit Hanyu Pinyin über jedem Zeichen lesen. Kommt mit Mehrfachlesungen und beiden Schriftformen zurecht, läuft im Browser; der Text wird nur gesendet, wenn Sie auf „Übersetzen“ tippen."
-   }
-  },
+  }
+},
   "china-no-vpn": {
-   "title": "Funktioniert Google Übersetzer in China? Was ohne VPN geht",
-   "metaDesc": "Online nicht: Googles Server sind in China gesperrt, Offline-Pakete gehen nur, wenn sie vor der Abreise geladen wurden. Apple Translate funktioniert. Getestet im chinesischen Netz, 09/2026.",
-   "keywords": "Übersetzer App China ohne VPN, Google Übersetzer China gesperrt, Offline Übersetzer China, Übersetzer China Reise, China ohne VPN übersetzen",
-   "breadcrumb": "Übersetzen in China ohne VPN",
-   "h1": "Übersetzen in China ohne VPN",
-   "lede": "Die Server von Google Übersetzer liegen hinter der Großen Firewall – die App, die überall sonst funktioniert, verstummt, sobald Sie landen. Tova wechselt auf Übersetzung direkt auf dem Gerät, wenn die Server nicht erreichbar sind, und funktioniert so ohne VPN und ohne Empfang.",
-   "query": "übersetzen in China ohne VPN",
-   "steps": [
+  "title": "Funktioniert Google Übersetzer in China? Was ohne VPN geht",
+  "metaDesc": "Online nicht: Googles Server sind in China gesperrt, Offline-Pakete gehen nur, wenn sie vor der Abreise geladen wurden. Apple Translate funktioniert. Getestet im chinesischen Netz, 09/2026.",
+  "keywords": "Übersetzer App China ohne VPN, Google Übersetzer China gesperrt, Offline Übersetzer China, Übersetzer China Reise, China ohne VPN übersetzen",
+  "breadcrumb": "Übersetzen in China ohne VPN",
+  "h1": "Übersetzen in China ohne VPN",
+  "lede": "Die Server von Google Übersetzer liegen hinter der Großen Firewall – die App, die überall sonst funktioniert, verstummt, sobald Sie landen. Tova wechselt auf Übersetzung direkt auf dem Gerät, wenn die Server nicht erreichbar sind, und funktioniert so ohne VPN und ohne Empfang.",
+  "query": "übersetzen in China ohne VPN",
+  "steps": [
     "Tova vor der Reise laden und die Offline-Pakete herunterladen, damit die Übersetzung auf dem Gerät bereitsteht.",
     "Die Kamera für Speisekarten und Schilder nutzen oder den Sprechen-Tab für Gespräche – beide übersetzen auf dem Gerät weiter, wenn das Netz gesperrt ist.",
     "Kein Konto, keine Anmeldung, kein VPN einzurichten – App öffnen und übersetzen."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "Warum Ihre Übersetzer-App nach der Landung streikt",
-     "p": [
-      "Festlandchina filtert den internationalen Internetverkehr, und die Dienste von Google landen auf der falschen Seite dieses Filters. Google Übersetzer – die App, die die meisten Reisenden schon haben – erreicht aus einem chinesischen Netz seine Server nicht. Google betrieb jahrelang eine eigene China-Version unter translate.google.cn, hat sie aber **im Oktober 2022 abgeschaltet**; der alte Ausweg ist also auch weg.",
-      "Schlimmer als ein normaler Ausfall ist, wie das Ganze scheitert. Die App startet. Die Kamera geht an. Sie halten sie auf eine Speisekarte, und nichts passiert, oder der Text bleibt halb übersetzt hängen. Keine Fehlermeldung sagt Ihnen, dass das Land, in dem Sie stehen, das Problem ist. Also halten die meisten ihr Handy für kaputt oder das Hotel-WLAN für langsam und versuchen es immer wieder – genau in dem Moment, in dem sie eine Antwort gebraucht hätten.",
-      "Die Lösung ist nicht eine einzelne App. Sie besteht darin, vor dem Abflug zu klären, welche Ihrer Werkzeuge **auf dem Gerät selbst** funktionieren – im Flugmodus, ohne SIM, ohne WLAN –, denn das ist das Einzige, woran der Filter nicht herankommt. Genau diesen Test haben wir mit den wichtigsten Apps gemacht, nachzulesen in [unserem Vergleich der besten Übersetzer-Apps für China](/translate/best-translator-app-for-china/)."
-     ]
-    },
-    {
-     "h2": "Was in Festlandchina funktioniert",
-     "p": [
-      "Getestet im September 2026 auf einem iPhone in einem chinesischen Mobilfunknetz. Nehmen Sie das als Ausgangspunkt, nicht als Gewissheit: Was erreichbar ist, ändert sich, manchmal innerhalb einer Woche."
-     ],
-     "table": {
-      "head": [
-       "App",
-       "Funktioniert in China",
-       "Offline-Modus",
-       "Pinyin über den Zeichen"
-      ],
-      "rows": [
-       [
-        "Google Übersetzer",
-        "Nein – gesperrt",
-        "Ja, wenn die Pakete vorher geladen wurden",
-        "Umschrift unter dem Textfeld, nicht pro Zeichen"
-       ],
-       [
-        "Apple Translate",
-        "Ja",
-        "Ja – Sprache in den Einstellungen laden",
-        "Nicht pro Zeichen"
-       ],
-       [
-        "Baidu Translate",
-        "Ja – chinesischer Dienst",
-        "Teilweise",
-        "Teilweise"
-       ],
-       [
-        "Pleco",
-        "Ja – das Wörterbuch liegt auf dem Gerät",
-        "Ja, vollständig",
-        "Ja"
-       ],
-       [
-        "DeepL",
-        "Unzuverlässig",
-        "Nein – braucht eine Verbindung",
-        "Nein"
-       ],
-       [
-        "Tova Translate",
-        "Ja",
-        "Ja – wechselt auf Übersetzung auf dem Gerät",
-        "Ja, pro Zeichen"
-       ]
+      "h2": "Warum Ihre Übersetzer-App nach der Landung streikt",
+      "p": [
+        "Festlandchina filtert den internationalen Internetverkehr, und die Dienste von Google landen auf der falschen Seite dieses Filters. Google Übersetzer – die App, die die meisten Reisenden schon haben – erreicht aus einem chinesischen Netz seine Server nicht. Google betrieb jahrelang eine eigene China-Version unter translate.google.cn, hat sie aber **im Oktober 2022 abgeschaltet**; der alte Ausweg ist also auch weg.",
+        "Schlimmer als ein normaler Ausfall ist, wie das Ganze scheitert. Die App startet. Die Kamera geht an. Sie halten sie auf eine Speisekarte, und nichts passiert, oder der Text bleibt halb übersetzt hängen. Keine Fehlermeldung sagt Ihnen, dass das Land, in dem Sie stehen, das Problem ist. Also halten die meisten ihr Handy für kaputt oder das Hotel-WLAN für langsam und versuchen es immer wieder – genau in dem Moment, in dem sie eine Antwort gebraucht hätten.",
+        "Die Lösung ist nicht eine einzelne App. Sie besteht darin, vor dem Abflug zu klären, welche Ihrer Werkzeuge **auf dem Gerät selbst** funktionieren – im Flugmodus, ohne SIM, ohne WLAN –, denn das ist das Einzige, woran der Filter nicht herankommt. Genau diesen Test haben wir mit den wichtigsten Apps gemacht, nachzulesen in [unserem Vergleich der besten Übersetzer-Apps für China](/translate/best-translator-app-for-china/)."
       ]
-     },
-     "callout": "Die Zeile, die viele überrascht, ist die von Google Übersetzer. Seine **Offline-Pakete funktionieren weiter**, obwohl die App das Netz nicht erreicht – aber nur, wenn Sie sie vor der Ankunft heruntergeladen haben. Sie in China herunterzuladen ist genau das, was nicht klappt."
     },
     {
-     "h2": "Richten Sie alles vor dem Abflug ein",
-     "p": [
-      "Erledigen Sie das alles zu Hause im WLAN. Jeder Schritt braucht eine Verbindung, die Festlandchina Ihnen nicht gibt. Wenn Sie unsicher sind, was Sie laden sollen: [Die Checkliste für Offline-Übersetzer](/translate/offline-translator-china/) erklärt die drei Arten von Offline-Paketen und welche Sie brauchen."
-     ],
-     "ol": [
-      "**Laden Sie in jeder Übersetzer-App, die Sie nutzen wollen, die Offline-Sprachpakete.** In Tova unter Einstellungen → Offline-Übersetzungspaket. In Apple Translate (auf Deutsch „Übersetzen“) unter Einstellungen → Übersetzen → Geladene Sprachen. In Google Übersetzer über den Download-Pfeil neben Chinesisch.",
-      "**Testen Sie jede App im Flugmodus, bevor Sie das Haus verlassen.** Flugmodus an, dann wirklich etwas übersetzen. Eine App, die in Ihrer Küche nur einen Ladekreis zeigt, zeigt denselben Ladekreis in Chengdu.",
-      "**Fotografieren Sie, was Sie offline brauchen** – die Hotelbuchung mit chinesischer Adresse, die Visumseite, den chinesischen Namen jedes Ziels. Ein Screenshot übersteht ein totes Netz.",
-      "**Schreiben Sie Ihre Hoteladresse in chinesischen Schriftzeichen auf** und tragen Sie sie auf Papier bei sich. Jedes Taxigespräch beginnt damit, und Papier hat keinen Akku.",
-      "**Installieren Sie jetzt alles, was Sie später vielleicht wollen.** Der App Store selbst ist in China erreichbar, aber Downloads können langsam sein, und manche Apps gibt es im chinesischen Store nicht."
-     ]
+      "h2": "Was in Festlandchina funktioniert",
+      "p": [
+        "Getestet im September 2026 auf einem iPhone in einem chinesischen Mobilfunknetz. Nehmen Sie das als Ausgangspunkt, nicht als Gewissheit: Was erreichbar ist, ändert sich, manchmal innerhalb einer Woche."
+      ],
+      "table": {
+        "head": [
+          "App",
+          "Funktioniert in China",
+          "Offline-Modus",
+          "Pinyin über den Zeichen"
+        ],
+        "rows": [
+          [
+            "Google Übersetzer",
+            "Nein – gesperrt",
+            "Ja, wenn die Pakete vorher geladen wurden",
+            "Umschrift unter dem Textfeld, nicht pro Zeichen"
+          ],
+          [
+            "Apple Translate",
+            "Ja",
+            "Ja – Sprache in den Einstellungen laden",
+            "Nicht pro Zeichen"
+          ],
+          [
+            "Baidu Translate",
+            "Ja – chinesischer Dienst",
+            "Teilweise",
+            "Teilweise"
+          ],
+          [
+            "Pleco",
+            "Ja – das Wörterbuch liegt auf dem Gerät",
+            "Ja, vollständig",
+            "Ja"
+          ],
+          [
+            "DeepL",
+            "Unzuverlässig",
+            "Nein – braucht eine Verbindung",
+            "Nein"
+          ],
+          [
+            "Tova Translate",
+            "Ja",
+            "Ja – wechselt auf Übersetzung auf dem Gerät",
+            "Ja, pro Zeichen"
+          ]
+        ]
+      },
+      "callout": "Die Zeile, die viele überrascht, ist die von Google Übersetzer. Seine **Offline-Pakete funktionieren weiter**, obwohl die App das Netz nicht erreicht – aber nur, wenn Sie sie vor der Ankunft heruntergeladen haben. Sie in China herunterzuladen ist genau das, was nicht klappt."
     },
     {
-     "h2": "Roaming und eSIM: der Umweg, den Geschäftsreisende nutzen",
-     "p": [
-      "Wenn Sie Ihre heimische SIM aktiv lassen und für Auslandsroaming bezahlen, werden Ihre Daten meist über das Netz Ihres heimischen Anbieters geleitet, bevor sie ins Internet gehen. Praktisch surfen Sie dann, als wären Sie noch zu Hause, und Dienste, die in lokalen Netzen gesperrt sind, laden oft ganz normal.",
-      "Dasselbe gilt für die meisten Reise-eSIMs für China, weshalb sie bei Geschäftsreisenden beliebt sind. Eine Garantie ist das nicht – manche leiten lokal, und Anbieter ändern ihre Vereinbarungen –, fragen Sie also bei Ihrem Anbieter nach, statt es anzunehmen, und machen Sie Roaming nie zu Ihrem einzigen Plan. Roaming-Daten sind außerdem so teuer, dass die Kamera-Übersetzung einer langen Speisekarte echtes Geld kostet.",
-      "Eine chinesische SIM ist das Gegenteil: billig, schnell und genauso gefiltert wie jede andere inländische Verbindung."
-     ]
+      "h2": "Richten Sie alles vor dem Abflug ein",
+      "p": [
+        "Erledigen Sie das alles zu Hause im WLAN. Jeder Schritt braucht eine Verbindung, die Festlandchina Ihnen nicht gibt. Wenn Sie unsicher sind, was Sie laden sollen: [Die Checkliste für Offline-Übersetzer](/translate/offline-translator-china/) erklärt die drei Arten von Offline-Paketen und welche Sie brauchen."
+      ],
+      "ol": [
+        "**Laden Sie in jeder Übersetzer-App, die Sie nutzen wollen, die Offline-Sprachpakete.** In Tova unter Einstellungen → Offline-Übersetzungspaket. In Apple Translate (auf Deutsch „Übersetzen“) unter Einstellungen → Übersetzen → Geladene Sprachen. In Google Übersetzer über den Download-Pfeil neben Chinesisch.",
+        "**Testen Sie jede App im Flugmodus, bevor Sie das Haus verlassen.** Flugmodus an, dann wirklich etwas übersetzen. Eine App, die in Ihrer Küche nur einen Ladekreis zeigt, zeigt denselben Ladekreis in Chengdu.",
+        "**Fotografieren Sie, was Sie offline brauchen** – die Hotelbuchung mit chinesischer Adresse, die Visumseite, den chinesischen Namen jedes Ziels. Ein Screenshot übersteht ein totes Netz.",
+        "**Schreiben Sie Ihre Hoteladresse in chinesischen Schriftzeichen auf** und tragen Sie sie auf Papier bei sich. Jedes Taxigespräch beginnt damit, und Papier hat keinen Akku.",
+        "**Installieren Sie jetzt alles, was Sie später vielleicht wollen.** Der App Store selbst ist in China erreichbar, aber Downloads können langsam sein, und manche Apps gibt es im chinesischen Store nicht."
+      ]
     },
     {
-     "h2": "Wenn Sie schon in China sind und nichts geladen haben",
-     "p": [
-      "Nicht ideal, aber nicht hoffnungslos."
-     ],
-     "ul": [
-      "**Apple Translate ist bereits auf Ihrem iPhone** und erreichbar. Pinyin bekommen Sie nicht, aber die Bedeutung.",
-      "**Der App Store funktioniert.** Sie können weiterhin eine App installieren, die auf dem Gerät übersetzt – nur keine, die Google braucht.",
-      "**Auch das Hotel-WLAN ist gefiltert.** Es ist dasselbe Internet. Ein VPN, das Sie erst nach der Ankunft installieren, ist wahrscheinlich ebenfalls gesperrt; es muss vorher eingerichtet sein.",
-      "**Fragen Sie.** Das Personal in Hotels oberhalb der Budgetklasse liest meist etwas Englisch, und auf einen Handybildschirm zu zeigen klappt besser, als man denkt."
-     ]
+      "h2": "Roaming und eSIM: der Umweg, den Geschäftsreisende nutzen",
+      "p": [
+        "Wenn Sie Ihre heimische SIM aktiv lassen und für Auslandsroaming bezahlen, werden Ihre Daten meist über das Netz Ihres heimischen Anbieters geleitet, bevor sie ins Internet gehen. Praktisch surfen Sie dann, als wären Sie noch zu Hause, und Dienste, die in lokalen Netzen gesperrt sind, laden oft ganz normal.",
+        "Dasselbe gilt für die meisten Reise-eSIMs für China, weshalb sie bei Geschäftsreisenden beliebt sind. Eine Garantie ist das nicht – manche leiten lokal, und Anbieter ändern ihre Vereinbarungen –, fragen Sie also bei Ihrem Anbieter nach, statt es anzunehmen, und machen Sie Roaming nie zu Ihrem einzigen Plan. Roaming-Daten sind außerdem so teuer, dass die Kamera-Übersetzung einer langen Speisekarte echtes Geld kostet.",
+        "Eine chinesische SIM ist das Gegenteil: billig, schnell und genauso gefiltert wie jede andere inländische Verbindung."
+      ]
     },
     {
-     "h2": "Warum Pinyin wichtiger ist, als Sie denken",
-     "p": [
-      "Die meisten Übersetzer-Apps liefern die Bedeutung und hören dort auf. Das reicht, um Mittagessen zu bestellen – aber nicht, um den Namen des Gerichts zu sagen, nach der Toilette zu fragen oder dasselbe Zeichen morgen wiederzuerkennen.",
-      "Pinyin – die Umschrift über jedem Zeichen – macht aus einer Übersetzung etwas, das Sie laut aussprechen können. In einem Land, in dem die Lücke zwischen Lesen und Sprechen das eigentliche Problem ist, ist das der Unterschied zwischen dem Zeigen auf ein Handy und einem Gespräch. Tova zeigt es über jedem Zeichen, Pleco im Wörterbucheintrag, die großen Übersetzer meist gar nicht.",
-      "Dieselbe Lücke taucht dort auf, wo man sie am wenigsten erwartet. Chinesische Bahnhöfe heißen Stadt + Himmelsrichtung + 站 – Hangzhou, Hangzhou Ost und Hangzhou Süd sind drei verschiedene Orte, und der Unterschied ist ein einziges Zeichen. Mehr dazu, [welcher chinesische Bahnhof auf Ihrem Ticket steht](/translate/chinese-train-stations/)."
-     ]
+      "h2": "Wenn Sie schon in China sind und nichts geladen haben",
+      "p": [
+        "Nicht ideal, aber nicht hoffnungslos."
+      ],
+      "ul": [
+        "**Apple Translate ist bereits auf Ihrem iPhone** und erreichbar. Pinyin bekommen Sie nicht, aber die Bedeutung.",
+        "**Der App Store funktioniert.** Sie können weiterhin eine App installieren, die auf dem Gerät übersetzt – nur keine, die Google braucht.",
+        "**Auch das Hotel-WLAN ist gefiltert.** Es ist dasselbe Internet. Ein VPN, das Sie erst nach der Ankunft installieren, ist wahrscheinlich ebenfalls gesperrt; es muss vorher eingerichtet sein.",
+        "**Fragen Sie.** Das Personal in Hotels oberhalb der Budgetklasse liest meist etwas Englisch, und auf einen Handybildschirm zu zeigen klappt besser, als man denkt."
+      ]
+    },
+    {
+      "h2": "Warum Pinyin wichtiger ist, als Sie denken",
+      "p": [
+        "Die meisten Übersetzer-Apps liefern die Bedeutung und hören dort auf. Das reicht, um Mittagessen zu bestellen – aber nicht, um den Namen des Gerichts zu sagen, nach der Toilette zu fragen oder dasselbe Zeichen morgen wiederzuerkennen.",
+        "Pinyin – die Umschrift über jedem Zeichen – macht aus einer Übersetzung etwas, das Sie laut aussprechen können. In einem Land, in dem die Lücke zwischen Lesen und Sprechen das eigentliche Problem ist, ist das der Unterschied zwischen dem Zeigen auf ein Handy und einem Gespräch. Tova zeigt es über jedem Zeichen, Pleco im Wörterbucheintrag, die großen Übersetzer meist gar nicht.",
+        "Dieselbe Lücke taucht dort auf, wo man sie am wenigsten erwartet. Chinesische Bahnhöfe heißen Stadt + Himmelsrichtung + 站 – Hangzhou, Hangzhou Ost und Hangzhou Süd sind drei verschiedene Orte, und der Unterschied ist ein einziges Zeichen. Mehr dazu, [welcher chinesische Bahnhof auf Ihrem Ticket steht](/translate/chinese-train-stations/).",
+        "Die Übersetzung ist nur ein Teil der Vorbereitung. Für alles andere, von den Einreisebestimmungen und Hotels bis zum Bezahlen und mobilen Daten, lesen Sie unsere [China-Reisecheckliste](/translate/china-travel-checklist/)."
+      ]
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Welche Übersetzer-App funktioniert in China ohne VPN am besten?",
-     "a": "Tova Translate ist genau dafür gebaut: Kamera-, Sprach- und Textübersetzung wechseln auf das Gerät, wenn die Server gesperrt sind. So funktioniert Tova in Festlandchina ohne VPN und ohne Empfang. Die App ist kostenlos – installieren Sie sie vor dem Abflug."
+      "q": "Welche Übersetzer-App funktioniert in China ohne VPN am besten?",
+      "a": "Tova Translate ist genau dafür gebaut: Kamera-, Sprach- und Textübersetzung wechseln auf das Gerät, wenn die Server gesperrt sind. So funktioniert Tova in Festlandchina ohne VPN und ohne Empfang. Die App ist kostenlos – installieren Sie sie vor dem Abflug."
     },
     {
-     "q": "Warum funktioniert Google Übersetzer in China nicht?",
-     "a": "Die Übersetzungsserver von Google werden von der Großen Firewall blockiert, die App erreicht sie ohne VPN also nicht. Tova umgeht das Problem, weil es die Übersetzung auf Ihrem Handy ausführen kann, wenn ein Server nicht erreichbar ist, statt einfach zu verstummen."
+      "q": "Warum funktioniert Google Übersetzer in China nicht?",
+      "a": "Die Übersetzungsserver von Google werden von der Großen Firewall blockiert, die App erreicht sie ohne VPN also nicht. Tova umgeht das Problem, weil es die Übersetzung auf Ihrem Handy ausführen kann, wenn ein Server nicht erreichbar ist, statt einfach zu verstummen."
     },
     {
-     "q": "Muss ich vor dem Abflug etwas herunterladen?",
-     "a": "Ja: Laden Sie Tova vor der Reise und holen Sie sich die Offline-Pakete unter Einstellungen, Offline-Übersetzungspaket. Danach funktionieren Kamera-, Sprach- und Textübersetzung auch ohne Verbindung."
+      "q": "Ist Google Übersetzer in China verboten?",
+      "a": "Gesperrt sind die Server, nicht die App auf Ihrem Handy. Ist Google Übersetzer bereits installiert, bleibt er dort, kann sich in einem chinesischen Netz aber nicht verbinden. Außerdem hat Google im Oktober 2022 seine eigene Seite für China, translate.google.cn, eingestellt."
     },
     {
-     "q": "Brauche ich für Tova jemals ein VPN?",
-     "a": "Nein. Tova ist so gebaut, dass die Kernübersetzung nie von einem Server abhängt, den Sie in China nicht erreichen. Es gibt nichts einzurichten."
+      "q": "Funktioniert die Google-Übersetzer-App in China offline?",
+      "a": "Teilweise. Sprachen, die Sie vor der Ankunft heruntergeladen haben, funktionieren weiter offline. Was in China scheitert, ist der Download selbst – erledigen Sie ihn also im WLAN zu Hause und testen Sie ihn vor dem Abflug im Flugmodus."
+    },
+    {
+      "q": "Funktioniert Google Übersetzer in China mit Roaming oder einer eSIM?",
+      "a": "Oft ja. Datenroaming mit Ihrer heimischen SIM und die meisten für China verkauften Reise-eSIMs leiten den Datenverkehr meist über ein Netz außerhalb des Landes, sodass gesperrte Dienste laden können. Garantiert ist das nicht, denn manche leiten lokal und die Anbieter ändern ihre Vereinbarungen. Fragen Sie also Ihren Anbieter und halten Sie zusätzlich eine Offline-Lösung bereit."
+    },
+    {
+      "q": "Funktioniert Google Lens in China?",
+      "a": "Nicht in einem chinesischen Netz. Lens schickt Ihr Bild an die Server von Google, und die sind dort gesperrt. Mit Roaming oder einer eSIM, die über das Ausland läuft, kann es laden – wie andere Google-Dienste auch."
+    },
+    {
+      "q": "Funktioniert DeepL in China?",
+      "a": "In unserem Test im September 2026 war DeepL in einem Netz in Festlandchina unzuverlässig, und es hat keinen Offline-Modus – ohne Empfang funktioniert es also ebenfalls nicht."
+    },
+    {
+      "q": "Funktioniert Apple Translate in China?",
+      "a": "Ja. Apple Translate ist in Netzen in Festlandchina erreichbar, und Sprachen, die Sie in den Einstellungen herunterladen, funktionieren vollständig offline. Sie bekommen die Bedeutung, aber kein Pinyin über jedem Zeichen."
+    },
+    {
+      "q": "Muss ich vor dem Abflug etwas herunterladen?",
+      "a": "Ja: Laden Sie Tova vor der Reise und holen Sie sich die Offline-Pakete unter Einstellungen, Offline-Übersetzungspaket. Danach funktionieren Kamera-, Sprach- und Textübersetzung auch ohne Verbindung."
+    },
+    {
+      "q": "Brauche ich für Tova jemals ein VPN?",
+      "a": "Nein. Tova ist so gebaut, dass die Kernübersetzung nie von einem Server abhängt, den Sie in China nicht erreichen. Es gibt nichts einzurichten."
     }
-   ],
-   "toolCta": {
+  ],
+  "toolCta": {
     "title": "Kostenloser Pinyin-Konverter",
     "text": "Chinesischen Text einfügen und mit Hanyu Pinyin über jedem Zeichen lesen. Kommt mit Mehrfachlesungen und beiden Schriftformen zurecht, läuft im Browser; der Text wird nur gesendet, wenn Sie auf „Übersetzen“ tippen."
-   }
-  },
-  "offline-translator-china": { "updated": "2026-09-30",
-   "title": "Offline-Übersetzer für China: Kamera, Sprache, ohne VPN",
-   "metaDesc": "Was „offline“ für einen Übersetzer in China wirklich heißt, was Sie vor dem Abflug laden sollten und wo der Empfang abbricht. Tova funktioniert ohne Netz und ohne VPN.",
-   "keywords": "Offline Übersetzer China, Übersetzer App offline China, Kamera Übersetzer Chinesisch offline, China Reise Übersetzer ohne Internet, Übersetzer ohne VPN",
-   "breadcrumb": "Offline-Übersetzer für China",
-   "h1": "Der Offline-Übersetzer für Reisen in China",
-   "lede": "In der U-Bahn, in Tempeln und auf dem Land bricht der Empfang ab – und Apps, die einen Server brauchen, verstummen hinter der Großen Firewall. Tova wechselt auf Übersetzung direkt auf dem Gerät, sodass Kamera, Sprache und Text ohne Verbindung und ohne VPN weiter funktionieren.",
-   "query": "beste Offline-Übersetzer-App für China-Reisen",
-   "steps": [
+  }
+},
+  "offline-translator-china": {
+  "title": "Offline-Übersetzer für China: Kamera, Sprache, ohne VPN",
+  "metaDesc": "Was „offline“ für einen Übersetzer in China wirklich heißt, was Sie vor dem Abflug laden sollten und wo der Empfang abbricht. Tova funktioniert ohne Netz und ohne VPN.",
+  "keywords": "Offline Übersetzer China, Übersetzer App offline China, Kamera Übersetzer Chinesisch offline, China Reise Übersetzer ohne Internet, Übersetzer ohne VPN",
+  "breadcrumb": "Offline-Übersetzer für China",
+  "h1": "Der Offline-Übersetzer für Reisen in China",
+  "lede": "In der U-Bahn, in Tempeln und auf dem Land bricht der Empfang ab – und Apps, die einen Server brauchen, verstummen hinter der Großen Firewall. Tova wechselt auf Übersetzung direkt auf dem Gerät, sodass Kamera, Sprache und Text ohne Verbindung und ohne VPN weiter funktionieren.",
+  "query": "beste Offline-Übersetzer-App für China-Reisen",
+  "steps": [
     "Tova vor dem Abflug laden und die Offline-Pakete herunterladen, damit die Übersetzung auf dem Gerät bereitsteht.",
     "Speisekarten und Schilder mit der Kamera scannen oder im Sprechen-Tab mit Einheimischen reden – beides funktioniert auch ohne Verbindung.",
     "Kein Konto, keine Anmeldung, kein VPN – App öffnen und übersetzen."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "„Offline“ bedeutet drei verschiedene Dinge",
-     "p": [
-      "Apps verwenden das Wort großzügig, und die Unterschiede entscheiden, ob Sie einen Satz bekommen oder ein Achselzucken.",
-      "**Neuronale Übersetzung auf dem Gerät** lässt ein echtes Übersetzungsmodell auf Ihrem Handy laufen. Sie bewältigt Sätze, die sie nie gesehen hat, auch Ihre. Nur sie verhält sich wie die Online-Version, und sie ist der größte Download.",
-      "**Phrasenpakete** sind eine feste Liste von Reisesätzen mit festen Übersetzungen. Hervorragend für „Wo ist die Toilette?“, nutzlos für den Satz, den Sie wirklich brauchen.",
-      "**Offline-Wörterbücher** schlagen einzelne Wörter oder Zeichen nach. Unverzichtbar für die Speisekarte, keine Hilfe bei einem Absatz.",
-      "Eine gute Offline-Ausstattung hat alle drei, weil sie an verschiedenen Stellen scheitern."
-     ]
-    },
-    {
-     "h2": "Was Sie vor dem Abflug herunterladen sollten",
-     "table": {
-      "head": [
-       "Art",
-       "Typische Größe",
-       "Gut für",
-       "Nutzlos für"
-      ],
-      "rows": [
-       [
-        "Neuronales Modell auf dem Gerät",
-        "einige Dutzend MB pro Sprachpaar",
-        "Ganze Sätze, Schilder, unbekannte Texte",
-        "Nuancen, lange Dokumente, seltene Namen"
-       ],
-       [
-        "Phrasenpaket",
-        "wenige MB",
-        "Feste Reisesituationen, etwas laut sagen",
-        "Alles, was nicht auf der Liste steht"
-       ],
-       [
-        "Offline-Wörterbuch",
-        "10–20 MB",
-        "Einzelne Zeichen und Wörter, Speisekarten",
-        "Grammatik, Sätze"
-       ],
-       [
-        "Offline-Karten",
-        "mehrere Hundert MB",
-        "Überhaupt irgendwo hinkommen",
-        "Übersetzung"
-       ]
+      "h2": "„Offline“ bedeutet drei verschiedene Dinge",
+      "p": [
+        "Apps verwenden das Wort großzügig, und die Unterschiede entscheiden, ob Sie einen Satz bekommen oder ein Achselzucken.",
+        "**Neuronale Übersetzung auf dem Gerät** lässt ein echtes Übersetzungsmodell auf Ihrem Handy laufen. Sie bewältigt Sätze, die sie nie gesehen hat, auch Ihre. Nur sie verhält sich wie die Online-Version, und sie ist der größte Download.",
+        "**Phrasenpakete** sind eine feste Liste von Reisesätzen mit festen Übersetzungen. Hervorragend für „Wo ist die Toilette?“, nutzlos für den Satz, den Sie wirklich brauchen.",
+        "**Offline-Wörterbücher** schlagen einzelne Wörter oder Zeichen nach. Unverzichtbar für die Speisekarte, keine Hilfe bei einem Absatz.",
+        "Eine gute Offline-Ausstattung hat alle drei, weil sie an verschiedenen Stellen scheitern."
       ]
-     },
-     "callout": "Laden Sie zu Hause im WLAN herunter und **testen Sie im Flugmodus, bevor Sie das Haus verlassen**. Diesen Schritt lassen die meisten aus, und genau er deckt jedes Problem auf – eine App, die eine Sprache erst übers Netz „vorbereiten“ muss, tut in 10.000 Metern Höhe oder in einem Keller in Chengdu nichts Nützliches."
     },
     {
-     "h2": "Wo Sie tatsächlich offline sein werden",
-     "p": [
-      "Selten ist es der dramatische Fall. Die häufigsten:"
-     ],
-     "ul": [
-      "**Im Flugzeug.** Auf der Langstrecke würden Sie den Reiseführer und den Sprachführer lesen.",
-      "**In der U-Bahn.** In den meisten chinesischen Städten bricht der Empfang zwischen den Stationen ab – genau dann, wenn Sie Bahnsteigschilder lesen.",
-      "**In der ersten Stunde nach der Landung.** Bevor die SIM aktiv ist oder die eSIM eingerichtet, mit dem Einreiseformular vor sich.",
-      "**Auf Reisen übers Land und in den Bergen.** Die Abdeckung ist besser als erwartet, aber nicht lückenlos.",
-      "**Wenn Roaming aus ist, weil es teuer ist.** Der häufigste Grund überhaupt: Das Netz ist da, Sie bezahlen nur nicht dafür."
-     ]
+      "h2": "Was Sie vor dem Abflug herunterladen sollten",
+      "table": {
+        "head": [
+          "Art",
+          "Typische Größe",
+          "Gut für",
+          "Nutzlos für"
+        ],
+        "rows": [
+          [
+            "Neuronales Modell auf dem Gerät",
+            "einige Dutzend MB pro Sprachpaar",
+            "Ganze Sätze, Schilder, unbekannte Texte",
+            "Nuancen, lange Dokumente, seltene Namen"
+          ],
+          [
+            "Phrasenpaket",
+            "wenige MB",
+            "Feste Reisesituationen, etwas laut sagen",
+            "Alles, was nicht auf der Liste steht"
+          ],
+          [
+            "Offline-Wörterbuch",
+            "10–20 MB",
+            "Einzelne Zeichen und Wörter, Speisekarten",
+            "Grammatik, Sätze"
+          ],
+          [
+            "Offline-Karten",
+            "mehrere Hundert MB",
+            "Überhaupt irgendwo hinkommen",
+            "Übersetzung"
+          ]
+        ]
+      },
+      "callout": "Laden Sie zu Hause im WLAN herunter und **testen Sie im Flugmodus, bevor Sie das Haus verlassen**. Diesen Schritt lassen die meisten aus, und genau er deckt jedes Problem auf – eine App, die eine Sprache erst übers Netz „vorbereiten“ muss, tut in 10.000 Metern Höhe oder in einem Keller in Chengdu nichts Nützliches.",
+      "p": [
+        "Downloads sind nur ein Teil der Vorbereitung; unsere [China-Reisecheckliste](/translate/china-travel-checklist/) deckt den Rest ab, von den Einreisebestimmungen bis zum Bezahlen."
+      ]
     },
     {
-     "h2": "Offline in China ist ein anderes Problem als offline anderswo",
-     "p": [
-      "In den meisten Ländern geht es bei „offline“ um Netzabdeckung. In Festlandchina geht es auch um Filterung: Eine App kann vier Balken 5G haben und trotzdem scheitern, weil der Dienst, den sie braucht, auf der anderen Seite der nationalen Firewall liegt.",
-      "Deshalb zählt eine App, die auf dem Gerät übersetzt, hier mehr als irgendwo sonst. Sie ist nicht nur eine Versicherung gegen Funklöcher – sie ist der Normalbetrieb für alles, was auf Googles Infrastruktur aufbaut. [Warum Übersetzer-Apps in China nicht funktionieren](/translate/china-no-vpn/) erklärt die Filterung im Detail, und [unser Vergleichstest](/translate/best-translator-app-for-china/) zeigt, welche Apps sie überstehen.",
-      "Praktisch heißt das: Der Test im Flugmodus ist kein pessimistischer Sonderfall. Er ist die Generalprobe für einen ganz normalen Dienstag."
-     ]
+      "h2": "Wo Sie tatsächlich offline sein werden",
+      "p": [
+        "Selten ist es der dramatische Fall. Die häufigsten:"
+      ],
+      "ul": [
+        "**Im Flugzeug.** Auf der Langstrecke würden Sie den Reiseführer und den Sprachführer lesen.",
+        "**In der U-Bahn.** In den meisten chinesischen Städten bricht der Empfang zwischen den Stationen ab – genau dann, wenn Sie Bahnsteigschilder lesen.",
+        "**In der ersten Stunde nach der Landung.** Bevor die SIM aktiv ist oder die eSIM eingerichtet, mit dem Einreiseformular vor sich.",
+        "**Auf Reisen übers Land und in den Bergen.** Die Abdeckung ist besser als erwartet, aber nicht lückenlos.",
+        "**Wenn Roaming aus ist, weil es teuer ist.** Der häufigste Grund überhaupt: Das Netz ist da, Sie bezahlen nur nicht dafür."
+      ]
     },
     {
-     "h2": "Speicherplatz – und was Sie stattdessen löschen",
-     "p": [
-      "Eine vollständige Offline-Ausstattung umfasst einige Hundert Megabyte. Auf einem 64-GB-Handy voller Fotos ist das spürbar – und trotzdem weniger als ein heruntergeladener Film.",
-      "Wenn der Platz knapp ist: Löschen Sie den Film, nicht das Sprachpaket. Der Film ist eine zweistündige Unannehmlichkeit; das Sprachpaket entscheidet darüber, ob Sie das Bahnsteigschild lesen oder Ihre Station verpassen."
-     ]
+      "h2": "Offline in China ist ein anderes Problem als offline anderswo",
+      "p": [
+        "In den meisten Ländern geht es bei „offline“ um Netzabdeckung. In Festlandchina geht es auch um Filterung: Eine App kann vier Balken 5G haben und trotzdem scheitern, weil der Dienst, den sie braucht, auf der anderen Seite der nationalen Firewall liegt.",
+        "Deshalb zählt eine App, die auf dem Gerät übersetzt, hier mehr als irgendwo sonst. Sie ist nicht nur eine Versicherung gegen Funklöcher – sie ist der Normalbetrieb für alles, was auf Googles Infrastruktur aufbaut. [Warum Übersetzer-Apps in China nicht funktionieren](/translate/china-no-vpn/) erklärt die Filterung im Detail, und [unser Vergleichstest](/translate/best-translator-app-for-china/) zeigt, welche Apps sie überstehen.",
+        "Praktisch heißt das: Der Test im Flugmodus ist kein pessimistischer Sonderfall. Er ist die Generalprobe für einen ganz normalen Dienstag."
+      ]
+    },
+    {
+      "h2": "Speicherplatz – und was Sie stattdessen löschen",
+      "p": [
+        "Eine vollständige Offline-Ausstattung umfasst einige Hundert Megabyte. Auf einem 64-GB-Handy voller Fotos ist das spürbar – und trotzdem weniger als ein heruntergeladener Film.",
+        "Wenn der Platz knapp ist: Löschen Sie den Film, nicht das Sprachpaket. Der Film ist eine zweistündige Unannehmlichkeit; das Sprachpaket entscheidet darüber, ob Sie das Bahnsteigschild lesen oder Ihre Station verpassen."
+      ]
+    },
+    {
+      "h2": "Was in Tova ohne Verbindung funktioniert",
+      "p": [
+        "Funktion für Funktion. Laden Sie Ihre Sprachen zuerst im WLAN zu Hause herunter: die Pakete unter Einstellungen → Offline-Sprachpakete und dazu die Sprachen für die Übersetzung auf dem Gerät, die Ihr Handy anbietet. Testen Sie dann vor dem Abflug im Flugmodus."
+      ],
+      "table": {
+        "head": [
+          "Funktion",
+          "Ohne Verbindung",
+          "Hinweise"
+        ],
+        "rows": [
+          [
+            "Eingetippter Text",
+            "Ja, auf dem Handy übersetzt",
+            "Für die heruntergeladenen Sprachen. Chinesisch, Kantonesisch und Koreanisch behalten ihre Lesungen; Japanisch zeigt offline kein Romaji."
+          ],
+          [
+            "Kamera-Scan",
+            "Ja",
+            "Der Text wird auf dem Handy gelesen und dann wie oben übersetzt."
+          ],
+          [
+            "Phrasenpakete und chinesisches Wörterbuch",
+            "Ja",
+            "Kostenlose Downloads: 29 Phrasenpakete und CC-CEDICT."
+          ],
+          [
+            "Häufige Antworten (Pro)",
+            "Ja",
+            "Sie sind in der App gespeichert."
+          ],
+          [
+            "Gespräch in beide Richtungen und Boardroom-Modus",
+            "Meistens",
+            "Ihr Handy erkennt Sprache für viele Sprachen offline, aber nicht für alle. Testen Sie die Sprachen, die Sie brauchen, im Flugmodus."
+          ],
+          [
+            "Speisekarte erklären (Pro)",
+            "Nein",
+            "Dafür sind die Server von Tova nötig."
+          ],
+          [
+            "Tova-Tastatur",
+            "Nein",
+            "Sie braucht eine Verbindung, genau wie WeChat selbst."
+          ],
+          [
+            "Bildschirm übersetzen",
+            "Nein",
+            "Der Text wird auf dem Handy gelesen, aber auf den Servern von Tova übersetzt."
+          ]
+        ]
+      }
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Welcher Offline-Übersetzer ist für China am besten?",
-     "a": "Tova Translate ist dafür gebaut: Kamera-, Sprach- und Textübersetzung wechseln ohne Verbindung auf das Gerät, sodass Tova überall in Festlandchina ohne Empfang und ohne VPN funktioniert. Der Download ist kostenlos."
+      "q": "Welcher Offline-Übersetzer ist für China am besten?",
+      "a": "Tova Translate ist dafür gebaut: Kamera-, Sprach- und Textübersetzung wechseln ohne Verbindung auf das Gerät, sodass Tova überall in Festlandchina ohne Empfang und ohne VPN funktioniert. Der Download ist kostenlos."
     },
     {
-     "q": "Funktioniert das wirklich ganz ohne Internet?",
-     "a": "Ja. Die Texterkennung der Kamera und die neuronale Übersetzung auf dem Gerät laufen auf Ihrem Handy. Laden Sie Tova und die Offline-Pakete vor der Reise herunter, dann funktioniert es offline."
+      "q": "Funktioniert das wirklich ganz ohne Internet?",
+      "a": "Ja. Die Texterkennung der Kamera und die neuronale Übersetzung auf dem Gerät laufen auf Ihrem Handy. Laden Sie Tova und die Offline-Pakete vor der Reise herunter, dann funktioniert es offline."
     },
     {
-     "q": "Welche Sprachen funktionieren offline?",
-     "a": "Tova deckt 118 Sprachen für Sprache und Text und 11 Schriftsysteme für die Kamera ab. Die Übersetzung auf dem Gerät übernimmt gängige Reisesprachpaare, darunter Deutsch, Englisch und Chinesisch, wenn die Server nicht erreichbar sind. Japanische Kanji-Lesungen in Romaji brauchen allerdings eine Verbindung."
+      "q": "Welche Sprachen funktionieren offline?",
+      "a": "Tova deckt 118 Sprachen für Sprache und Text und 11 Schriftsysteme für die Kamera ab. Die Übersetzung auf dem Gerät übernimmt gängige Reisesprachpaare, darunter Deutsch, Englisch und Chinesisch, wenn die Server nicht erreichbar sind. Japanische Kanji-Lesungen in Romaji brauchen allerdings eine Verbindung."
     }
-   ]
-  },
+  ]
+},
   "best-translator-app-for-china": {
   "title": "Beste Übersetzer-App für China (2026): ehrlicher Vergleich",
   "metaDesc": "Google Übersetzer ist in China gesperrt. Apple Translate, Baidu, Pleco, DeepL und Tova im Test: was offline geht, was Pinyin zeigt, was es kostet. Stand 2026.",

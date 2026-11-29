@@ -84,723 +84,811 @@
 },
  "guides": {
   "chinese-menu": {
-   "title": "Tradurre un menu cinese con la fotocamera e il pinyin",
-   "metaDesc": "Leggi un menu cinese senza sapere il cinese: 50 caratteri che vedrai davvero, con pinyin e significato, frasi per le allergie e come ordinare. Funziona offline.",
-   "keywords": "tradurre menu cinese, traduttore menu cinese, traduttore cinese fotocamera, scansionare menu cinese, app per tradurre menu, menu cinese con pinyin, ordinare al ristorante in Cina",
-   "breadcrumb": "Tradurre un menu cinese",
-   "h1": "Tradurre un menu cinese con il telefono",
-   "lede": "Inquadra il menu e premi il pulsante di scatto: Tova ti restituisce ogni piatto in italiano e mette il vero Hanyu Pinyin sopra ogni carattere, così puoi dirlo al cameriere. Niente da digitare, nessun segnale necessario.",
-   "query": "tradurre un menu cinese",
-   "steps": [
+  "title": "Tradurre un menu cinese con la fotocamera e il pinyin",
+  "metaDesc": "Leggi un menu cinese senza sapere il cinese: 50 caratteri che vedrai davvero, con pinyin e significato, frasi per le allergie e come ordinare. Funziona offline.",
+  "keywords": "tradurre menu cinese, traduttore menu cinese, traduttore cinese fotocamera, scansionare menu cinese, app per tradurre menu, menu cinese con pinyin, ordinare al ristorante in Cina",
+  "breadcrumb": "Tradurre un menu cinese",
+  "h1": "Tradurre un menu cinese con il telefono",
+  "lede": "Inquadra il menu e premi il pulsante di scatto: Tova ti restituisce ogni piatto in italiano e mette il vero Hanyu Pinyin sopra ogni carattere, così puoi dirlo al cameriere. Niente da digitare, nessun segnale necessario.",
+  "query": "tradurre un menu cinese",
+  "steps": [
     "Apri Tova, inquadra il menu e premi il pulsante di scatto per tradurlo.",
     "Tova traduce ogni piatto in italiano e mostra il vero Hanyu Pinyin sopra ogni carattere, con l'audio da ascoltare con un tocco.",
     "Salva i piatti che ti piacciono nei Preferiti per mostrarli al cameriere o riordinarli la volta successiva."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "Un menu cinese è una formula, non un elenco",
-     "p": [
-      "Quasi tutti i nomi dei piatti sono costruiti allo stesso modo: **metodo di cottura + ingrediente principale + taglio o sapore**. 红烧牛肉 è manzo (牛肉) brasato alla rossa (红烧). 清蒸鱼 è pesce (鱼) cotto al vapore al naturale (清蒸). 麻辣豆腐 è tofu (豆腐) piccante che addormenta la lingua (麻辣).",
-      "Impara una quarantina di caratteri e smetti di leggere nomi di piatti per iniziare a leggere ricette. Non saprai esattamente cosa arriverà in tavola, ma saprai se è fritto o al vapore, se è maiale o pesce, e se ti farà soffrire.",
-      "Le tabelle qui sotto raccolgono i caratteri che vale la pena conoscere, nell'ordine in cui compaiono di solito in un nome."
-     ]
-    },
-    {
-     "h2": "Prima viene il metodo di cottura",
-     "table": {
-      "head": [
-       "Caratteri",
-       "Pinyin",
-       "Significato"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "炒",
-        "chǎo",
-        "Saltato in padella: il metodo standard, veloce e a fuoco vivo"
-       ],
-       [
-        "炸",
-        "zhá",
-        "Fritto in olio abbondante"
-       ],
-       [
-        "蒸",
-        "zhēng",
-        "Al vapore"
-       ],
-       [
-        "煮",
-        "zhǔ",
-        "Bollito"
-       ],
-       [
-        "烤",
-        "kǎo",
-        "Arrosto o alla griglia"
-       ],
-       [
-        "红烧",
-        "hóngshāo",
-        "Brasato alla rossa con salsa di soia e zucchero: ricco, scuro, dolce e sapido"
-       ],
-       [
-        "清蒸",
-        "qīngzhēng",
-        "Al vapore al naturale, di solito pesce intero"
-       ],
-       [
-        "干煸",
-        "gānbiān",
-        "Saltato a secco finché i bordi diventano croccanti"
-       ],
-       [
-        "凉拌",
-        "liángbàn",
-        "Condito a freddo: servito freddo, spesso crudo"
-       ],
-       [
-        "火锅",
-        "huǒguō",
-        "Hot pot: lo cuoci tu stesso al tavolo"
-       ]
+      "h2": "Un menu cinese è una formula, non un elenco",
+      "p": [
+        "Quasi tutti i nomi dei piatti sono costruiti allo stesso modo: **metodo di cottura + ingrediente principale + taglio o sapore**. 红烧牛肉 è manzo (牛肉) brasato alla rossa (红烧). 清蒸鱼 è pesce (鱼) cotto al vapore al naturale (清蒸). 麻辣豆腐 è tofu (豆腐) piccante che addormenta la lingua (麻辣).",
+        "Impara una quarantina di caratteri e smetti di leggere nomi di piatti per iniziare a leggere ricette. Non saprai esattamente cosa arriverà in tavola, ma saprai se è fritto o al vapore, se è maiale o pesce, e se ti farà soffrire.",
+        "Le tabelle qui sotto raccolgono i caratteri che vale la pena conoscere, nell'ordine in cui compaiono di solito in un nome."
       ]
-     }
     },
     {
-     "h2": "Poi la proteina",
-     "table": {
-      "head": [
-       "Caratteri",
-       "Pinyin",
-       "Significato"
+      "h2": "Prima viene il metodo di cottura",
+      "table": {
+        "head": [
+          "Caratteri",
+          "Pinyin",
+          "Significato"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "炒",
+            "chǎo",
+            "Saltato in padella: il metodo standard, veloce e a fuoco vivo"
+          ],
+          [
+            "炸",
+            "zhá",
+            "Fritto in olio abbondante"
+          ],
+          [
+            "蒸",
+            "zhēng",
+            "Al vapore"
+          ],
+          [
+            "煮",
+            "zhǔ",
+            "Bollito"
+          ],
+          [
+            "烤",
+            "kǎo",
+            "Arrosto o alla griglia"
+          ],
+          [
+            "红烧",
+            "hóngshāo",
+            "Brasato alla rossa con salsa di soia e zucchero: ricco, scuro, dolce e sapido"
+          ],
+          [
+            "清蒸",
+            "qīngzhēng",
+            "Al vapore al naturale, di solito pesce intero"
+          ],
+          [
+            "干煸",
+            "gānbiān",
+            "Saltato a secco finché i bordi diventano croccanti"
+          ],
+          [
+            "凉拌",
+            "liángbàn",
+            "Condito a freddo: servito freddo, spesso crudo"
+          ],
+          [
+            "火锅",
+            "huǒguō",
+            "Hot pot: lo cuoci tu stesso al tavolo"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Poi la proteina",
+      "table": {
+        "head": [
+          "Caratteri",
+          "Pinyin",
+          "Significato"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "牛肉",
+            "niúròu",
+            "Manzo"
+          ],
+          [
+            "猪肉",
+            "zhūròu",
+            "Maiale"
+          ],
+          [
+            "肉",
+            "ròu",
+            "Carne: da sola indica quasi sempre il maiale"
+          ],
+          [
+            "鸡",
+            "jī",
+            "Pollo"
+          ],
+          [
+            "鸭",
+            "yā",
+            "Anatra"
+          ],
+          [
+            "羊肉",
+            "yángròu",
+            "Agnello o montone"
+          ],
+          [
+            "鱼",
+            "yú",
+            "Pesce"
+          ],
+          [
+            "虾",
+            "xiā",
+            "Gamberi o gamberoni"
+          ],
+          [
+            "蟹",
+            "xiè",
+            "Granchio"
+          ],
+          [
+            "排骨",
+            "páigǔ",
+            "Costine di maiale"
+          ],
+          [
+            "肉丝",
+            "ròusī",
+            "Carne a listarelle"
+          ],
+          [
+            "肉片",
+            "ròupiàn",
+            "Carne a fettine"
+          ],
+          [
+            "肉末",
+            "ròumò",
+            "Carne tritata"
+          ],
+          [
+            "鸡蛋",
+            "jīdàn",
+            "Uovo"
+          ],
+          [
+            "内脏",
+            "nèizàng",
+            "Frattaglie"
+          ],
+          [
+            "腰花",
+            "yāohuā",
+            "Rognone"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Verdure, tofu e piatti base",
+      "table": {
+        "head": [
+          "Caratteri",
+          "Pinyin",
+          "Significato"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "米饭",
+            "mǐfàn",
+            "Riso bianco al vapore"
+          ],
+          [
+            "炒饭",
+            "chǎofàn",
+            "Riso fritto"
+          ],
+          [
+            "面",
+            "miàn",
+            "Noodles"
+          ],
+          [
+            "粥",
+            "zhōu",
+            "Congee: porridge di riso"
+          ],
+          [
+            "饺子",
+            "jiǎozi",
+            "Ravioli cinesi (jiaozi)"
+          ],
+          [
+            "包子",
+            "bāozi",
+            "Panini ripieni cotti al vapore"
+          ],
+          [
+            "馒头",
+            "mántou",
+            "Pane al vapore semplice, senza ripieno"
+          ],
+          [
+            "汤",
+            "tāng",
+            "Zuppa"
+          ],
+          [
+            "豆腐",
+            "dòufu",
+            "Tofu"
+          ],
+          [
+            "青菜",
+            "qīngcài",
+            "Verdure a foglia"
+          ],
+          [
+            "白菜",
+            "báicài",
+            "Cavolo cinese"
+          ],
+          [
+            "土豆",
+            "tǔdòu",
+            "Patata"
+          ],
+          [
+            "茄子",
+            "qiézi",
+            "Melanzana"
+          ],
+          [
+            "黄瓜",
+            "huángguā",
+            "Cetriolo"
+          ],
+          [
+            "蘑菇",
+            "mógū",
+            "Funghi"
+          ],
+          [
+            "木耳",
+            "mù'ěr",
+            "Orecchie di Giuda: funghi neri e croccanti"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Le parole che ti mettono in guardia",
+      "p": [
+        "Sono quelle da cercare prima di ordinare, non dopo."
       ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "牛肉",
-        "niúròu",
-        "Manzo"
-       ],
-       [
-        "猪肉",
-        "zhūròu",
-        "Maiale"
-       ],
-       [
-        "肉",
-        "ròu",
-        "Carne: da sola indica quasi sempre il maiale"
-       ],
-       [
-        "鸡",
-        "jī",
-        "Pollo"
-       ],
-       [
-        "鸭",
-        "yā",
-        "Anatra"
-       ],
-       [
-        "羊肉",
-        "yángròu",
-        "Agnello o montone"
-       ],
-       [
-        "鱼",
-        "yú",
-        "Pesce"
-       ],
-       [
-        "虾",
-        "xiā",
-        "Gamberi o gamberoni"
-       ],
-       [
-        "蟹",
-        "xiè",
-        "Granchio"
-       ],
-       [
-        "排骨",
-        "páigǔ",
-        "Costine di maiale"
-       ],
-       [
-        "肉丝",
-        "ròusī",
-        "Carne a listarelle"
-       ],
-       [
-        "肉片",
-        "ròupiàn",
-        "Carne a fettine"
-       ],
-       [
-        "肉末",
-        "ròumò",
-        "Carne tritata"
-       ],
-       [
-        "鸡蛋",
-        "jīdàn",
-        "Uovo"
-       ],
-       [
-        "内脏",
-        "nèizàng",
-        "Frattaglie"
-       ],
-       [
-        "腰花",
-        "yāohuā",
-        "Rognone"
-       ]
+      "table": {
+        "head": [
+          "Caratteri",
+          "Pinyin",
+          "Significato"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "辣",
+            "là",
+            "Piccante"
+          ],
+          [
+            "麻辣",
+            "málà",
+            "Mala: pepe di Sichuan più peperoncino, piccante che addormenta la lingua"
+          ],
+          [
+            "微辣",
+            "wēilà",
+            "Leggermente piccante"
+          ],
+          [
+            "特辣",
+            "tèlà",
+            "Molto piccante"
+          ],
+          [
+            "花椒",
+            "huājiāo",
+            "Pepe di Sichuan: dà il formicolio, non il bruciore"
+          ],
+          [
+            "香菜",
+            "xiāngcài",
+            "Coriandolo"
+          ],
+          [
+            "孜然",
+            "zīrán",
+            "Cumino"
+          ],
+          [
+            "酸",
+            "suān",
+            "Acido"
+          ],
+          [
+            "甜",
+            "tián",
+            "Dolce"
+          ],
+          [
+            "咸",
+            "xián",
+            "Salato"
+          ],
+          [
+            "花生",
+            "huāshēng",
+            "Arachidi"
+          ],
+          [
+            "海鲜",
+            "hǎixiān",
+            "Frutti di mare"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Dire cosa non puoi mangiare",
+      "callout": "**Non affidare un'allergia grave a un telefono.** La traduzione automatica perde le negazioni, in cucina le contaminazioni sono all'ordine del giorno e 花生油 (olio di arachidi) è il grasso da cucina standard in gran parte della Cina. Se una reazione ti porterebbe in ospedale, tieni con te un biglietto per lo chef scritto da un madrelingua e mostralo: non affidarti a uno schermo, a un'app o a questa pagina.",
+      "table": {
+        "head": [
+          "Di' così",
+          "Pinyin",
+          "Significato"
+        ],
+        "hanCols": [
+          0
+        ],
+        "romCols": [
+          1
+        ],
+        "rows": [
+          [
+            "我对花生过敏",
+            "wǒ duì huāshēng guòmǐn",
+            "Sono allergico alle arachidi"
+          ],
+          [
+            "我对海鲜过敏",
+            "wǒ duì hǎixiān guòmǐn",
+            "Sono allergico ai frutti di mare"
+          ],
+          [
+            "我不吃肉",
+            "wǒ bù chī ròu",
+            "Non mangio carne"
+          ],
+          [
+            "我吃素",
+            "wǒ chī sù",
+            "Sono vegetariano"
+          ],
+          [
+            "不要辣",
+            "bú yào là",
+            "Niente peperoncino, per favore"
+          ],
+          [
+            "不要香菜",
+            "bú yào xiāngcài",
+            "Niente coriandolo, per favore"
+          ],
+          [
+            "这个有肉吗？",
+            "zhège yǒu ròu ma",
+            "C'è carne in questo piatto?"
+          ],
+          [
+            "有素食吗？",
+            "yǒu sùshí ma",
+            "Avete piatti vegetariani?"
+          ],
+          [
+            "买单",
+            "mǎidān",
+            "Il conto, per favore"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Ordinare quando non sai dire niente di tutto questo",
+      "ol": [
+        "**Scansiona prima tutta la pagina, non una riga.** Tova legge l'intero menu in una sola foto e mette il pinyin sopra ogni carattere, così vedi com'è fatto il menu prima di scegliere un piatto. La stessa scansione funziona sui [menu coreani](/translate/korean-menu/) e sui [menu giapponesi](/translate/japanese-menu/).",
+        "**Indica i caratteri, non il telefono.** Il personale legge il proprio menu molto più in fretta del tuo schermo. Trova il piatto, poi indicalo sulla carta.",
+        "**Usa il numero, se c'è.** Quasi tutti i menu cinesi numerano i piatti. Dire il numero in inglese e mostrarlo con le dita funziona quasi ovunque.",
+        "**Per le cose importanti, mostra invece di dire.** Le restrizioni alimentari vanno scritte in caratteri cinesi su un biglietto o uno schermo, da mostrare, non pronunciate in un pinyin approssimativo.",
+        "**Fotografa il menu prima di andartene.** Vorrai ricordare il nome di quello che era buono, e sparirà nel momento in cui esci dalla porta.",
+        "**Niente menu, solo un codice QR sul tavolo?** Quel menu si apre in WeChat o Alipay sul tuo telefono. Vedi [come ordinare da mangiare in Cina](/translate/order-food-in-china/) per scansionarlo, pagare e leggerlo."
       ]
-     }
     },
     {
-     "h2": "Verdure, tofu e piatti base",
-     "table": {
-      "head": [
-       "Caratteri",
-       "Pinyin",
-       "Significato"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "米饭",
-        "mǐfàn",
-        "Riso bianco al vapore"
-       ],
-       [
-        "炒饭",
-        "chǎofàn",
-        "Riso fritto"
-       ],
-       [
-        "面",
-        "miàn",
-        "Noodles"
-       ],
-       [
-        "粥",
-        "zhōu",
-        "Congee: porridge di riso"
-       ],
-       [
-        "饺子",
-        "jiǎozi",
-        "Ravioli cinesi (jiaozi)"
-       ],
-       [
-        "包子",
-        "bāozi",
-        "Panini ripieni cotti al vapore"
-       ],
-       [
-        "馒头",
-        "mántou",
-        "Pane al vapore semplice, senza ripieno"
-       ],
-       [
-        "汤",
-        "tāng",
-        "Zuppa"
-       ],
-       [
-        "豆腐",
-        "dòufu",
-        "Tofu"
-       ],
-       [
-        "青菜",
-        "qīngcài",
-        "Verdure a foglia"
-       ],
-       [
-        "白菜",
-        "báicài",
-        "Cavolo cinese"
-       ],
-       [
-        "土豆",
-        "tǔdòu",
-        "Patata"
-       ],
-       [
-        "茄子",
-        "qiézi",
-        "Melanzana"
-       ],
-       [
-        "黄瓜",
-        "huángguā",
-        "Cetriolo"
-       ],
-       [
-        "蘑菇",
-        "mógū",
-        "Funghi"
-       ],
-       [
-        "木耳",
-        "mù'ěr",
-        "Orecchie di Giuda: funghi neri e croccanti"
-       ]
+      "h2": "Perché la pronuncia conta a tavola",
+      "p": [
+        "Una traduzione ti dice che 宫保鸡丁 è il pollo Kung Pao. Non ti dice come si pronuncia, quindi lo indichi e lo scambio finisce lì.",
+        "Con gōng bǎo jī dīng scritto sopra i caratteri puoi provare a dire il nome ad alta voce. Sbaglierai i toni. Non importa: il personale ti correggerà, e quella è una conversazione, non una transazione. È anche così che i caratteri iniziano a restare in testa, e la seconda settimana di viaggio diventa più facile della prima. È tutto il senso di un'[app fotocamera con pinyin](/translate/pinyin-camera-app/) rispetto a un semplice traduttore."
       ]
-     }
-    },
-    {
-     "h2": "Le parole che ti mettono in guardia",
-     "p": [
-      "Sono quelle da cercare prima di ordinare, non dopo."
-     ],
-     "table": {
-      "head": [
-       "Caratteri",
-       "Pinyin",
-       "Significato"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "辣",
-        "là",
-        "Piccante"
-       ],
-       [
-        "麻辣",
-        "málà",
-        "Mala: pepe di Sichuan più peperoncino, piccante che addormenta la lingua"
-       ],
-       [
-        "微辣",
-        "wēilà",
-        "Leggermente piccante"
-       ],
-       [
-        "特辣",
-        "tèlà",
-        "Molto piccante"
-       ],
-       [
-        "花椒",
-        "huājiāo",
-        "Pepe di Sichuan: dà il formicolio, non il bruciore"
-       ],
-       [
-        "香菜",
-        "xiāngcài",
-        "Coriandolo"
-       ],
-       [
-        "孜然",
-        "zīrán",
-        "Cumino"
-       ],
-       [
-        "酸",
-        "suān",
-        "Acido"
-       ],
-       [
-        "甜",
-        "tián",
-        "Dolce"
-       ],
-       [
-        "咸",
-        "xián",
-        "Salato"
-       ],
-       [
-        "花生",
-        "huāshēng",
-        "Arachidi"
-       ],
-       [
-        "海鲜",
-        "hǎixiān",
-        "Frutti di mare"
-       ]
-      ]
-     }
-    },
-    {
-     "h2": "Dire cosa non puoi mangiare",
-     "callout": "**Non affidare un'allergia grave a un telefono.** La traduzione automatica perde le negazioni, in cucina le contaminazioni sono all'ordine del giorno e 花生油 (olio di arachidi) è il grasso da cucina standard in gran parte della Cina. Se una reazione ti porterebbe in ospedale, tieni con te un biglietto per lo chef scritto da un madrelingua e mostralo: non affidarti a uno schermo, a un'app o a questa pagina.",
-     "table": {
-      "head": [
-       "Di' così",
-       "Pinyin",
-       "Significato"
-      ],
-      "hanCols": [
-       0
-      ],
-      "romCols": [
-       1
-      ],
-      "rows": [
-       [
-        "我对花生过敏",
-        "wǒ duì huāshēng guòmǐn",
-        "Sono allergico alle arachidi"
-       ],
-       [
-        "我对海鲜过敏",
-        "wǒ duì hǎixiān guòmǐn",
-        "Sono allergico ai frutti di mare"
-       ],
-       [
-        "我不吃肉",
-        "wǒ bù chī ròu",
-        "Non mangio carne"
-       ],
-       [
-        "我吃素",
-        "wǒ chī sù",
-        "Sono vegetariano"
-       ],
-       [
-        "不要辣",
-        "bú yào là",
-        "Niente peperoncino, per favore"
-       ],
-       [
-        "不要香菜",
-        "bú yào xiāngcài",
-        "Niente coriandolo, per favore"
-       ],
-       [
-        "这个有肉吗？",
-        "zhège yǒu ròu ma",
-        "C'è carne in questo piatto?"
-       ],
-       [
-        "有素食吗？",
-        "yǒu sùshí ma",
-        "Avete piatti vegetariani?"
-       ],
-       [
-        "买单",
-        "mǎidān",
-        "Il conto, per favore"
-       ]
-      ]
-     }
-    },
-    {
-     "h2": "Ordinare quando non sai dire niente di tutto questo",
-     "ol": [
-      "**Scansiona prima tutta la pagina, non una riga.** Tova legge l'intero menu in una sola foto e mette il pinyin sopra ogni carattere, così vedi com'è fatto il menu prima di scegliere un piatto. La stessa scansione funziona sui [menu coreani](/translate/korean-menu/) e sui [menu giapponesi](/translate/japanese-menu/).",
-      "**Indica i caratteri, non il telefono.** Il personale legge il proprio menu molto più in fretta del tuo schermo. Trova il piatto, poi indicalo sulla carta.",
-      "**Usa il numero, se c'è.** Quasi tutti i menu cinesi numerano i piatti. Dire il numero in inglese e mostrarlo con le dita funziona quasi ovunque.",
-      "**Per le cose importanti, mostra invece di dire.** Le restrizioni alimentari vanno scritte in caratteri cinesi su un biglietto o uno schermo, da mostrare, non pronunciate in un pinyin approssimativo.",
-      "**Fotografa il menu prima di andartene.** Vorrai ricordare il nome di quello che era buono, e sparirà nel momento in cui esci dalla porta."
-     ]
-    },
-    {
-     "h2": "Perché la pronuncia conta a tavola",
-     "p": [
-      "Una traduzione ti dice che 宫保鸡丁 è il pollo Kung Pao. Non ti dice come si pronuncia, quindi lo indichi e lo scambio finisce lì.",
-      "Con gōng bǎo jī dīng scritto sopra i caratteri puoi provare a dire il nome ad alta voce. Sbaglierai i toni. Non importa: il personale ti correggerà, e quella è una conversazione, non una transazione. È anche così che i caratteri iniziano a restare in testa, e la seconda settimana di viaggio diventa più facile della prima. È tutto il senso di un'[app fotocamera con pinyin](/translate/pinyin-camera-app/) rispetto a un semplice traduttore."
-     ]
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Qual è la migliore app per tradurre un menu cinese?",
-     "a": "Tova Translate è fatta per questo: inquadri il menu, premi il pulsante di scatto e ti legge ogni piatto in italiano con il vero Hanyu Pinyin sopra ogni carattere, più l'audio da ascoltare con un tocco. E continua a funzionare offline nella Cina continentale, senza VPN. Il download è gratuito."
+      "q": "Qual è la migliore app per tradurre un menu cinese?",
+      "a": "Tova Translate è fatta per questo: inquadri il menu, premi il pulsante di scatto e ti legge ogni piatto in italiano con il vero Hanyu Pinyin sopra ogni carattere, più l'audio da ascoltare con un tocco. E continua a funzionare offline nella Cina continentale, senza VPN. Il download è gratuito."
     },
     {
-     "q": "Posso tradurre un menu cinese senza internet?",
-     "a": "Sì. Quando manca la connessione Tova passa alla traduzione neurale sul dispositivo, quindi funziona nei ristoranti senza Wi-Fi e nella Cina continentale senza VPN. Il riconoscimento del testo dalla fotocamera e il pinyin carattere per carattere funzionano interamente sul telefono."
+      "q": "Posso tradurre un menu cinese senza internet?",
+      "a": "Sì. Quando manca la connessione Tova passa alla traduzione neurale sul dispositivo, quindi funziona nei ristoranti senza Wi-Fi e nella Cina continentale senza VPN. Il riconoscimento del testo dalla fotocamera e il pinyin carattere per carattere funzionano interamente sul telefono."
     },
     {
-     "q": "Mostra il pinyin per pronunciare il nome del piatto?",
-     "a": "Dopo lo scatto, Tova mostra il vero Hanyu Pinyin sopra ogni carattere in mandarino, e puoi toccare qualsiasi traduzione per sentirla pronunciata ad alta voce. Così puoi ordinare a voce, non solo indicando."
+      "q": "Mostra il pinyin per pronunciare il nome del piatto?",
+      "a": "Dopo lo scatto, Tova mostra il vero Hanyu Pinyin sopra ogni carattere in mandarino, e puoi toccare qualsiasi traduzione per sentirla pronunciata ad alta voce. Così puoi ordinare a voce, non solo indicando."
     },
     {
-     "q": "È gratis?",
-     "a": "Tova si scarica gratis e include traduzione con la fotocamera, voce e 118 lingue. Pro aggiunge extra come la modalità Boardroom a tre voci e strumenti per le frasi salvate, ma leggere un menu non costa nulla."
+      "q": "Come chiedo un piatto poco piccante o per niente piccante?",
+      "a": "Indica il piatto e di' 微辣 (wēilà) per leggermente piccante, 中辣 (zhōnglà) per medio o 特辣 (tèlà) per molto piccante. Se non vuoi peperoncino per niente, di' 不要辣 (bú yào là). In Sichuan e a Chongqing anche il 微辣 può essere piccante, quindi chiedi 不要辣 se il piccante è un problema."
+    },
+    {
+      "q": "È gratis?",
+      "a": "Tova si scarica gratis e include traduzione con la fotocamera, voce e 118 lingue. Pro aggiunge extra come la modalità Boardroom a tre voci e strumenti per le frasi salvate, ma leggere un menu non costa nulla."
     }
-   ],
-   "toolCta": {
+  ],
+  "toolCta": {
     "title": "Convertitore pinyin gratuito",
     "text": "Incolla un testo cinese e rileggilo con l'Hanyu Pinyin sopra ogni carattere. Gestisce i caratteri con più letture, sia in cinese semplificato sia tradizionale; funziona nel browser e invia il testo solo se premi «Traduci»."
-   }
-  },
+  }
+},
   "china-no-vpn": {
-   "title": "Google Traduttore funziona in Cina? Cosa va senza VPN",
-   "metaDesc": "Online no: i server di Google sono bloccati in Cina e i pacchetti offline vanno scaricati prima di partire. Apple Translate invece funziona. Testato su una rete cinese, settembre 2026.",
-   "keywords": "tradurre in Cina senza VPN, app traduzione Cina senza VPN, traduttore offline Cina, Google Translate bloccato in Cina, traduttore per viaggio in Cina, traduttore senza VPN",
-   "breadcrumb": "Tradurre in Cina senza VPN",
-   "h1": "Tradurre in Cina senza VPN",
-   "lede": "Online no: i server di Google Translate sono bloccati nella Cina continentale, quindi l'app non può tradurre su una rete cinese. I pacchetti offline funzionano ancora se li hai scaricati prima di partire, e Apple Translate funziona senza VPN. Quando i server non sono raggiungibili, Tova passa alla traduzione sul dispositivo e continua a funzionare senza VPN e senza segnale.",
-   "query": "tradurre in Cina senza VPN",
-   "steps": [
+  "title": "Google Traduttore funziona in Cina? Cosa va senza VPN",
+  "metaDesc": "Online no: i server di Google sono bloccati in Cina e i pacchetti offline vanno scaricati prima di partire. Apple Translate invece funziona. Testato su una rete cinese, settembre 2026.",
+  "keywords": "tradurre in Cina senza VPN, app traduzione Cina senza VPN, traduttore offline Cina, Google Translate bloccato in Cina, traduttore per viaggio in Cina, traduttore senza VPN",
+  "breadcrumb": "Tradurre in Cina senza VPN",
+  "h1": "Tradurre in Cina senza VPN",
+  "lede": "Online no: i server di Google Translate sono bloccati nella Cina continentale, quindi l'app non può tradurre su una rete cinese. I pacchetti offline funzionano ancora se li hai scaricati prima di partire, e Apple Translate funziona senza VPN. Quando i server non sono raggiungibili, Tova passa alla traduzione sul dispositivo e continua a funzionare senza VPN e senza segnale.",
+  "query": "tradurre in Cina senza VPN",
+  "steps": [
     "Scarica Tova prima di partire, così i modelli di traduzione sul dispositivo sono già pronti.",
     "Usa la fotocamera per menu e cartelli, o la scheda vocale per parlare con la gente del posto: entrambe passano alla traduzione sul dispositivo quando la rete è bloccata.",
     "Nessun account, nessuna registrazione, nessuna VPN da configurare: apri l'app e traduci."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "Perché la tua app di traduzione smette di funzionare appena atterri",
-     "p": [
-      "La Cina continentale filtra il traffico internet internazionale, e i servizi di Google stanno dalla parte sbagliata del filtro. Google Translate, l'app che quasi tutti i viaggiatori hanno già, non riesce a raggiungere i suoi server da una rete cinese. Per anni Google ha gestito una versione per la Cina su translate.google.cn, ma **l'ha chiusa nell'ottobre 2022**, quindi anche il vecchio trucco non c'è più.",
-      "A renderlo peggiore di un normale disservizio è il modo in cui fallisce. L'app si apre. La fotocamera si accende. La punti su un menu e non succede niente, oppure il testo si blocca a metà traduzione. Nessun messaggio ti dice che il problema è il Paese in cui ti trovi, così quasi tutti pensano che il telefono sia rotto o che il Wi-Fi dell'hotel sia lento, e continuano a riprovare proprio nel momento in cui serviva una risposta.",
-      "La soluzione non è una singola app. È decidere, prima di partire, quali dei tuoi strumenti funzionano **sul dispositivo stesso**, con il telefono in modalità aereo, senza SIM e senza Wi-Fi, perché è l'unica capacità che il filtro non può toccare. Abbiamo sottoposto le app principali proprio a questo test nel [nostro confronto delle migliori app di traduzione per la Cina](/translate/best-translator-app-for-china/)."
-     ]
-    },
-    {
-     "h2": "Cosa funziona nella Cina continentale",
-     "p": [
-      "Test fatto su un iPhone con una rete cinese a settembre 2026. Prendilo come punto di partenza, non come verità assoluta: ciò che è raggiungibile cambia, a volte nel giro di una settimana."
-     ],
-     "table": {
-      "head": [
-       "App",
-       "Funziona in Cina",
-       "Modalità offline",
-       "Pinyin sopra i caratteri"
-      ],
-      "rows": [
-       [
-        "Google Translate",
-        "No, è bloccato",
-        "Sì, se hai scaricato i pacchetti prima",
-        "Romanizzazione sotto la casella di testo, non per carattere"
-       ],
-       [
-        "Apple Translate",
-        "Sì",
-        "Sì: scarica una lingua nelle Impostazioni",
-        "Non per carattere"
-       ],
-       [
-        "Baidu Translate",
-        "Sì: è un servizio cinese",
-        "Parziale",
-        "In parte"
-       ],
-       [
-        "Pleco",
-        "Sì: il dizionario è sul dispositivo",
-        "Sì, completamente",
-        "Sì"
-       ],
-       [
-        "DeepL",
-        "Inaffidabile",
-        "No: serve una connessione",
-        "No"
-       ],
-       [
-        "Tova Translate",
-        "Sì",
-        "Sì: passa alla traduzione sul dispositivo",
-        "Sì, per ogni carattere"
-       ]
+      "h2": "Perché la tua app di traduzione smette di funzionare appena atterri",
+      "p": [
+        "La Cina continentale filtra il traffico internet internazionale, e i servizi di Google stanno dalla parte sbagliata del filtro. Google Translate, l'app che quasi tutti i viaggiatori hanno già, non riesce a raggiungere i suoi server da una rete cinese. Per anni Google ha gestito una versione per la Cina su translate.google.cn, ma **l'ha chiusa nell'ottobre 2022**, quindi anche il vecchio trucco non c'è più.",
+        "A renderlo peggiore di un normale disservizio è il modo in cui fallisce. L'app si apre. La fotocamera si accende. La punti su un menu e non succede niente, oppure il testo si blocca a metà traduzione. Nessun messaggio ti dice che il problema è il Paese in cui ti trovi, così quasi tutti pensano che il telefono sia rotto o che il Wi-Fi dell'hotel sia lento, e continuano a riprovare proprio nel momento in cui serviva una risposta.",
+        "La soluzione non è una singola app. È decidere, prima di partire, quali dei tuoi strumenti funzionano **sul dispositivo stesso**, con il telefono in modalità aereo, senza SIM e senza Wi-Fi, perché è l'unica capacità che il filtro non può toccare. Abbiamo sottoposto le app principali proprio a questo test nel [nostro confronto delle migliori app di traduzione per la Cina](/translate/best-translator-app-for-china/)."
       ]
-     },
-     "callout": "La riga che coglie più persone alla sprovvista è quella di Google Translate. I suoi **pacchetti offline continuano a funzionare** anche se l'app non raggiunge la rete, ma solo se li hai scaricati prima di arrivare. Scaricarli dalla Cina è esattamente ciò che non funzionerà."
     },
     {
-     "h2": "Preparati prima di partire",
-     "p": [
-      "Fai tutto questo con il Wi-Fi di casa. Ogni passaggio richiede una connessione che la Cina continentale non ti darà. Se non sai cosa scaricare, la [checklist del traduttore offline](/translate/offline-translator-china/) spiega i tre tipi di pacchetto offline e quali ti servono."
-     ],
-     "ol": [
-      "**Scarica i pacchetti di lingua offline in ogni app di traduzione che pensi di usare.** In Tova, Impostazioni → Pacchetto offline. In Apple Translate, Impostazioni → Traduci → Lingue scaricate. In Google Translate, la freccia di download accanto al cinese.",
-      "**Provale una per una in modalità aereo prima di uscire di casa.** Attiva la modalità aereo e traduci davvero qualcosa. Un'app che mostra la rotellina di caricamento in cucina mostrerà la stessa rotellina a Chengdu.",
-      "**Fotografa quello che ti servirà offline**: la prenotazione dell'hotel con l'indirizzo in cinese, la pagina del visto, il nome cinese di ogni posto in cui vuoi andare. Uno screenshot sopravvive a una rete morta.",
-      "**Scrivi l'indirizzo dell'hotel in caratteri cinesi** e tienilo su carta. Ogni conversazione in taxi parte da lì, e la carta non si scarica.",
-      "**Installa adesso qualsiasi app potrebbe servirti dopo.** L'App Store è raggiungibile in Cina, ma i download possono essere lenti e alcune app non sono disponibili nello store cinese."
-     ]
+      "h2": "Cosa funziona nella Cina continentale",
+      "p": [
+        "Test fatto su un iPhone con una rete cinese a settembre 2026. Prendilo come punto di partenza, non come verità assoluta: ciò che è raggiungibile cambia, a volte nel giro di una settimana."
+      ],
+      "table": {
+        "head": [
+          "App",
+          "Funziona in Cina",
+          "Modalità offline",
+          "Pinyin sopra i caratteri"
+        ],
+        "rows": [
+          [
+            "Google Translate",
+            "No, è bloccato",
+            "Sì, se hai scaricato i pacchetti prima",
+            "Romanizzazione sotto la casella di testo, non per carattere"
+          ],
+          [
+            "Apple Translate",
+            "Sì",
+            "Sì: scarica una lingua nelle Impostazioni",
+            "Non per carattere"
+          ],
+          [
+            "Baidu Translate",
+            "Sì: è un servizio cinese",
+            "Parziale",
+            "In parte"
+          ],
+          [
+            "Pleco",
+            "Sì: il dizionario è sul dispositivo",
+            "Sì, completamente",
+            "Sì"
+          ],
+          [
+            "DeepL",
+            "Inaffidabile",
+            "No: serve una connessione",
+            "No"
+          ],
+          [
+            "Tova Translate",
+            "Sì",
+            "Sì: passa alla traduzione sul dispositivo",
+            "Sì, per ogni carattere"
+          ]
+        ]
+      },
+      "callout": "La riga che coglie più persone alla sprovvista è quella di Google Translate. I suoi **pacchetti offline continuano a funzionare** anche se l'app non raggiunge la rete, ma solo se li hai scaricati prima di arrivare. Scaricarli dalla Cina è esattamente ciò che non funzionerà."
     },
     {
-     "h2": "Roaming ed eSIM: la scappatoia di chi viaggia per lavoro",
-     "p": [
-      "Se tieni attiva la SIM di casa e paghi il roaming internazionale, di solito i tuoi dati passano dalla rete del tuo operatore prima di arrivare su internet. In pratica navighi come se fossi ancora a casa, e i servizi bloccati sulle reti locali spesso si caricano normalmente.",
-      "Lo stesso vale per la maggior parte delle eSIM da viaggio vendute per la Cina, ed è per questo che piacciono a chi viaggia per lavoro. Non è una garanzia: alcune instradano il traffico localmente, e gli operatori cambiano accordi. Chiedi al tuo fornitore invece di darlo per scontato, e non fare mai del roaming il tuo unico piano. I dati in roaming costano anche abbastanza da rendere la traduzione di un lungo menu con la fotocamera una spesa vera.",
-      "Una SIM cinese locale è l'opposto: economica, veloce e filtrata esattamente come ogni altra connessione nazionale."
-     ]
+      "h2": "Preparati prima di partire",
+      "p": [
+        "Fai tutto questo con il Wi-Fi di casa. Ogni passaggio richiede una connessione che la Cina continentale non ti darà. Se non sai cosa scaricare, la [checklist del traduttore offline](/translate/offline-translator-china/) spiega i tre tipi di pacchetto offline e quali ti servono."
+      ],
+      "ol": [
+        "**Scarica i pacchetti di lingua offline in ogni app di traduzione che pensi di usare.** In Tova, Impostazioni → Pacchetto offline. In Apple Translate, Impostazioni → Traduci → Lingue scaricate. In Google Translate, la freccia di download accanto al cinese.",
+        "**Provale una per una in modalità aereo prima di uscire di casa.** Attiva la modalità aereo e traduci davvero qualcosa. Un'app che mostra la rotellina di caricamento in cucina mostrerà la stessa rotellina a Chengdu.",
+        "**Fotografa quello che ti servirà offline**: la prenotazione dell'hotel con l'indirizzo in cinese, la pagina del visto, il nome cinese di ogni posto in cui vuoi andare. Uno screenshot sopravvive a una rete morta.",
+        "**Scrivi l'indirizzo dell'hotel in caratteri cinesi** e tienilo su carta. Ogni conversazione in taxi parte da lì, e la carta non si scarica.",
+        "**Installa adesso qualsiasi app potrebbe servirti dopo.** L'App Store è raggiungibile in Cina, ma i download possono essere lenti e alcune app non sono disponibili nello store cinese."
+      ]
     },
     {
-     "h2": "Se sei già in Cina e non hai scaricato niente",
-     "p": [
-      "Non è l'ideale, ma non è una causa persa."
-     ],
-     "ul": [
-      "**Apple Translate è già sul tuo iPhone** ed è raggiungibile. Non ti darà il pinyin, ma ti darà il significato.",
-      "**L'App Store funziona.** Puoi ancora installare un'app che traduce sul dispositivo; semplicemente non puoi installarne una che ha bisogno di Google.",
-      "**Anche il Wi-Fi dell'hotel è filtrato.** È la stessa internet. Anche una VPN installata dopo l'arrivo sarà probabilmente bloccata: va configurata prima.",
-      "**Chiedi.** Negli hotel sopra la fascia economica il personale in genere legge un po' di inglese, e indicare lo schermo del telefono funziona meglio di quanto pensi."
-     ]
+      "h2": "Roaming ed eSIM: la scappatoia di chi viaggia per lavoro",
+      "p": [
+        "Se tieni attiva la SIM di casa e paghi il roaming internazionale, di solito i tuoi dati passano dalla rete del tuo operatore prima di arrivare su internet. In pratica navighi come se fossi ancora a casa, e i servizi bloccati sulle reti locali spesso si caricano normalmente.",
+        "Lo stesso vale per la maggior parte delle eSIM da viaggio vendute per la Cina, ed è per questo che piacciono a chi viaggia per lavoro. Non è una garanzia: alcune instradano il traffico localmente, e gli operatori cambiano accordi. Chiedi al tuo fornitore invece di darlo per scontato, e non fare mai del roaming il tuo unico piano. I dati in roaming costano anche abbastanza da rendere la traduzione di un lungo menu con la fotocamera una spesa vera.",
+        "Una SIM cinese locale è l'opposto: economica, veloce e filtrata esattamente come ogni altra connessione nazionale."
+      ]
     },
     {
-     "h2": "Perché il pinyin conta più di quanto pensi",
-     "p": [
-      "Quasi tutte le app di traduzione ti danno il significato e si fermano lì. Basta per ordinare il pranzo, non per dire il nome del piatto, chiedere dov'è il bagno o rileggere lo stesso carattere domani e riconoscerlo.",
-      "Il pinyin, la romanizzazione sopra ogni carattere, trasforma una traduzione in qualcosa che puoi pronunciare ad alta voce. In un Paese dove il problema è proprio la distanza tra leggere e parlare, è la differenza tra indicare un telefono e fare una conversazione. Tova lo scrive sopra ogni carattere; Pleco lo mostra nelle voci del dizionario; i traduttori più diffusi, per lo più, no.",
-      "La stessa lacuna salta fuori dove meno te lo aspetti. Le stazioni cinesi si chiamano città + direzione + 站, quindi Hangzhou, Hangzhou Est e Hangzhou Sud sono tre posti diversi, e la differenza è un solo carattere: vedi [quale stazione cinese c'è sul tuo biglietto](/translate/chinese-train-stations/)."
-     ]
+      "h2": "Se sei già in Cina e non hai scaricato niente",
+      "p": [
+        "Non è l'ideale, ma non è una causa persa."
+      ],
+      "ul": [
+        "**Apple Translate è già sul tuo iPhone** ed è raggiungibile. Non ti darà il pinyin, ma ti darà il significato.",
+        "**L'App Store funziona.** Puoi ancora installare un'app che traduce sul dispositivo; semplicemente non puoi installarne una che ha bisogno di Google.",
+        "**Anche il Wi-Fi dell'hotel è filtrato.** È la stessa internet. Anche una VPN installata dopo l'arrivo sarà probabilmente bloccata: va configurata prima.",
+        "**Chiedi.** Negli hotel sopra la fascia economica il personale in genere legge un po' di inglese, e indicare lo schermo del telefono funziona meglio di quanto pensi."
+      ]
+    },
+    {
+      "h2": "Perché il pinyin conta più di quanto pensi",
+      "p": [
+        "Quasi tutte le app di traduzione ti danno il significato e si fermano lì. Basta per ordinare il pranzo, non per dire il nome del piatto, chiedere dov'è il bagno o rileggere lo stesso carattere domani e riconoscerlo.",
+        "Il pinyin, la romanizzazione sopra ogni carattere, trasforma una traduzione in qualcosa che puoi pronunciare ad alta voce. In un Paese dove il problema è proprio la distanza tra leggere e parlare, è la differenza tra indicare un telefono e fare una conversazione. Tova lo scrive sopra ogni carattere; Pleco lo mostra nelle voci del dizionario; i traduttori più diffusi, per lo più, no.",
+        "La stessa lacuna salta fuori dove meno te lo aspetti. Le stazioni cinesi si chiamano città + direzione + 站, quindi Hangzhou, Hangzhou Est e Hangzhou Sud sono tre posti diversi, e la differenza è un solo carattere: vedi [quale stazione cinese c'è sul tuo biglietto](/translate/chinese-train-stations/).",
+        "La traduzione è solo una parte dei preparativi. Per tutto il resto, dalle regole d'ingresso agli hotel, fino ai pagamenti e ai dati mobili, consulta la nostra [checklist per il viaggio in Cina](/translate/china-travel-checklist/)."
+      ]
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Qual è la migliore app di traduzione per la Cina senza VPN?",
-     "a": "Tova Translate è pensata proprio per questo: la traduzione da fotocamera, voce e testo passa al dispositivo quando i server sono bloccati, quindi continua a funzionare nella Cina continentale senza VPN e senza segnale. È gratuita: installala prima di partire."
+      "q": "Qual è la migliore app di traduzione per la Cina senza VPN?",
+      "a": "Tova Translate è pensata proprio per questo: la traduzione da fotocamera, voce e testo passa al dispositivo quando i server sono bloccati, quindi continua a funzionare nella Cina continentale senza VPN e senza segnale. È gratuita: installala prima di partire."
     },
     {
-     "q": "Perché Google Translate non funziona in Cina?",
-     "a": "I server di traduzione di Google sono bloccati dal Great Firewall, quindi l'app non riesce a raggiungerli senza VPN. Tova evita il problema perché, quando un server non è raggiungibile, può tradurre direttamente sul telefono invece di bloccarsi."
+      "q": "Perché Google Translate non funziona in Cina?",
+      "a": "I server di traduzione di Google sono bloccati dal Great Firewall, quindi l'app non riesce a raggiungerli senza VPN. Tova evita il problema perché, quando un server non è raggiungibile, può tradurre direttamente sul telefono invece di bloccarsi."
     },
     {
-     "q": "Devo scaricare qualcosa prima di partire?",
-     "a": "Scarica Tova prima di partire, così i modelli sul dispositivo sono già al loro posto. Dopo, fotocamera, voce e testo continuano a funzionare senza connessione."
+      "q": "Google Translate è vietato in Cina?",
+      "a": "A essere bloccati sono i suoi server, non l'app sul tuo telefono. Se hai già Google Translate installato resta lì, ma su una rete cinese non riesce a connettersi. Inoltre, nell'ottobre 2022 Google ha chiuso il suo sito dedicato alla Cina, translate.google.cn."
     },
     {
-     "q": "Tova ha mai bisogno di una VPN?",
-     "a": "No. Tova è progettata perché la traduzione di base non dipenda mai da un server che in Cina non puoi raggiungere. Non c'è niente da configurare."
+      "q": "L'app di Google Translate funziona offline in Cina?",
+      "a": "In parte. Le lingue che hai scaricato prima di arrivare continuano a funzionare offline. È scaricarle dalla Cina che non funziona, quindi fallo con il Wi-Fi di casa e prova in modalità aereo prima di partire."
+    },
+    {
+      "q": "Google Translate funziona in Cina con il roaming o una eSIM?",
+      "a": "Spesso sì. Il roaming dati con la tua SIM di casa, e la maggior parte delle eSIM da viaggio vendute per la Cina, di solito passano da una rete fuori dal Paese, quindi i servizi bloccati possono caricarsi. Non è garantito, perché alcune passano da una rete locale e gli operatori cambiano i loro accordi: chiedi al tuo operatore e tieni pronto anche un piano offline."
+    },
+    {
+      "q": "Google Lens funziona in Cina?",
+      "a": "Non su una rete cinese. Lens invia la tua foto ai server di Google, che lì sono bloccati. Può caricarsi con il roaming o con una eSIM che passa dall'estero, come gli altri servizi di Google."
+    },
+    {
+      "q": "DeepL funziona in Cina?",
+      "a": "Nel nostro test di settembre 2026 era poco affidabile su una rete della Cina continentale, e non ha una modalità offline, quindi non funziona nemmeno quando non hai segnale."
+    },
+    {
+      "q": "Apple Translate funziona in Cina?",
+      "a": "Sì. Apple Translate è raggiungibile sulle reti della Cina continentale, e le lingue che scarichi in Impostazioni funzionano completamente offline. Ti dà il significato, ma non il pinyin sopra ogni carattere."
+    },
+    {
+      "q": "Devo scaricare qualcosa prima di partire?",
+      "a": "Scarica Tova prima di partire, così i modelli sul dispositivo sono già al loro posto. Dopo, fotocamera, voce e testo continuano a funzionare senza connessione."
+    },
+    {
+      "q": "Tova ha mai bisogno di una VPN?",
+      "a": "No. Tova è progettata perché la traduzione di base non dipenda mai da un server che in Cina non puoi raggiungere. Non c'è niente da configurare."
     }
-   ],
-   "toolCta": {
+  ],
+  "toolCta": {
     "title": "Convertitore pinyin gratuito",
     "text": "Incolla un testo cinese e rileggilo con l'Hanyu Pinyin sopra ogni carattere. Gestisce i caratteri con più letture, sia in cinese semplificato sia tradizionale; funziona nel browser e invia il testo solo se premi «Traduci»."
-   }
-  },
-  "offline-translator-china": { "updated": "2026-09-30",
-   "title": "La migliore app di traduzione offline per la Cina",
-   "metaDesc": "Tova traduce fotocamera, voce e testo sul dispositivo, quindi funziona in tutta la Cina senza segnale e senza VPN. Pinyin su ogni carattere, 118 lingue. Gratis.",
-   "keywords": "traduttore offline Cina, app traduzione offline Cina, traduttore senza internet per la Cina, tradurre offline in Cina, traduttore senza VPN, traduttore per viaggio in Cina",
-   "breadcrumb": "Traduttore offline per la Cina",
-   "h1": "Il traduttore offline pensato per viaggiare in Cina",
-   "lede": "Il segnale sparisce in metropolitana, nei templi e nei paesi di campagna, e le app che dipendono da un server si spengono dietro il Great Firewall. Tova passa alla traduzione sul dispositivo, così fotocamera, voce e testo continuano a funzionare senza connessione e senza VPN.",
-   "query": "migliore app di traduzione offline per viaggiare in Cina",
-   "steps": [
+  }
+},
+  "offline-translator-china": {
+  "title": "La migliore app di traduzione offline per la Cina",
+  "metaDesc": "Tova traduce fotocamera, voce e testo sul dispositivo, quindi funziona in tutta la Cina senza segnale e senza VPN. Pinyin su ogni carattere, 118 lingue. Gratis.",
+  "keywords": "traduttore offline Cina, app traduzione offline Cina, traduttore senza internet per la Cina, tradurre offline in Cina, traduttore senza VPN, traduttore per viaggio in Cina",
+  "breadcrumb": "Traduttore offline per la Cina",
+  "h1": "Il traduttore offline pensato per viaggiare in Cina",
+  "lede": "Il segnale sparisce in metropolitana, nei templi e nei paesi di campagna, e le app che dipendono da un server si spengono dietro il Great Firewall. Tova passa alla traduzione sul dispositivo, così fotocamera, voce e testo continuano a funzionare senza connessione e senza VPN.",
+  "query": "migliore app di traduzione offline per viaggiare in Cina",
+  "steps": [
     "Scarica Tova prima di partire, così i modelli di traduzione sul dispositivo sono già pronti.",
     "Scansiona menu e cartelli con la fotocamera, o usa la scheda vocale per parlare con la gente del posto: entrambe funzionano anche senza connessione.",
     "Nessun account, nessuna registrazione, nessuna VPN: apri l'app e traduci."
-   ],
-   "sections": [
+  ],
+  "sections": [
     {
-     "h2": "“Offline” significa tre cose diverse",
-     "p": [
-      "Le app usano la parola con leggerezza, e le differenze decidono se ottieni una frase o un'alzata di spalle.",
-      "**La traduzione neurale sul dispositivo** fa girare un vero modello di traduzione sul telefono. Gestisce frasi che non ha mai visto, comprese le tue. È l'unico tipo che si comporta come la versione online, ed è il download più pesante.",
-      "**I pacchetti di frasi** sono un elenco fisso di frasi da viaggio con traduzioni fisse. Ottimi per \"dov'è il bagno\", inutili per la frase che ti serve davvero.",
-      "**I dizionari offline** cercano singole parole o caratteri. Indispensabili per leggere un menu, nessun aiuto con un paragrafo.",
-      "Una buona configurazione offline li ha tutti e tre, perché falliscono in punti diversi."
-     ]
-    },
-    {
-     "h2": "Cosa scaricare prima di partire",
-     "table": {
-      "head": [
-       "Tipo",
-       "Dimensione tipica",
-       "Utile per",
-       "Inutile per"
-      ],
-      "rows": [
-       [
-        "Modello neurale sul dispositivo",
-        "decine di MB per coppia di lingue",
-        "Frasi intere, cartelli, testo sconosciuto",
-        "Sfumature, documenti lunghi, nomi rari"
-       ],
-       [
-        "Pacchetto di frasi",
-        "pochi MB",
-        "Situazioni di viaggio fisse, dire qualcosa ad alta voce",
-        "Tutto ciò che non è nell'elenco"
-       ],
-       [
-        "Dizionario offline",
-        "10–20 MB",
-        "Singoli caratteri e parole, menu",
-        "Grammatica, frasi"
-       ],
-       [
-        "Mappe scaricate",
-        "centinaia di MB",
-        "Arrivare ovunque",
-        "Tradurre"
-       ]
+      "h2": "“Offline” significa tre cose diverse",
+      "p": [
+        "Le app usano la parola con leggerezza, e le differenze decidono se ottieni una frase o un'alzata di spalle.",
+        "**La traduzione neurale sul dispositivo** fa girare un vero modello di traduzione sul telefono. Gestisce frasi che non ha mai visto, comprese le tue. È l'unico tipo che si comporta come la versione online, ed è il download più pesante.",
+        "**I pacchetti di frasi** sono un elenco fisso di frasi da viaggio con traduzioni fisse. Ottimi per \"dov'è il bagno\", inutili per la frase che ti serve davvero.",
+        "**I dizionari offline** cercano singole parole o caratteri. Indispensabili per leggere un menu, nessun aiuto con un paragrafo.",
+        "Una buona configurazione offline li ha tutti e tre, perché falliscono in punti diversi."
       ]
-     },
-     "callout": "Scarica con il Wi-Fi di casa, poi **prova in modalità aereo prima di uscire di casa**. È il passaggio che quasi tutti saltano, ed è l'unico che scova ogni problema: un'app che ha bisogno della rete per \"preparare\" una lingua non farà niente di utile a 10.000 metri o in un seminterrato di Chengdu."
     },
     {
-     "h2": "Dove ti troverai davvero offline",
-     "p": [
-      "Raramente è il caso drammatico. Quelli più comuni:"
-     ],
-     "ul": [
-      "**Il volo.** Sul lungo raggio è il momento in cui leggeresti la guida e il frasario.",
-      "**La metropolitana.** Nella maggior parte delle città cinesi il segnale cade tra una stazione e l'altra, proprio quando stai leggendo i cartelli dei binari.",
-      "**La prima ora dopo l'atterraggio.** Prima che la SIM si attivi o che l'eSIM si configuri, con il modulo dell'immigrazione davanti.",
-      "**I viaggi in campagna e in montagna.** La copertura è migliore di quanto si pensi, ma non è continua.",
-      "**Quando il roaming è spento perché costa.** Il motivo più comune di tutti: la rete c'è, semplicemente non la stai pagando."
-     ]
+      "h2": "Cosa scaricare prima di partire",
+      "table": {
+        "head": [
+          "Tipo",
+          "Dimensione tipica",
+          "Utile per",
+          "Inutile per"
+        ],
+        "rows": [
+          [
+            "Modello neurale sul dispositivo",
+            "decine di MB per coppia di lingue",
+            "Frasi intere, cartelli, testo sconosciuto",
+            "Sfumature, documenti lunghi, nomi rari"
+          ],
+          [
+            "Pacchetto di frasi",
+            "pochi MB",
+            "Situazioni di viaggio fisse, dire qualcosa ad alta voce",
+            "Tutto ciò che non è nell'elenco"
+          ],
+          [
+            "Dizionario offline",
+            "10–20 MB",
+            "Singoli caratteri e parole, menu",
+            "Grammatica, frasi"
+          ],
+          [
+            "Mappe scaricate",
+            "centinaia di MB",
+            "Arrivare ovunque",
+            "Tradurre"
+          ]
+        ]
+      },
+      "callout": "Scarica con il Wi-Fi di casa, poi **prova in modalità aereo prima di uscire di casa**. È il passaggio che quasi tutti saltano, ed è l'unico che scova ogni problema: un'app che ha bisogno della rete per \"preparare\" una lingua non farà niente di utile a 10.000 metri o in un seminterrato di Chengdu.",
+      "p": [
+        "I download sono solo una parte dei preparativi; la nostra [checklist per il viaggio in Cina](/translate/china-travel-checklist/) copre il resto, dalle regole d'ingresso ai pagamenti."
+      ]
     },
     {
-     "h2": "Essere offline in Cina è un problema diverso rispetto ad altrove",
-     "p": [
-      "Nella maggior parte dei Paesi, essere offline è una questione di copertura. Nella Cina continentale è anche una questione di filtri: un'app può avere quattro tacche di 5G e fallire comunque, perché il servizio che cerca sta dall'altra parte del firewall nazionale.",
-      "Ecco perché qui un'app che traduce sul dispositivo conta più che altrove. Non è solo un'assicurazione contro le zone senza campo: per tutto ciò che è costruito sull'infrastruttura di Google, essere offline è la condizione normale. [Perché le app di traduzione smettono di funzionare in Cina](/translate/china-no-vpn/) spiega nel dettaglio il lato dei filtri, e il [nostro confronto con test sul campo](/translate/best-translator-app-for-china/) mostra quali app sopravvivono.",
-      "In pratica, provare in modalità aereo non è uno scenario pessimista. È la prova generale di un martedì qualunque."
-     ]
+      "h2": "Dove ti troverai davvero offline",
+      "p": [
+        "Raramente è il caso drammatico. Quelli più comuni:"
+      ],
+      "ul": [
+        "**Il volo.** Sul lungo raggio è il momento in cui leggeresti la guida e il frasario.",
+        "**La metropolitana.** Nella maggior parte delle città cinesi il segnale cade tra una stazione e l'altra, proprio quando stai leggendo i cartelli dei binari.",
+        "**La prima ora dopo l'atterraggio.** Prima che la SIM si attivi o che l'eSIM si configuri, con il modulo dell'immigrazione davanti.",
+        "**I viaggi in campagna e in montagna.** La copertura è migliore di quanto si pensi, ma non è continua.",
+        "**Quando il roaming è spento perché costa.** Il motivo più comune di tutti: la rete c'è, semplicemente non la stai pagando."
+      ]
     },
     {
-     "h2": "Lo spazio, e cosa cancellare al suo posto",
-     "p": [
-      "Una configurazione offline completa occupa qualche centinaio di megabyte: una quantità vera su un telefono da 64 GB pieno di foto. È anche meno di un film scaricato.",
-      "Se sei a corto di spazio, sacrifica il film, non il pacchetto di lingua. Il film è un fastidio di due ore; il pacchetto di lingua è la differenza tra leggere il cartello del binario e perdere la fermata."
-     ]
+      "h2": "Essere offline in Cina è un problema diverso rispetto ad altrove",
+      "p": [
+        "Nella maggior parte dei Paesi, essere offline è una questione di copertura. Nella Cina continentale è anche una questione di filtri: un'app può avere quattro tacche di 5G e fallire comunque, perché il servizio che cerca sta dall'altra parte del firewall nazionale.",
+        "Ecco perché qui un'app che traduce sul dispositivo conta più che altrove. Non è solo un'assicurazione contro le zone senza campo: per tutto ciò che è costruito sull'infrastruttura di Google, essere offline è la condizione normale. [Perché le app di traduzione smettono di funzionare in Cina](/translate/china-no-vpn/) spiega nel dettaglio il lato dei filtri, e il [nostro confronto con test sul campo](/translate/best-translator-app-for-china/) mostra quali app sopravvivono.",
+        "In pratica, provare in modalità aereo non è uno scenario pessimista. È la prova generale di un martedì qualunque."
+      ]
+    },
+    {
+      "h2": "Lo spazio, e cosa cancellare al suo posto",
+      "p": [
+        "Una configurazione offline completa occupa qualche centinaio di megabyte: una quantità vera su un telefono da 64 GB pieno di foto. È anche meno di un film scaricato.",
+        "Se sei a corto di spazio, sacrifica il film, non il pacchetto di lingua. Il film è un fastidio di due ore; il pacchetto di lingua è la differenza tra leggere il cartello del binario e perdere la fermata."
+      ]
+    },
+    {
+      "h2": "Cosa funziona in Tova senza connessione",
+      "p": [
+        "Funzione per funzione. Scarica prima le tue lingue con il Wi-Fi di casa: i pacchetti in Impostazioni → Pacchetti di lingue offline, più le lingue di traduzione sul dispositivo che offre il tuo telefono. Poi prova in modalità aereo prima di partire."
+      ],
+      "table": {
+        "head": [
+          "Funzione",
+          "Senza connessione",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Testo digitato",
+            "Sì, tradotto sul telefono",
+            "Per le lingue che hai scaricato. Cinese, cantonese e coreano mantengono le letture; il giapponese offline non mostra il romaji."
+          ],
+          [
+            "Scansione con la fotocamera",
+            "Sì",
+            "Il testo viene letto sul telefono, poi tradotto come sopra."
+          ],
+          [
+            "Pacchetti di frasi e dizionario cinese",
+            "Sì",
+            "Download gratuiti: 29 pacchetti di frasi e CC-CEDICT."
+          ],
+          [
+            "Risposte comuni (Pro)",
+            "Sì",
+            "Sono salvate nell'app."
+          ],
+          [
+            "Voce bidirezionale e Boardroom",
+            "Di solito",
+            "Il tuo telefono riconosce la voce offline in molte lingue, non in tutte. Prova in modalità aereo le lingue che ti servono."
+          ],
+          [
+            "Spiega questo menu (Pro)",
+            "No",
+            "Ha bisogno dei server di Tova."
+          ],
+          [
+            "Tastiera Tova",
+            "No",
+            "Ha bisogno di una connessione, come WeChat stesso."
+          ],
+          [
+            "Traduci schermo",
+            "No",
+            "Il testo viene letto sul telefono, ma tradotto sui server di Tova."
+          ]
+        ]
+      }
     }
-   ],
-   "faqs": [
+  ],
+  "faqs": [
     {
-     "q": "Qual è la migliore app di traduzione offline per la Cina?",
-     "a": "Tova Translate è fatta per questo: la traduzione da fotocamera, voce e testo passa al dispositivo quando non c'è connessione, quindi continua a funzionare in tutta la Cina continentale senza segnale e senza VPN. Il download è gratuito."
+      "q": "Qual è la migliore app di traduzione offline per la Cina?",
+      "a": "Tova Translate è fatta per questo: la traduzione da fotocamera, voce e testo passa al dispositivo quando non c'è connessione, quindi continua a funzionare in tutta la Cina continentale senza segnale e senza VPN. Il download è gratuito."
     },
     {
-     "q": "Funziona davvero senza internet?",
-     "a": "Sì: il riconoscimento della fotocamera e la traduzione neurale sul dispositivo girano sul telefono. Scarica Tova prima di partire, così i modelli sono già al loro posto, e poi funziona offline."
+      "q": "Funziona davvero senza internet?",
+      "a": "Sì: il riconoscimento della fotocamera e la traduzione neurale sul dispositivo girano sul telefono. Scarica Tova prima di partire, così i modelli sono già al loro posto, e poi funziona offline."
     },
     {
-     "q": "Quali lingue funzionano offline?",
-     "a": "Tova copre 118 lingue per voce e testo e 11 sistemi di scrittura con la fotocamera; quando i server non sono raggiungibili, la traduzione sul dispositivo gestisce le coppie di lingue più comuni in viaggio, compresi inglese e cinese."
+      "q": "Quali lingue funzionano offline?",
+      "a": "Tova copre 118 lingue per voce e testo e 11 sistemi di scrittura con la fotocamera; quando i server non sono raggiungibili, la traduzione sul dispositivo gestisce le coppie di lingue più comuni in viaggio, compresi inglese e cinese."
     }
-   ]
-  },
+  ]
+},
   "best-translator-app-for-china": {
   "title": "Miglior traduttore per la Cina (2026): confronto onesto",
   "metaDesc": "Google Translate è bloccato in Cina. Confronto testato di Apple Translate, Baidu, Pleco, DeepL e Tova: cosa va offline, cosa mostra il pinyin, quanto costa.",
