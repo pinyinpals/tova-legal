@@ -64,7 +64,7 @@
    "caption": "Umschrift über jedem Hangeul-Block, dazu die Antworten, die Sie wahrscheinlich hören."
   },
   "common_replies": {
-   "alt": "Tova übersetzt „Do you take cards?“ (Nehmen Sie Karte?) ins Koreanische 카드 되나요? mit der Umschrift ka deu doe na yo und den möglichen Antworten 네, 현금만, 잠시만요 und 얼마요?",
+   "alt": "Tova übersetzt „Do you take cards?“ (Kann ich mit Karte zahlen?) ins Koreanische 카드 되나요? mit der Umschrift ka deu doe na yo und den möglichen Antworten 네, 현금만, 잠시만요 und 얼마요?",
    "caption": "Stellen Sie die Frage und sehen Sie, welche Antworten wahrscheinlich zurückkommen."
   },
   "speak": {
@@ -85,7 +85,7 @@
  "guides": {
   "chinese-menu": {
    "title": "Speisekarte auf Chinesisch: 50 Zeichen mit Pinyin übersetzen",
-   "metaDesc": "Chinesische Speisekarte lesen ohne Chinesisch: 50 Schriftzeichen mit Pinyin, Allergie-Sätze, die ankommen, und Bestellen per Fingerzeig. Offline in China.",
+   "metaDesc": "Chinesische Speisekarte lesen ohne Chinesisch: 50 Schriftzeichen mit Pinyin, Allergie-Sätze, Schärfe-Warnungen und Bestellen per Fingerzeig. Offline in China.",
    "keywords": "chinesische Speisekarte übersetzen, Speisekarte übersetzen App, Speisekarte scannen, Kamera Übersetzer Chinesisch, Pinyin Speisekarte, Essen bestellen China",
    "breadcrumb": "Chinesische Speisekarte übersetzen",
    "h1": "Eine chinesische Speisekarte mit dem Handy übersetzen",
@@ -697,7 +697,7 @@
   },
   "offline-translator-china": { "updated": "2026-09-30",
    "title": "Offline-Übersetzer für China: Kamera, Sprache, ohne VPN",
-   "metaDesc": "Tova übersetzt Kamera, Sprache und Text auf dem Gerät – ohne Netz und ohne VPN, überall in China. Pinyin über jedem Zeichen, 118 Sprachen, kostenlos.",
+   "metaDesc": "Was „offline“ für einen Übersetzer in China wirklich heißt, was Sie vor dem Abflug laden sollten und wo der Empfang abbricht. Tova funktioniert ohne Netz und ohne VPN.",
    "keywords": "Offline Übersetzer China, Übersetzer App offline China, Kamera Übersetzer Chinesisch offline, China Reise Übersetzer ohne Internet, Übersetzer ohne VPN",
    "breadcrumb": "Offline-Übersetzer für China",
    "h1": "Der Offline-Übersetzer für Reisen in China",
@@ -714,7 +714,7 @@
      "p": [
       "Apps verwenden das Wort großzügig, und die Unterschiede entscheiden, ob Sie einen Satz bekommen oder ein Achselzucken.",
       "**Neuronale Übersetzung auf dem Gerät** lässt ein echtes Übersetzungsmodell auf Ihrem Handy laufen. Sie bewältigt Sätze, die sie nie gesehen hat, auch Ihre. Nur sie verhält sich wie die Online-Version, und sie ist der größte Download.",
-      "**Sätze-Pakete** sind eine feste Liste von Reisesätzen mit festen Übersetzungen. Hervorragend für „Wo ist die Toilette?“, nutzlos für den Satz, den Sie wirklich brauchen.",
+      "**Phrasenpakete** sind eine feste Liste von Reisesätzen mit festen Übersetzungen. Hervorragend für „Wo ist die Toilette?“, nutzlos für den Satz, den Sie wirklich brauchen.",
       "**Offline-Wörterbücher** schlagen einzelne Wörter oder Zeichen nach. Unverzichtbar für die Speisekarte, keine Hilfe bei einem Absatz.",
       "Eine gute Offline-Ausstattung hat alle drei, weil sie an verschiedenen Stellen scheitern."
      ]
@@ -736,7 +736,7 @@
         "Nuancen, lange Dokumente, seltene Namen"
        ],
        [
-        "Sätze-Paket",
+        "Phrasenpaket",
         "wenige MB",
         "Feste Reisesituationen, etwas laut sagen",
         "Alles, was nicht auf der Liste steht"
@@ -760,10 +760,10 @@
     {
      "h2": "Wo Sie tatsächlich offline sein werden",
      "p": [
-      "Selten im dramatischen Fall. Die häufigen:"
+      "Selten ist es der dramatische Fall. Die häufigsten:"
      ],
      "ul": [
-      "**Im Flugzeug.** Auf der Langstrecke würden Sie den Reiseführer und das Sprachbuch lesen.",
+      "**Im Flugzeug.** Auf der Langstrecke würden Sie den Reiseführer und den Sprachführer lesen.",
       "**In der U-Bahn.** In den meisten chinesischen Städten bricht der Empfang zwischen den Stationen ab – genau dann, wenn Sie Bahnsteigschilder lesen.",
       "**In der ersten Stunde nach der Landung.** Bevor die SIM aktiv ist oder die eSIM eingerichtet, mit dem Einreiseformular vor sich.",
       "**Auf Reisen übers Land und in den Bergen.** Die Abdeckung ist besser als erwartet, aber nicht lückenlos.",
@@ -904,7 +904,7 @@
             "Ganzes Schild oder ganze Speisekarte scannen",
             "Nur mit Offline-Paketen, vor dem Abflug geladen",
             "Ja",
-            "Wort für Wort, **Erweiterung für $9.99**",
+            "Wort für Wort, **Erweiterung für 9,99 $**",
             "**Ja, kostenlos**"
           ],
           [
@@ -1003,7 +1003,7 @@
       "p": [
         "Kein Übersetzer, und genau darum geht es. Pleco ist das Wörterbuch, das ernsthafte Chinesischlernende seit über zehn Jahren nutzen: Zeichen nachschlagen, indem Sie sie zeichnen, über das Radikal, per Pinyin oder mit der Kamera – und dazu Lesungen, Definitionen, Beispielsätze und Strichfolge bekommen.",
         "Einen Absatz übersetzt es nicht und versucht es auch nicht. Für einzelne Wörter und Zeichen ist es besser als alles andere auf dieser Liste, komplett offline, und die Basis-App ist kostenlos.",
-        "**Was ihm fehlt:** Sätze, Gespräche und alles für WeChat oder andere Apps. Seine Kamera ist eine Erweiterung für $9.99.",
+        "**Was ihm fehlt:** Sätze, Gespräche und alles für WeChat oder andere Apps. Seine Kamera ist eine Erweiterung für 9,99 $.",
         "**Nehmen Sie es, wenn** Sie die Sprache lernen. **Lassen Sie es weg, wenn** Sie einen Satz hineingeben und einen Satz herausbekommen wollen."
       ]
     },
@@ -1028,7 +1028,7 @@
     {
       "h2": "Neu: Übersetzen in WeChat und chinesischen Apps",
       "p": [
-        "**Die Tova-Tastatur: in WeChat antworten.** In China laufen die meisten Gespräche mit Gastgebern, Fahrern und Geschäften über WeChat. Die Tova-Tastatur funktioniert in WeChat, WhatsApp und jeder anderen App: Tippen Sie in Ihrer eigenen Sprache, tippen Sie auf „Übersetzen“, prüfen Sie das Pinyin und die Zeile, die es zurückübersetzt, und tippen Sie dann auf „Ersetzen“. WeChat hat selbst eine Übersetzen-Taste für das, was Sie tippen, kostenlos und unbegrenzt, in wenigen Sprachen (derzeit Chinesisch, Englisch, Japanisch und Koreanisch); sie zeigt nur die Übersetzung und funktioniert nur in WeChat. Die Tova-Tastatur zeigt zusätzlich das Pinyin, eine Rückübersetzung, an der Sie sehen, ob gesagt wird, was Sie meinten, einen Höflich-Schalter für Gastgeber und Geschäftskontakte, viel mehr Sprachen und funktioniert in jeder App. Eine Verbindung ist nötig. Fünf Übersetzungen pro Tag sind kostenlos, mit Pro unbegrenzt. [So funktioniert die Tova-Tastatur (Englisch)](/keyboard/).",
+        "**Die Tova-Tastatur: in WeChat antworten.** In China laufen die meisten Gespräche mit Gastgebern, Fahrern und Geschäften über WeChat. Die Tova-Tastatur funktioniert in WeChat, WhatsApp und jeder anderen App: Tippen Sie in Ihrer eigenen Sprache, tippen Sie auf „Übersetzen“, prüfen Sie das Pinyin und die Zeile, die es zurückübersetzt, und tippen Sie dann auf „Ersetzen“. WeChat hat selbst eine Übersetzen-Taste für das, was Sie tippen, kostenlos und unbegrenzt, in wenigen Sprachen (derzeit Chinesisch, Englisch, Japanisch und Koreanisch); sie zeigt nur die Übersetzung und funktioniert nur in WeChat. Die Tova-Tastatur bietet zusätzlich das Pinyin, eine Rückübersetzung, an der Sie sehen, ob gesagt wird, was Sie meinten, einen Höflich-Schalter für Gastgeber und Geschäftskontakte, viel mehr Sprachen und funktioniert in jeder App. Eine Verbindung ist nötig. Fünf Übersetzungen pro Tag sind kostenlos, mit Pro unbegrenzt. [So funktioniert die Tova-Tastatur (Englisch)](/keyboard/).",
         "**Bildschirm übersetzen: chinesische Apps lesen.** In Meituan, Dianping und Taobao bestellen Sie Essen, finden Restaurants und kaufen ein, und das meiste darin, von Gerichtnamen bis zu Bewertungen, gibt es nur auf Chinesisch. Starten Sie die Bildschirmübersetzung, und ein kleines Tova-Fenster schwebt über der App, in der Sie gerade sind: Auf dem iPhone zeigt es beim Scrollen den Bildschirmbereich darunter in Ihrer Sprache, auf Android legt eine Blase die Übersetzung über jede Zeile. Die Funktion liest Chinesisch, Japanisch, Koreanisch und Englisch und braucht eine Verbindung. Fünf Minuten pro Tag sind kostenlos, mit Pro unbegrenzt. Auf dem iPhone können Sie außerdem einen Kurzbefehl einrichten, der mit einem Druck ein Bildschirmfoto übersetzt, ohne Tageslimit.",
         "Keine andere App auf dieser Liste erledigt eine dieser Aufgaben aus China heraus. Googles Versionen, die Übersetzen-Taste von Gboard und Lens auf Android, laufen über Googles Server. Apples Live-Übersetzung funktioniert nur in Apples eigenen Apps wie Nachrichten. Pleco versucht es gar nicht."
       ]
@@ -2544,7 +2544,7 @@
           ],
           [
             "Andere Apps lesen",
-            "Lens und „Tippen zum Übersetzen“, nur Android; Lens braucht Googles Server",
+            "Lens und „Zum Übersetzen tippen“, nur Android; Lens braucht Googles Server",
             "Bildschirmübersetzung: ein Live-Fenster auf dem iPhone, eine Blase auf Android"
           ],
           [
@@ -2560,7 +2560,7 @@
           [
             "Kosten und Werbung",
             "Kostenlos, ohne Werbung",
-            "Kostenlos mit Werbung; Pro $8.99/Monat, $54.99/Jahr oder ein Travel Pass für 7 Tage zu $5.99"
+            "Kostenlos mit Werbung; Pro 8,99 $/Monat, 54,99 $/Jahr oder ein Travel Pass für 7 Tage zu 5,99 $"
           ]
         ]
       }
@@ -2649,7 +2649,7 @@
     {
       "h2": "Die kurze Antwort",
       "p": [
-        "**Sie lernen Chinesisch? Holen Sie sich Pleco.** Seine Wörterbücher, die Strichfolge, die Suche per Handschrift und die Karteikarten sind allem anderen ein Jahrzehnt voraus, und alles läuft offline. Einiges davon, darunter die Karteikarten und die vollständige Strichfolge, sind kostenpflichtige Erweiterungen.",
+        "**Sie lernen Chinesisch? Holen Sie sich Pleco.** Seine Wörterbücher, die Strichfolge, die Suche per Handschrift und die Karteikarten sind allem anderen ein Jahrzehnt voraus, und alles läuft offline. Manches davon, darunter die Karteikarten und die vollständige Strichfolge, gibt es nur als kostenpflichtige Erweiterung.",
         "**Sie reisen und brauchen Sätze, Speisekarten und Gespräche? Genau das macht Tova.** Halten Sie die Kamera auf ein Schild, und Sie bekommen die ganze Zeile übersetzt, mit Pinyin über jedem Zeichen. Sprechen Sie in Ihrer Sprache, und Tova sagt es auf Chinesisch. Seine Tastatur schreibt Ihre WeChat-Antworten auf Chinesisch, und die Bildschirmübersetzung liest chinesische Apps wie Meituan – zwei Aufgaben, die Pleco gar nicht erst versucht.",
         "Viele haben beide dabei. Sie konkurrieren nicht wirklich um dieselbe Aufgabe, und der Rest dieser Seite zeigt, wo die Grenze zwischen ihnen verläuft."
       ],
@@ -2662,7 +2662,7 @@
       ],
       "ul": [
         "**„Keine praktische Übersetzer-App für Reisen.“** Ein Rezensent aus Großbritannien schrieb im Oktober 2026, dass er sie für „Speisekarten, Schilder und das Fragen nach dem Weg“ nicht empfehlen würde. Ein anderer bekam einen Satz wie „In welche Richtung ist die Bushaltestelle?“ nicht übersetzt. Pleco schlägt Wörter nach; Sätze übersetzt es nicht, und für Erstbesucher sagt es das nicht deutlich genug.",
-        "**Die Kamera kostet extra.** Plecos eigener Eintrag kennzeichnet die Texterkennung (OCR) mit ($). Der Optical Character Recognizer ist eine Erweiterung für $9.99 oder Teil der Pakete Basic für $29.99 und Professional für $59.99. Mehrere Rezensenten ärgerten sich, dass die Handschrifterkennung von kostenlos zu kostenpflichtig wechselte.",
+        "**Die Kamera kostet extra.** Plecos eigener Eintrag kennzeichnet die Texterkennung (OCR) mit ($). Der Optical Character Recognizer ist eine Erweiterung für 9,99 $ oder Teil der Pakete Basic für 29,99 $ und Professional für 59,99 $. Mehrere Rezensenten ärgerten sich, dass die Handschrifterkennung von kostenlos zu kostenpflichtig wechselte.",
         "**Es braucht Einarbeitung.** Pleco ist für Lernende gebaut und entsprechend tief. Rezensenten, die einfach draufhalten und loslegen wollten, nannten es „nicht benutzerfreundlich“ und schwer einzurichten."
       ]
     },
@@ -2687,7 +2687,7 @@
           ],
           [
             "Kamera",
-            "Erfasst ein Wort nach dem anderen und zeigt den Wörterbucheintrag. **Erweiterung für $9.99**",
+            "Erfasst ein Wort nach dem anderen und zeigt den Wörterbucheintrag. **Erweiterung für 9,99 $**",
             "Liest das ganze Schild oder die ganze Speisekarte und übersetzt sie. **Kostenlos**"
           ],
           [
@@ -2738,7 +2738,7 @@
           [
             "Kosten",
             "Basis-App kostenlos; Erweiterungen als Einmalkauf",
-            "Kostenlos; Pro $8.99/Monat oder $54.99/Jahr, oder ein Travel Pass für 7 Tage zu $5.99"
+            "Kostenlos; Pro 8,99 $/Monat oder 54,99 $/Jahr, oder ein Travel Pass für 7 Tage zu 5,99 $"
           ]
         ]
       }
@@ -2785,7 +2785,7 @@
     },
     {
       "q": "Ist die Kamera von Pleco kostenlos?",
-      "a": "Nein. Im US-App-Store ist der Optical Character Recognizer eine Erweiterung für $9.99 und auch in den Paketen Basic für $29.99 und Professional für $59.99 enthalten. Die Wörterbuch-App selbst ist kostenlos."
+      "a": "Nein. Im US-App-Store ist der Optical Character Recognizer eine Erweiterung für 9,99 $ und auch in den Paketen Basic für 29,99 $ und Professional für 59,99 $ enthalten. Die Wörterbuch-App selbst ist kostenlos."
     },
     {
       "q": "Funktioniert Pleco in China ohne VPN?",
@@ -2797,7 +2797,7 @@
     },
     {
       "q": "Ist Tova kostenlos?",
-      "a": "Ja, mit Werbung. Kamera-Scan, Lesungen pro Zeichen, Übersetzung in 118 Sprachen und Sprachübersetzung in beide Richtungen sind kostenlos, ebenso fünf Übersetzungen mit der Tova-Tastatur und fünf Minuten Bildschirmübersetzung pro Tag. Pro entfernt die Werbung und die Tageslimits und bringt Funktionen wie Boardroom für Dreiergespräche und „Häufige Antworten“, für $8.99 im Monat, $54.99 im Jahr oder einen einmaligen Travel Pass für sieben Tage zu $5.99 (US-Preise)."
+      "a": "Ja, mit Werbung. Kamera-Scan, Lesungen pro Zeichen, Übersetzung in 118 Sprachen und Sprachübersetzung in beide Richtungen sind kostenlos, ebenso fünf Übersetzungen mit der Tova-Tastatur und fünf Minuten Bildschirmübersetzung pro Tag. Pro entfernt die Werbung und die Tageslimits und bringt Funktionen wie Boardroom für Dreiergespräche und „Häufige Antworten“, für 8,99 $ im Monat, 54,99 $ im Jahr oder einen einmaligen Travel Pass für sieben Tage zu 5,99 $ (US-Preise)."
     }
   ],
   "toolCta": {

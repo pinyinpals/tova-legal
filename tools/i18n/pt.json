@@ -55,7 +55,7 @@
       "introH": "Romanização, no seu próprio navegador",
       "intro": [
         "A escrita chinesa não dá qualquer pista sobre a própria pronúncia. Um caractere diz o que uma palavra significa e nada sobre como dizê-la: quem reconhece 谢谢 num letreiro pode perfeitamente não saber que se pronuncia xiè xie. A romanização preenche essa lacuna, porque escreve o som com o alfabeto latino e permite pronunciar uma palavra que de outro modo não se conseguiria ler em voz alta.",
-        "Estas duas ferramentas fazem exatamente isso para os dois idiomas em que mais faz falta. Cole um texto e leia-o com a pronúncia por cima de cada caractere. Tudo corre no navegador: o dicionário é descarregado uma vez, a conversão acontece no seu dispositivo e nada do que cola é enviado para lado nenhum, a não ser que carregue em Traduzir no conversor de pinyin."
+        "Estas duas ferramentas fazem exatamente isso para os dois idiomas em que mais faz falta. Cole um texto e leia-o com a pronúncia por cima de cada caractere. Tudo roda no navegador: o dicionário é baixado uma vez, a conversão acontece no seu aparelho e nada do que você cola é enviado para lugar nenhum, a não ser que você toque em Traduzir no conversor de pinyin."
       ],
       "pinyinH": "O conversor de pinyin",
       "pinyin": [
@@ -66,31 +66,31 @@
       "jyutH": "O conversor de Jyutping",
       "jyut": [
         "O cantonês escreve-se praticamente com os mesmos caracteres do mandarim e pronuncia-se de forma completamente diferente, por isso o pinyin não serve de nada em Hong Kong, Macau ou Cantão. O Jyutping é a romanização criada para o cantonês e marca o tom com um número depois de cada sílaba.",
-        "Cole cantonês e obtém Jyutping por cima de cada caractere: 唔該 fica m4 goi1, que significa obrigado ou com licença consoante o momento. Pode desligar os números de tom se quiser apenas as sílabas."
+        "Cole cantonês e veja o Jyutping acima de cada caractere: 唔該 vira m4 goi1, que significa obrigado ou com licença, dependendo do momento. Você pode desligar os números de tom se quiser só as sílabas."
       ],
       "jyutLink": "Abrir o conversor de Jyutping",
       "chooseH": "Pinyin ou Jyutping?",
       "choose": [
-        "Escolha pelo destino, não pelo aspeto do texto: os caracteres são em grande medida os mesmos. Na China continental e em Taiwan fala-se mandarim, logo pinyin. Em Hong Kong e Macau fala-se cantonês, logo Jyutping. Em Cantão e em boa parte de Guangdong convivem os dois.",
+        "Escolha pelo destino, não pela aparência do texto: os caracteres são em grande medida os mesmos. Na China continental e em Taiwan fala-se mandarim, logo pinyin. Em Hong Kong e Macau fala-se cantonês, logo Jyutping. Em Cantão e em boa parte de Guangdong convivem os dois.",
         "Romanizar cantonês com pinyin dá a pronúncia mandarina de palavras cantonesas, que ninguém em Hong Kong vai reconhecer. Outras ferramentas fazem essa troca em silêncio, por isso vale a pena dizê-lo com clareza."
       ],
       "faqH": "Perguntas frequentes",
       "faqs": [
         {
           "q": "Alguma coisa do que eu colo é enviada?",
-          "a": "Não, no caso das conversões. O dicionário é descarregado para o navegador na primeira vez que usa um conversor e, a partir daí, cada conversão acontece no seu dispositivo. A única exceção é o botão Traduzir do conversor de pinyin: ao carregar nele, esse texto é enviado para o servidor do Tova para ser traduzido."
+          "a": "Não, no caso das conversões. O dicionário é baixado para o navegador na primeira vez que você usa um conversor e, a partir daí, cada conversão acontece no seu aparelho. A única exceção é o botão Traduzir do conversor de pinyin: ao tocar nele, esse texto é enviado para o servidor do Tova para ser traduzido."
         },
         {
           "q": "Funciona com caracteres tradicionais?",
-          "a": "Sim. Aceita simplificados e tradicionais, e não precisa de indicar quais está a usar."
+          "a": "Sim. Aceita simplificados e tradicionais, e não precisa indicar quais está usando."
         },
         {
-          "q": "Porque é que um caractere mostra uma leitura inesperada?",
+          "q": "Por que um caractere mostra uma leitura inesperada?",
           "a": "Porque o conversor lê palavras inteiras em vez de caracteres isolados: um caractere com várias leituras recebe a que a sua palavra pede. Quase sempre é a que procura. Quando a leitura é mesmo ambígua, são mostradas as alternativas."
         },
         {
           "q": "Posso usar isto offline?",
-          "a": "Depois de o dicionário carregar, a conversão não precisa de ligação. Para texto que não está num ecrã — uma ementa, uma placa — o Tova Translate lê-o com a câmara do telemóvel e continua a funcionar offline na China continental, sem VPN."
+          "a": "Depois que o dicionário carrega, a conversão não precisa de conexão. Para texto que não está numa tela — um cardápio, uma placa — o Tova Translate lê pela câmera do celular e continua funcionando offline na China continental, sem VPN."
         }
       ]
     }

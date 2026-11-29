@@ -330,12 +330,22 @@ def unlist_locales(src, rel_dir):
             src, n = re.subn(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, follow">', src, count=1)
             if not n:
                 src = src.replace('</head>', '<meta name="robots" content="noindex, follow">\n</head>', 1)
+    # generators re-emit their hreflang links on every rebuild but do not strip these comments: keep one of each
+    seen = set()
+    def _once(m):
+        key = m.group(0).strip()
+        if key in seen:
+            return ''
+        seen.add(key)
+        return m.group(0)
+    src = re.sub(r'\n?<!--tv:alt \S+ \S+-->', lambda m: _once(m), src)
     return src
 
 
 def alternates(src):
     alts = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', src)
     alts += re.findall(r'<!--tv:alt (\S+) (\S+)-->', src)
+    alts = list(dict.fromkeys(alts))
     return [(c, h.replace('https://tovatranslate.app', '')) for c, h in alts if c != 'x-default']
 
 

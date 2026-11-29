@@ -31,7 +31,7 @@
     "related": "Passend dazu",
     "builtFrom": "Erstellt aus offenen Daten:",
     "tones": "Töne",
-    "toneMarks": "Zeichen",
+    "toneMarks": "Tonzeichen",
     "toneNumbers": "Zahlen",
     "toneNone": "Keine",
     "toneNumbersLabel": "Tonzahlen anzeigen",
@@ -139,7 +139,7 @@
         },
         {
           "q": "Spricht man Pinyin so aus, wie man es im Deutschen lesen würde?",
-          "a": "Nein, und darin liegt die Falle. Pinyin nutzt das lateinische Alphabet mit eigenen Lautwerten: q klingt wie ein weiches „tj“, x wie ein sehr helles „sch“, zh wie ein retroflexes „dsch“, c wie ein behauchtes „ts“, r hat im Deutschen keine klare Entsprechung, und ü entspricht dem deutschen ü, wird im Pinyin aber anders geschrieben als u. Wer Pinyin mit deutschen Lautwerten liest, wird von Muttersprachlern nicht verstanden. Dieses Tool liefert die Standardumschrift; für den Klang sollte man sie hören."
+          "a": "Nein, und darin liegt die Falle. Pinyin nutzt das lateinische Alphabet mit eigenen Lautwerten: q klingt wie ein weiches „tj“, x wie ein sehr helles „sch“, zh wie ein retroflexes „dsch“, c wie ein behauchtes „ts“, r hat im Deutschen keine klare Entsprechung, und ü entspricht dem deutschen ü, wird nach j, q, x und y aber einfach als u geschrieben. Wer Pinyin mit deutschen Lautwerten liest, wird von Muttersprachlern nicht verstanden. Dieses Tool liefert die Standardumschrift; für den Klang sollte man sie hören."
         },
         {
           "q": "Kommt es mit Zeichen zurecht, die mehrere Aussprachen haben?",
@@ -169,7 +169,7 @@
       "breadcrumb": "Jyutping-Konverter",
       "title": "Jyutping-Konverter — Kantonesische Umschrift, kostenlos",
       "metaDesc": "Kantonesisch einfügen und Jyutping mit Tonzahlen über jedem Zeichen sehen. Liest ganze Wörter, 銀行 ergibt ngan4 hong4. Kostenlos, im Browser, ohne Konto.",
-      "keywords": "jyutping konverter, kantonesisch umschrift, kantonesisch romanisierung, jyutping online, kantonesische aussprache, kantonesisch tone",
+      "keywords": "jyutping konverter, kantonesisch umschrift, kantonesisch romanisierung, jyutping online, kantonesische aussprache, kantonesisch töne",
       "h1": "Jyutping-Konverter",
       "lede": "Fügen Sie Kantonesisch ein und lesen Sie es mit Jyutping über jedem Zeichen. Gebaut für Langzeichen und für die umgangssprachlichen Schreibungen, die in Hongkong tatsächlich verwendet werden – 嘅, 咗, 喺, 唔, 佢.",
       "inputLabel": "Kantonesischer Text",

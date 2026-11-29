@@ -12,7 +12,7 @@
   "ctaSmall": "Scarica su",
   "ctaPlaySmall": "Disponibile su",
   "ctaBig": "App Store",
-  "midCtaTitle": "Provalo sul prossimo menu o cartello",
+  "midCtaTitle": "Provala sul prossimo menu o cartello",
   "midCtaText": "Gratis su App Store e Google Play. Funziona offline in Cina, senza VPN.",
   "tableHint": "Scorri per vedere tutta la tabella →",
   "guideArrow": "Guida →",
@@ -561,7 +561,7 @@
    "keywords": "tradurre in Cina senza VPN, app traduzione Cina senza VPN, traduttore offline Cina, Google Translate bloccato in Cina, traduttore per viaggio in Cina, traduttore senza VPN",
    "breadcrumb": "Tradurre in Cina senza VPN",
    "h1": "Tradurre in Cina senza VPN",
-   "lede": "I server di Google Translate sono bloccati dal Great Firewall, quindi l'app che funziona ovunque si spegne appena atterri. Quando i server non sono raggiungibili, Tova passa alla traduzione sul dispositivo e continua a funzionare senza VPN e senza segnale.",
+   "lede": "Online no: i server di Google Translate sono bloccati nella Cina continentale, quindi l'app non può tradurre su una rete cinese. I pacchetti offline funzionano ancora se li hai scaricati prima di partire, e Apple Translate funziona senza VPN. Quando i server non sono raggiungibili, Tova passa alla traduzione sul dispositivo e continua a funzionare senza VPN e senza segnale.",
    "query": "tradurre in Cina senza VPN",
    "steps": [
     "Scarica Tova prima di partire, così i modelli di traduzione sul dispositivo sono già pronti.",
@@ -771,7 +771,7 @@
      ]
     },
     {
-     "h2": "Offline in Cina è un problema diverso che altrove",
+     "h2": "Essere offline in Cina è un problema diverso rispetto ad altrove",
      "p": [
       "Nella maggior parte dei Paesi, essere offline è una questione di copertura. Nella Cina continentale è anche una questione di filtri: un'app può avere quattro tacche di 5G e fallire comunque, perché il servizio che cerca sta dall'altra parte del firewall nazionale.",
       "Ecco perché qui un'app che traduce sul dispositivo conta più che altrove. Non è solo un'assicurazione contro le zone senza campo: per tutto ciò che è costruito sull'infrastruttura di Google, essere offline è la condizione normale. [Perché le app di traduzione smettono di funzionare in Cina](/translate/china-no-vpn/) spiega nel dettaglio il lato dei filtri, e il [nostro confronto con test sul campo](/translate/best-translator-app-for-china/) mostra quali app sopravvivono.",
@@ -904,7 +904,7 @@
             "Leggere un intero cartello o menu",
             "Solo con i pacchetti offline scaricati prima di partire",
             "Sì",
-            "Una parola alla volta, **componente aggiuntivo da $9.99**",
+            "Una parola alla volta, **componente aggiuntivo da 9,99 $**",
             "**Sì, gratis**"
           ],
           [
@@ -1003,7 +1003,7 @@
       "p": [
         "Non è un traduttore, ed è proprio questo il punto. Pleco è il dizionario che chi studia seriamente il cinese usa da più di dieci anni: cerchi un carattere disegnandolo, per radicale, per pinyin o con la fotocamera, e ottieni letture, definizioni, frasi d'esempio e ordine dei tratti.",
         "Non ti tradurrà un paragrafo e non ci prova nemmeno. Per singole parole e caratteri è meglio di qualsiasi altra app di questa lista, funziona completamente offline e l'app base è gratuita.",
-        "**Cosa gli manca:** le frasi, la conversazione e qualsiasi cosa per WeChat o altre app. La fotocamera è un componente aggiuntivo da $9.99.",
+        "**Cosa gli manca:** le frasi, la conversazione e qualsiasi cosa per WeChat o altre app. La fotocamera è un componente aggiuntivo da 9,99 $.",
         "**Usalo se** stai studiando la lingua. **Lascialo perdere se** vuoi inserire una frase e ottenerne un'altra."
       ]
     },
@@ -1899,7 +1899,7 @@
     {
      "h2": "Il fiume Li e Yangshuo, Guangxi",
      "p": [
-      "Tra Guilin e Yangshuo il fiume Li si snoda tra centinaia di ripidi picchi carsici verdi, il paesaggio di innumerevoli dipinti su rotolo. Il carsismo di Guilin è stato aggiunto al sito patrimonio mondiale del Carsismo della Cina meridionale nel 2014. Il tratto di Xingping è la scena stampata sul retro della banconota da 20 yuan.",
+      "Tra Guilin e Yangshuo il fiume Li si snoda tra centinaia di ripidi picchi carsici verdi, il paesaggio di innumerevoli dipinti su rotolo. Il paesaggio carsico di Guilin è stato aggiunto al sito patrimonio mondiale del Carso della Cina meridionale nel 2014. Il tratto di Xingping è la scena stampata sul retro della banconota da 20 yuan.",
       "La giornata classica è una barca che scende il fiume da Guilin a Yangshuo, circa quattro ore, poi qualche giorno a Yangshuo: in bici tra i picchi, una zattera di bambù sul più piccolo fiume Yulong, e la camminata o la zattera a Xingping. Yangshuo ha una sua stazione sulla linea ad alta velocità, quindi puoi arrivare in treno e fare il fiume in giornata partendo da lì."
      ],
      "table": {
@@ -2560,7 +2560,7 @@
           [
             "Costo e pubblicità",
             "Gratis, senza pubblicità",
-            "Gratis con pubblicità; Pro $8.99/mese, $54.99/anno o un Travel Pass di 7 giorni a $5.99"
+            "Gratis con pubblicità; Pro 8,99 $/mese, 54,99 $/anno o un Travel Pass di 7 giorni a 5,99 $"
           ]
         ]
       }
@@ -2662,7 +2662,7 @@
       ],
       "ul": [
         "**«Non è un'app pratica per tradurre in viaggio.»** Un recensore britannico, a ottobre 2026, ha scritto che per «menu, cartelli e chiedere indicazioni» non la consiglierebbe. Un altro non è riuscito a farsi tradurre una frase come «da che parte è la fermata dell'autobus». Pleco cerca parole; non traduce frasi, e non lo dice abbastanza chiaramente a chi la usa per la prima volta.",
-        "**La fotocamera si paga a parte.** La scheda di Pleco stessa segna l'OCR con ($). L'Optical Character Recognizer è un componente aggiuntivo da $9.99, oppure fa parte dei pacchetti Basic da $29.99 e Professional da $59.99. Diversi recensori non erano contenti che il riconoscimento della scrittura a mano sia passato da gratuito a pagamento.",
+        "**La fotocamera si paga a parte.** La scheda di Pleco stessa segna l'OCR con ($). L'Optical Character Recognizer è un componente aggiuntivo da 9,99 $, oppure fa parte dei pacchetti Basic da 29,99 $ e Professional da 59,99 $. Diversi recensori non erano contenti che il riconoscimento della scrittura a mano sia passato da gratuito a pagamento.",
         "**Richiede un po' di pratica.** Pleco è pensato per chi studia e ha la profondità che serve. Chi voleva solo inquadrare e partire l'ha definito «poco intuitivo» e difficile da configurare."
       ]
     },
@@ -2687,7 +2687,7 @@
           ],
           [
             "Fotocamera",
-            "Inquadra una parola alla volta e ne mostra la voce del dizionario. **Componente aggiuntivo da $9.99**",
+            "Inquadra una parola alla volta e ne mostra la voce del dizionario. **Componente aggiuntivo da 9,99 $**",
             "Legge tutto il cartello o il menu e lo traduce. **Gratis**"
           ],
           [
@@ -2738,7 +2738,7 @@
           [
             "Costo",
             "App base gratuita; componenti aggiuntivi una tantum",
-            "Gratis; Pro $8.99/mese o $54.99/anno, oppure un Travel Pass di 7 giorni a $5.99"
+            "Gratis; Pro 8,99 $/mese o 54,99 $/anno, oppure un Travel Pass di 7 giorni a 5,99 $"
           ]
         ]
       }
@@ -2785,7 +2785,7 @@
     },
     {
       "q": "La fotocamera di Pleco è gratuita?",
-      "a": "No. Nell'App Store statunitense l'Optical Character Recognizer è un componente aggiuntivo da $9.99, compreso anche nei pacchetti Basic da $29.99 e Professional da $59.99. L'app base del dizionario è gratuita."
+      "a": "No. Nell'App Store statunitense l'Optical Character Recognizer è un componente aggiuntivo da 9,99 $, compreso anche nei pacchetti Basic da 29,99 $ e Professional da 59,99 $. L'app base del dizionario è gratuita."
     },
     {
       "q": "Pleco funziona in Cina senza VPN?",
@@ -2797,7 +2797,7 @@
     },
     {
       "q": "Tova è gratuita?",
-      "a": "Sì, con pubblicità. La scansione con la fotocamera, le letture carattere per carattere, la traduzione in 118 lingue e la voce nei due sensi sono gratuite, e lo sono anche cinque traduzioni al giorno con la tastiera Tova e cinque minuti al giorno di Traduci schermo. Pro toglie la pubblicità e i limiti giornalieri e aggiunge funzioni come la conversazione Boardroom a tre voci e «Risposte comuni», a $8.99 al mese, $54.99 all'anno o con un Travel Pass una tantum di sette giorni a $5.99 (prezzi USA)."
+      "a": "Sì, con pubblicità. La scansione con la fotocamera, le letture carattere per carattere, la traduzione in 118 lingue e la voce nei due sensi sono gratuite, e lo sono anche cinque traduzioni al giorno con la tastiera Tova e cinque minuti al giorno di Traduci schermo. Pro toglie la pubblicità e i limiti giornalieri e aggiunge funzioni come la conversazione Boardroom a tre voci e «Risposte comuni», a 8,99 $ al mese, 54,99 $ all'anno o con un Travel Pass una tantum di sette giorni a 5,99 $ (prezzi USA)."
     }
   ],
   "toolCta": {
