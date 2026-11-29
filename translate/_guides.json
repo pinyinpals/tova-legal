@@ -4045,7 +4045,7 @@
     ],
     "faqs": [
       {
-        "q": "Is there a camera app that shows pinyin?",
+        "q": "Is there a hanzi to pinyin camera app?",
         "a": "Tova does. Point the camera at Chinese text, tap the shutter, and it shows each character with Hanyu Pinyin above it and the English meaning underneath, in a panel at the bottom of the screen. The pinyin is generated for the text in front of you rather than taken from a phrasebook, so it works on text nobody has translated before."
       },
       {
