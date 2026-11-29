@@ -1008,6 +1008,26 @@
         "a": "Google's translation servers are blocked by the Great Firewall, so the app can't reach them without a VPN. Tova avoids the problem because it can run translation on your phone when a server is unreachable, instead of going dark."
       },
       {
+        "q": "Is Google Translate banned in China?",
+        "a": "Its servers are blocked rather than the app being taken off your phone. If Google Translate is already installed it stays there, but on a Chinese network it cannot connect. Google also closed its China-only site, translate.google.cn, in October 2022."
+      },
+      {
+        "q": "Does the Google Translate app work in China offline?",
+        "a": "Partly. Languages you downloaded before you arrived keep working offline. Downloading them from inside China is the step that fails, so do it on your home Wi-Fi and test it in aeroplane mode before you fly."
+      },
+      {
+        "q": "Does Google Translate work in China with roaming or an eSIM?",
+        "a": "Often. Data roaming on your home SIM, and most travel eSIMs sold for China, usually route through a network outside the country, so blocked services can load. It is not guaranteed, because some route locally and carriers change their arrangements, so ask your provider and have an offline plan as well."
+      },
+      {
+        "q": "Does Google Lens work in China?",
+        "a": "Not on a Chinese network. Lens sends your picture to Google's servers, which are blocked there. It may load on roaming or an eSIM that routes abroad, like other Google services."
+      },
+      {
+        "q": "Does DeepL work in China?",
+        "a": "It was unreliable on a mainland Chinese network in our September 2026 test, and it has no offline mode, so it also fails when you have no signal."
+      },
+      {
         "q": "Does Apple Translate work in China?",
         "a": "Yes. Apple Translate is reachable on mainland Chinese networks, and languages you download in Settings work fully offline. It gives you the meaning but not pinyin above each character."
       },
@@ -4027,6 +4047,14 @@
       {
         "q": "Is there a camera app that shows pinyin?",
         "a": "Tova does. Point the camera at Chinese text, tap the shutter, and it shows each character with Hanyu Pinyin above it and the English meaning underneath, in a panel at the bottom of the screen. The pinyin is generated for the text in front of you rather than taken from a phrasebook, so it works on text nobody has translated before."
+      },
+      {
+        "q": "Is the pinyin camera free?",
+        "a": "Yes. Camera translation with pinyin above each character is part of the free plan, which shows ads. Pro removes the ads and adds extras such as Explain this menu, for $8.99 a month or $54.99 a year."
+      },
+      {
+        "q": "Does it work on Android as well as iPhone?",
+        "a": "Yes. Tova is on the App Store and Google Play, and the camera with pinyin works the same way on both."
       },
       {
         "q": "Does it use real tone marks?",
