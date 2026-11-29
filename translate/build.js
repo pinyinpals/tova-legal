@@ -125,7 +125,11 @@ const ROOT = __dirname;
 const SITE = 'https://tovatranslate.app';
 const APP_STORE = 'https://apps.apple.com/us/app/tova-translate/id6764455741';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.tovatranslate.app';
-const guides = JSON.parse(fs.readFileSync(path.join(ROOT, '_guides.json'), 'utf8'));
+/* An English guide may also carry "publishOn": "YYYY-MM-DD" (UTC, or TOVA_BUILD_DATE when set). Until that day it
+ * does not exist for the build: no page, no hub card, no related link, no sitemap entry. Lets new pages wait on main. */
+const BUILD_DATE = process.env.TOVA_BUILD_DATE || new Date().toISOString().slice(0, 10);
+const guides = JSON.parse(fs.readFileSync(path.join(ROOT, '_guides.json'), 'utf8'))
+  .filter(g => !(g.publishOn && g.publishOn > BUILD_DATE));
 const PLATES = JSON.parse(fs.readFileSync(path.join(ROOT, '_plates.json'), 'utf8'));
 const BY_SLUG = Object.fromEntries(guides.map(g => [g.slug, g]));
 const IMG_W = 280, IMG_H = 607; // media/app/*.webp are 560x1215 (2x)
@@ -151,7 +155,6 @@ for (const l of LOCALES) {
 }
 /* A translated guide may carry "publishOn": "YYYY-MM-DD". Until that day (UTC, or TOVA_BUILD_DATE when set)
  * the build treats it as untranslated: no page, no hreflang, no hub link. Lets translations wait on main. */
-const BUILD_DATE = process.env.TOVA_BUILD_DATE || new Date().toISOString().slice(0, 10);
 for (const t of Object.values(I18N))
   for (const [slug, e] of Object.entries(t.guides || {})) if (e.publishOn && e.publishOn > BUILD_DATE) delete t.guides[slug];
 const ACTIVE = LOCALES.filter(l => I18N[l.code]);
@@ -1020,6 +1023,12 @@ const HUB = [
   { id: 'cantonese', h2: 'Hong Kong, Macau and Guangzhou: Cantonese',
     p: 'Cantonese uses mostly the same characters as Mandarin but reads them differently, so Mandarin pinyin on a Hong Kong menu is worse than no reading at all. The Jyutping guide explains the six tones and the Cantonese-only characters on signs.',
     slugs: ['cantonese-jyutping'] },
+  { id: 'business', h2: 'Business trips: the Canton Fair',
+    p: 'Dates, free buyer registration, visas and getting to the halls in Guangzhou, and how to talk to suppliers and read catalogues when you don’t speak Chinese.',
+    slugs: ['canton-fair'] },
+  { id: 'names', h2: 'Your Chinese name',
+    p: 'How Chinese names are built, how to choose one for yourself when nobody has given you one, and the mistakes native speakers laugh at.',
+    slugs: ['choose-a-chinese-name'] },
   { id: 'talk', h2: 'Conversations and handwriting',
     p: 'Some situations are not a sign on a wall: a meeting in three languages, or a note written by hand. These guides explain what works, and where it still fails.',
     slugs: ['three-way-conversation', 'translate-handwriting'] },
@@ -1041,7 +1050,7 @@ function hubPage() {
       { "@type": "ListItem", "position": i + 1, "url": `${SITE}/translate/${s}/`, "name": BY_SLUG[s].breadcrumb })) } ] };
   const card = (s, tag) => { const g = BY_SLUG[s];
     return `<a class="rcard${tag ? ' feat' : ''}" href="/translate/${s}/">${tag ? `<em>${esc(tag)}</em>` : ''}${esc(g.breadcrumb)}<span>${esc(g.lede.length > 110 ? g.lede.slice(0, g.lede.lastIndexOf(' ', 107)) + '…' : g.lede)}</span></a>`; };
-  const cats = HUB.map(c => `<section class="cat${c.feat ? ' start' : ''}" id="${c.id}"><h2>${esc(c.h2)}</h2><p>${esc(c.p)}</p><div class="related">`
+  const cats = HUB.filter(c => c.slugs.length).map(c => `<section class="cat${c.feat ? ' start' : ''}" id="${c.id}"><h2>${esc(c.h2)}</h2><p>${esc(c.p)}</p><div class="related">`
     + c.slugs.map(s => card(s, c.tags && c.tags[s])).join('')
     + '</div></section>').join('');
   const jump = `<nav class="jump" aria-label="Jump to a section">`
