@@ -1120,6 +1120,8 @@
     .cmp-t thead th { font-size: 10.5px; padding: 10px 2px; letter-spacing: -0.01em; overflow-wrap: anywhere; }
     .cmp-t thead th:first-child { width: 33%; }
     .cmp-t tbody th { padding-left: 12px; } }
+  /* 2026-11-29: Chrome extension badge next to the app stores */
+  @media (max-width: 600px) { .hero-get .store-badge.cws { flex: 1 1 100%; } }
 </style>
 <style id="tv-chrome">
 .tv-hdr{position:sticky;top:0;z-index:100;background:rgba(7,78,116,.94);
@@ -1239,6 +1241,13 @@
             <span class="store-name">Google Play</span>
           </span>
         </a>
+        <a class="store-badge cws" href="https://chromewebstore.google.com/detail/tova-translate-pinyin-rom/lpiihabeijjfgnkahbbicfbgojfmiemp" target="_blank" rel="noopener" aria-label="Add Tova to Chrome">
+          <svg class="store-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3.6" fill="currentColor" stroke="none"/><path d="M12 8.4h9.3M8.9 13.8 4.2 5.7M15.1 13.8l-4.6 8"/></svg>
+          <span class="store-text">
+            <span class="store-eyebrow" data-t="cws_for">Erweiterung für</span>
+            <span class="store-name">Chrome</span>
+          </span>
+        </a>
       </div>
       <div class="reassurance">
         <span><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Kostenlos herunterladen</span>
@@ -1291,7 +1300,7 @@
       <li><span data-t="trust3">118 Sprachen</span></li>
       <li><span data-t="trust4">Pinyin über jedem Zeichen</span></li>
       <li><span data-t="trust5">Funktioniert offline</span></li>
-      <li><span data-t="trust6">Übersetzt direkt in WeChat</span></li>
+      <li><span data-t="trust6">Übersetzt direkt in jeder App</span></li>
     </ul>
     <div class="stats">
       <div class="stat"><div class="stat-num">118</div><div class="stat-label" data-t="stat1">Sprachen</div></div>
@@ -1620,6 +1629,13 @@
         <span class="store-text">
           <span class="store-eyebrow" data-t="play_get_on">Jetzt bei</span>
           <span class="store-name">Google Play</span>
+        </span>
+      </a>
+      <a class="store-badge cws" href="https://chromewebstore.google.com/detail/tova-translate-pinyin-rom/lpiihabeijjfgnkahbbicfbgojfmiemp" target="_blank" rel="noopener" aria-label="Add Tova to Chrome">
+        <svg class="store-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3.6" fill="currentColor" stroke="none"/><path d="M12 8.4h9.3M8.9 13.8 4.2 5.7M15.1 13.8l-4.6 8"/></svg>
+        <span class="store-text">
+          <span class="store-eyebrow" data-t="cws_for">Erweiterung für</span>
+          <span class="store-name">Chrome</span>
         </span>
       </a>
     </div>

@@ -145,7 +145,8 @@
     "pl_p8": "Unlimited screen translate",
     "trust4": "Pinyin above every character",
     "trust5": "Works offline",
-    "trust6": "Translate inside WeChat"
+    "trust6": "Translate inside any app",
+    "cws_for": "Extension for"
   },
   "zh-cn": {
     "title": "Tova Translate — 中国旅行拍照翻译，无需 VPN",
@@ -293,7 +294,8 @@
     "pl_p8": "屏幕翻译不限时",
     "trust4": "每个字上方标注拼音",
     "trust5": "可离线使用",
-    "trust6": "在微信里直接翻译"
+    "trust6": "在任何应用里直接翻译",
+    "cws_for": "扩展程序"
   },
   "zh-tw": {
     "title": "Tova Translate — 中國旅遊拍照翻譯，無需 VPN",
@@ -441,7 +443,8 @@
     "pl_p8": "螢幕翻譯不限時間",
     "trust4": "每個字上方標注拼音",
     "trust5": "可離線使用",
-    "trust6": "在微信裡直接翻譯"
+    "trust6": "在任何 App 裡直接翻譯",
+    "cws_for": "擴充功能"
   },
   "ja": {
     "title": "Tova Translate — 中国対応カメラ翻訳・VPN不要",
@@ -589,7 +592,8 @@
     "pl_p8": "画面翻訳が無制限",
     "trust4": "すべての漢字にピンイン",
     "trust5": "オフラインでも使える",
-    "trust6": "WeChat の中で翻訳"
+    "trust6": "どのアプリの中でも翻訳",
+    "cws_for": "拡張機能"
   },
   "ko": {
     "title": "Tova Translate — VPN 없이 쓰는 중국 번역",
@@ -737,7 +741,8 @@
     "pl_p8": "화면 번역 무제한",
     "trust4": "모든 한자 위에 병음",
     "trust5": "오프라인 사용 가능",
-    "trust6": "위챗 안에서 번역"
+    "trust6": "어떤 앱에서든 번역",
+    "cws_for": "확장 프로그램"
   },
   "es": {
     "title": "Tova Translate — Traductor con cámara para China, sin VPN",
@@ -885,7 +890,8 @@
     "pl_p8": "Traducir pantalla sin límite",
     "trust4": "Pinyin sobre cada carácter",
     "trust5": "Funciona sin conexión",
-    "trust6": "Traduce dentro de WeChat"
+    "trust6": "Traduce dentro de cualquier app",
+    "cws_for": "Extensión para"
   },
   "fr": {
     "title": "Tova Translate — Traducteur photo pour la Chine, sans VPN",
@@ -1033,7 +1039,8 @@
     "pl_p8": "Traduire l’écran sans limite",
     "trust4": "Pinyin au-dessus de chaque caractère",
     "trust5": "Fonctionne hors ligne",
-    "trust6": "Traduit dans WeChat"
+    "trust6": "Traduit dans n’importe quelle app",
+    "cws_for": "Extension pour"
   },
   "de": {
     "title": "Tova Translate — Chinesisch-Übersetzer mit Kamera, ohne VPN",
@@ -1181,7 +1188,8 @@
     "pl_p8": "Bildschirm übersetzen ohne Limit",
     "trust4": "Pinyin über jedem Zeichen",
     "trust5": "Funktioniert offline",
-    "trust6": "Übersetzt direkt in WeChat"
+    "trust6": "Übersetzt direkt in jeder App",
+    "cws_for": "Erweiterung für"
   },
   "pt": {
     "title": "Tova Translate — Tradutor de câmera para a China, sem VPN",
@@ -1329,7 +1337,8 @@
     "pl_p8": "Tradução de tela ilimitada",
     "trust4": "Pinyin acima de cada caractere",
     "trust5": "Funciona offline",
-    "trust6": "Traduz dentro do WeChat"
+    "trust6": "Traduz dentro de qualquer app",
+    "cws_for": "Extensão para"
   },
   "it": {
     "title": "Tova Translate — Traduttore da fotocamera in Cina, senza VPN",
@@ -1477,7 +1486,8 @@
     "pl_p8": "Traduci schermo senza limiti",
     "trust4": "Pinyin sopra ogni carattere",
     "trust5": "Funziona offline",
-    "trust6": "Traduce dentro WeChat"
+    "trust6": "Traduce dentro qualsiasi app",
+    "cws_for": "Estensione per"
   },
   "th": {
     "title": "Tova Translate — แอปแปลด้วยกล้องในจีน ไม่ต้องใช้ VPN",
@@ -1625,7 +1635,8 @@
     "pl_p8": "แปลหน้าจอได้ไม่จำกัด",
     "trust4": "พินอินเหนือตัวอักษรทุกตัว",
     "trust5": "ใช้งานออฟไลน์ได้",
-    "trust6": "แปลใน WeChat ได้เลย"
+    "trust6": "แปลได้ในทุกแอป",
+    "cws_for": "ส่วนขยายสำหรับ"
   },
   "vi": {
     "title": "Tova Translate — Dịch camera ở Trung Quốc, không cần VPN",
@@ -1773,7 +1784,8 @@
     "pl_p8": "Dịch màn hình không giới hạn",
     "trust4": "Pinyin trên từng chữ",
     "trust5": "Dùng được khi ngoại tuyến",
-    "trust6": "Dịch ngay trong WeChat"
+    "trust6": "Dịch ngay trong mọi ứng dụng",
+    "cws_for": "Tiện ích cho"
   },
   "id": {
     "title": "Tova Translate — Penerjemah kamera di Tiongkok, tanpa VPN",
@@ -1921,7 +1933,8 @@
     "pl_p8": "Terjemahan layar tanpa batas",
     "trust4": "Pinyin di atas setiap karakter",
     "trust5": "Bisa dipakai offline",
-    "trust6": "Terjemahkan langsung di WeChat"
+    "trust6": "Terjemahkan langsung di aplikasi apa pun",
+    "cws_for": "Ekstensi untuk"
   },
   "tl": {
     "title": "Tova Translate — Camera translator para sa Tsina, walang VPN",
@@ -2069,6 +2082,7 @@
     "pl_p8": "Walang limit na screen translate",
     "trust4": "Pinyin sa ibabaw ng bawat character",
     "trust5": "Gumagana kahit offline",
-    "trust6": "Mag-translate sa loob ng WeChat"
+    "trust6": "Mag-translate sa loob ng kahit anong app",
+    "cws_for": "Extension para sa"
   }
 }
