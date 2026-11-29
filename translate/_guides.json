@@ -1053,7 +1053,7 @@
       {
         "h2": "What works inside mainland China",
         "p": [
-          "Tested on an iPhone on a mainland Chinese network in September 2026. Treat it as a starting point rather than gospel: what is reachable changes, sometimes within a single week."
+          "Tested on an iPhone on a mainland Chinese network in September 2026. Treat it as a starting point rather than gospel: what is reachable changes, sometimes within a single week. For the full side-by-side, see [Tova vs Google Translate in China](/translate/tova-vs-google-translate-china/) and [Tova vs Pleco](/translate/tova-vs-pleco/)."
         ],
         "table": {
           "head": [
@@ -3329,7 +3329,7 @@
       {
         "h2": "You do not need to learn Chinese to read a sign",
         "p": [
-          "Chinese has no alphabet, which is why it looks impossible. But reading a sign is not the same as learning the language, and the gap is smaller than it looks.",
+          "Chinese has no alphabet, which is why it looks impossible. But [reading a sign](/translate/chinese-signs/) is not the same as learning the language, and the gap is smaller than it looks.",
           "Characters are not pictures to memorise one by one. Most are built from a **radical** — a component that hints at meaning — plus a component that hints at sound. 河 (river), 湖 (lake) and 海 (sea) all carry the same three-stroke water radical on the left. Once you see it, you see it everywhere.",
           "You are not trying to read fluently. You are trying to recognise enough to know whether the door says entrance or exit, and to say the name of the place you are going."
         ]
@@ -3467,9 +3467,9 @@
       {
         "h2": "How a camera actually helps",
         "p": [
-          "Point-and-read closes the loop the dictionary cannot: you do not need to know a character's pronunciation to look it up, because the camera recognises the shape for you.",
+          "Point-and-read closes the loop the dictionary cannot: you do not need to know a character's pronunciation to look it up, because the camera recognises the shape for you. If you already use a dictionary app, here is [how Tova compares with Pleco](/translate/tova-vs-pleco/).",
           "The useful form of this is not just the translation. It is the translation **with the reading above each character**, because that is what lets you attempt the word, hear yourself, and start recognising it unaided. A translation alone teaches you nothing — you point, you eat, you forget.",
-          "Handwriting and calligraphy are still hard, for cameras as much as for learners. Faded signs, brush strokes and stylised restaurant logos defeat every scanner some of the time."
+          "[Handwriting](/translate/translate-handwriting/) and calligraphy are still hard, for cameras as much as for learners. Faded signs, brush strokes and stylised restaurant logos defeat every scanner some of the time."
         ]
       },
       {
@@ -3478,7 +3478,7 @@
           "**Day one:** 出口 (exit) and 洗手间 (bathroom). That is genuinely enough to be functional.",
           "**Day two or three:** the numbers 一二三四五六七八九十, which turn prices and platform numbers from guesses into facts.",
           "**By the end of the week:** 站 (station) and 路 (road), so street names and subway maps stop being decoration.",
-          "**Whenever you eat:** scan the menu and read the pinyin out loud before you point. Five seconds, and it is the only practice that sticks, because you immediately find out whether you were understood."
+          "**Whenever you eat:** [scan the menu](/translate/chinese-menu/) and read the pinyin out loud before you point. Five seconds, and it is the only practice that sticks, because you immediately find out whether you were understood."
         ]
       }
     ],
@@ -3884,7 +3884,7 @@
       {
         "h2": "Why a translation is not enough",
         "p": [
-          "A translator tells you what a sign means. It does not tell you how to say it, and that matters more often than you would expect: asking a taxi driver for a street, ordering the dish you liked yesterday, checking you have the right station. In each case you need the sound of the Chinese, not the English.",
+          "A translator tells you what a sign means. It does not tell you how to say it, and that matters more often than you would expect: asking a taxi driver for a street, [ordering the dish](/translate/chinese-menu/) you liked yesterday, checking you have the right station. In each case you need the sound of the Chinese, not the English.",
           "Hanyu Pinyin is the standard way of writing Mandarin sounds in the Latin alphabet, with tone marks over the vowels. A pinyin camera app reads the characters and gives you that pinyin for each one. Tova shows it in a panel at the bottom of the camera screen, as tiles: the pinyin sits above each character, the translation underneath. The characters stay, so you can match what is on your screen to what is on the wall.",
           "If you have text rather than a sign in front of you — a message, an address someone sent you — the [free pinyin converter](/tools/pinyin-converter/) does the same thing in a browser."
         ]
@@ -4022,7 +4022,7 @@
       {
         "h2": "Checking a street name for a taxi",
         "p": [
-          "Drivers rarely read pinyin, so do not show them your screen of romanisation. Show them the characters. Use the pinyin for yourself: to check the name on the street sign matches the address you were sent, and to say the name out loud when the driver asks. The readings above each character make it obvious when two place names differ by a single character, which a translation into English can hide."
+          "Drivers rarely read pinyin, so do not show them your screen of romanisation. Show them the characters. Use the pinyin for yourself: to check the name on the [street sign](/translate/chinese-signs/) matches the address you were sent, and to say the name out loud when the driver asks. The readings above each character make it obvious when two place names differ by a single character, which a translation into English can hide."
         ]
       },
       {
@@ -6046,7 +6046,7 @@
         "h2": "Why reading beats translating here",
         "p": [
           "A translation app that gives you \"Hangzhou East Railway Station\" has technically answered, and you still cannot match it against the departure board, because the board says 杭州东站 and you are scanning for letters.",
-          "What helps is seeing the characters with the reading above them, so 东 stops being a shape and becomes dōng, East — something you can recognise at a glance on a ticket, a board, and a platform sign. Four characters is a very small thing to learn for how much it prevents."
+          "What helps is seeing the characters with [the reading above them](/translate/pinyin-camera-app/), so 东 stops being a shape and becomes dōng, East — something you can recognise at a glance on a ticket, a board, and a [platform sign](/translate/chinese-signs/). Four characters is a very small thing to learn for how much it prevents."
         ]
       }
     ],
@@ -6765,7 +6765,7 @@
           "**Internet cafés** (网吧, wǎngbā) scan an ID for every customer. Bring your passport, but expect that some cafés only have readers for Chinese ID cards and will say no.",
           "**Chinese game accounts** use real-name registration tied to Chinese ID. Whether a foreign passport works depends on the game, so don’t count on making a new account for a Chinese server while you’re there.",
           "**Teen travellers:** under-18s on Chinese servers may only play from 8 to 9pm on Fridays, weekends and public holidays.",
-          "**Your own accounts:** many foreign sites and services are filtered in mainland China, and unapproved VPNs are not permitted under Chinese rules. Visitors commonly report that a roaming SIM or a travel eSIM reaches home services, but plan for some games, voice chat and stores not to connect, and expect high ping to servers back home.",
+          "**Your own accounts:** many foreign sites and services are [filtered in mainland China](/translate/china-no-vpn/), and unapproved VPNs are not permitted under Chinese rules. Visitors commonly report that a roaming SIM or a travel eSIM reaches home services, but plan for some games, voice chat and stores not to connect, and expect high ping to servers back home.",
           "**Payments:** link your foreign Visa or Mastercard to Alipay or WeChat Pay at home. Tickets, arcades and most shops expect one of them."
         ]
       },
@@ -6889,7 +6889,7 @@
       {
         "h2": "Play at a PC bang",
         "p": [
-          "A PC bang (PC방) is Korea’s version of a gaming café: rows of fast PCs with good chairs and headsets, often open around the clock, with food you order from the screen and staff bring to your seat. They are everywhere, and they are where most Koreans play.",
+          "A PC bang (PC방) is Korea’s version of a gaming café: rows of fast PCs with good chairs and headsets, often open around the clock, with food you order from the screen ([reading a Korean menu](/translate/korean-menu/)) and staff bring to your seat. They are everywhere, and they are where most Koreans play.",
           "You don’t need a Korean phone number. At the kiosk, choose **non-member** (비회원), pay by cash or card, and take the number it gives you. Find a free seat on the seat map and type the number in to log on. Membership gets lower rates and keeps unused time, but it needs Korean phone verification. Smoking is banned in PC bangs.",
           "Prices vary by place and time of day. The team-branded PC bangs below cost more than a neighbourhood one, and come with merchandise, lounges and food."
         ],
@@ -8531,7 +8531,7 @@
         "h2": "Three routes that link them",
         "plain": true,
         "p": [
-          "China is big, and the trains are the way to see a lot of it without wasting days. These three routes are the coloured lines on the map above; each takes one to two weeks and works in either direction. Check times and book on 12306, the official railway site, which has an English version."
+          "China is big, and the trains are the way to see a lot of it without wasting days. These three routes are the coloured lines on the map above; each takes one to two weeks and works in either direction. Check times and book on 12306 ([how Chinese stations and real-name tickets work](/translate/chinese-train-stations/)), the official railway site, which has an English version."
         ],
         "ul": [
           "**The classic loop (two weeks):** Beijing for the Forbidden City and the Great Wall, high-speed train to Xi’an for the Terracotta Army, then on to Zhangjiajie, and finish at Guilin and Yangshuo. Fly on from Guilin or carry on to Guangzhou and Hong Kong.",
