@@ -313,8 +313,29 @@ def page_locale(rel_dir):
     return first if first in PREFIXES else ''
 
 
+# Languages kept on the site for visitors but kept out of Google (owner, 2026-11-28: Tagalog had
+# 4 pages and 1 click in 90 days). Their pages are noindex; other pages carry no hreflang to them,
+# only a <!--tv:alt CODE URL--> comment so the language menu still lists them.
+UNLISTED = ('tl',)
+
+
+def unlist_locales(src, rel_dir):
+    for code in UNLISTED:
+        src = re.sub(r'<link rel="alternate" hreflang="%s" href="([^"]+)">' % re.escape(code),
+                     lambda m: f'<!--tv:alt {code} {m.group(1)}-->', src)
+        if page_locale(rel_dir) == code:
+            # a page kept out of Google needs no hreflang at all; keep the menu data as comments
+            src = re.sub(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">',
+                         lambda m: f'<!--tv:alt {m.group(1)} {m.group(2)}-->', src)
+            src, n = re.subn(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, follow">', src, count=1)
+            if not n:
+                src = src.replace('</head>', '<meta name="robots" content="noindex, follow">\n</head>', 1)
+    return src
+
+
 def alternates(src):
     alts = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', src)
+    alts += re.findall(r'<!--tv:alt (\S+) (\S+)-->', src)
     return [(c, h.replace('https://tovatranslate.app', '')) for c, h in alts if c != 'x-default']
 
 
@@ -476,6 +497,7 @@ def process(path, rel_dir):
     src = src.replace('</head>', f'<style id="tv-chrome">{CSS}</style>\n</head>', 1)
     src = src.replace('</body>', f'<script id="tv-chrome-js">{JS}</script>\n</body>', 1)
     src = tag_store_links(src, rel_dir)
+    src = unlist_locales(src, rel_dir)
     open(path, 'w', encoding='utf-8').write(src)
     return True
 
