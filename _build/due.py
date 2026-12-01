@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """What is due to publish on a date (default: today, UTC). Used by the daily
 publishing routine (2026-12-01); the dates themselves live in the data:
-  translate/i18n/<lang>.json  guides[<slug>].publishOn   -> a translated guide
-  translate/_guides.json      [{slug, publishOn}]         -> a new English guide
-  tools/_tools.json           tools[].publishOn[<locale>] -> romaji + Korean tools
-Reordering the queue = editing those dates; nothing else needs to change.
+  translate/i18n/<lang>.json  guides[<slug>].publishOn     -> KIND translation: _build/publish-translation.md
+  translate/_guides.json      [{slug, publishOn}]           -> KIND guide:       _build/publish-guide.md
+  tools/_tools.json           tools[].publishOn[<locale>]   -> KIND tools:       _build/publish-tools.md
+  _build/queue_pages.json     [{date, slug, title, branch}] -> KIND page:        _build/publish-page.md
+     (a new hand-built English page waiting on its own branch, e.g. /screen-translate/ on page/screen-translate;
+      the branch's _build/page-notes/<slug>.md says which live pages get a link on publish day)
+Reordering the queue = editing those dates; nothing else needs to change. One item per date.
 
     python3 _build/due.py              # today
     python3 _build/due.py 2027-03-02   # any date
     python3 _build/due.py --all        # the whole future queue, by date
-Prints one tab-separated line per item: date, kind, slug, lang, English title.
+Prints one tab-separated line per item: date, kind, slug, lang, English title; KIND page adds the branch.
+For each line, run the recipe for its kind (column 2) with SLUG, LANG, TITLE and DATE (pages: also BRANCH).
 """
 import datetime, glob, json, os, sys
 
@@ -33,6 +37,9 @@ def items():
             if (d, lang) not in seen:
                 seen.add((d, lang))
                 yield d, 'tools', 'romaji-converter+korean-romanization', lang, 'Romaji converter + Korean romanization'
+
+    for p in J('_build/queue_pages.json'):
+        yield p['date'], 'page', p['slug'], 'en', p['title'], p['branch']
 
 arg = sys.argv[1] if len(sys.argv) > 1 else datetime.datetime.utcnow().date().isoformat()
 rows = sorted(set(items()))
