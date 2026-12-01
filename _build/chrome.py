@@ -412,6 +412,21 @@ def header(prefix, rel_dir, src):
         '</nav></div></header>')
 
 
+# "All features" in the footer's Tova column: an English-only page, linked from every language (like the China
+# Checklist in the header). Only once features/index.html exists, so it can never point at a missing page.
+FEATURES_LABEL = {'': 'All features', 'zh-cn': '全部功能', 'zh-tw': '全部功能', 'ja': 'すべての機能', 'ko': '모든 기능',
+                  'es': 'Todas las funciones', 'fr': 'Toutes les fonctions', 'de': 'Alle Funktionen',
+                  'pt': 'Todas as funções', 'it': 'Tutte le funzioni', 'th': 'ฟีเจอร์ทั้งหมด', 'vi': 'Tất cả tính năng',
+                  'id': 'Semua fitur', 'tl': 'Lahat ng feature'}
+
+
+def features_li(prefix):
+    if not os.path.exists(os.path.join(ROOT, 'features', 'index.html')):
+        return ''
+    lab = FEATURES_LABEL.get(prefix or '', FEATURES_LABEL[''])
+    return f'<li><a href="/features/" hreflang="en">{esc(lab)}</a></li>'
+
+
 def footer(prefix, src):
     t = L[prefix or 'en']
     code = PREFIX_TO_CODE[prefix]
@@ -430,7 +445,7 @@ def footer(prefix, src):
         f'<div><p class="tv-ftr-h">{esc(t["travel"])}</p><ul>{guides}'
         f'<li><a href="/translate/">{esc(t["all"])} →</a></li></ul></div>'
         f'<div><p class="tv-ftr-h">{esc(t["tova"])}</p><ul>'
-        f'<li><a href="{tools}">{esc(t["tools"])}</a></li><li><a href="/faq/">{esc(t["faq"])}</a></li>'
+        f'<li><a href="{tools}">{esc(t["tools"])}</a></li>{features_li(prefix)}<li><a href="/faq/">{esc(t["faq"])}</a></li>'
         f'<li><a href="/learn/">{esc(t["learn"])}</a></li><li><a href="/support/">{esc(t["support"])}</a></li>'
         f'<li><a href="/press/">{esc(t["press"])}</a></li><li><a href="/privacy/">{esc(t["privacy"])}</a></li>'
         f'<li><a href="/terms/">{esc(t["terms"])}</a></li></ul></div>'
