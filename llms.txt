@@ -29,6 +29,8 @@
 ## Free browser tools
 - [Pinyin converter](https://tovatranslate.app/tools/pinyin-converter/): Paste Chinese, get Hanyu Pinyin above each character. Handles polyphones at word level (银行 = yin hang, not yin xing) and works with simplified and traditional. Runs in the browser; text is sent to Tova's server only if you press Translate.
 - [Jyutping converter](https://tovatranslate.app/tools/jyutping-converter/): Paste Cantonese, get Jyutping with tone numbers above each character. Word-level readings (銀行 = ngan4 hong4) and colloquial Cantonese characters. Free, runs client-side.
+- [Romaji converter](https://tovatranslate.app/tools/romaji-converter/): Paste Japanese, kanji included, get modified Hepburn romaji with macrons (東京 = Tōkyō, 禁煙 = kin'en). Splits words with kuromoji/IPADIC; same readings as the Tova app. Free, runs client-side.
+- [Korean romanization](https://tovatranslate.app/tools/korean-romanization/): Paste Hangul, get Revised Romanization with sound-change rules (한국어 = hangugeo, 국물 = gungmul, 신라 = silla). Free, runs client-side.
 - [Free tools hub](https://tovatranslate.app/tools/): Romanization tools built from the engine inside Tova Translate.
 - Both tools are published in 14 languages at https://tovatranslate.app/<locale>/tools/ — locales: zh-cn, zh-tw, ja, ko, es, fr, de, it, pt, vi, th, id, tl. Each version answers a question specific to its language (Zhuyin vs pinyin for Taiwan, on'yomi vs pinyin for Japan, Sino-Vietnamese vs pinyin for Vietnam, Hokkien vs Mandarin for Indonesia and the Philippines).
 

@@ -376,18 +376,23 @@
         page address, the time, the domain of the site that linked you here
         (for example google.com), a campaign tag if the link carried one
         (<code>?src=</code>), and a coarse device type (iPhone, Android, Mac,
-        Windows and so on). On the free pinyin and Jyutping converters we
-        also count, at most once per visit, that a conversion produced a
-        result and that a copy button was used. The text you type or paste
-        into those converters is converted in your browser and is not sent
-        anywhere for that. The one exception is the optional
-        <strong>Translate</strong> button on the pinyin converter: only if you
-        press it, the text in the box (up to 300 characters) is sent to our
-        server, translated by Baidu or Google depending on the language you
-        chose, and the translation is shown to you. We do not store that
-        text; recent translations may be kept in our server's memory cache
-        for up to 7 days so repeats are answered faster, and the number of
-        requests from your network is counted for a day to stop abuse. We do not set cookies for this, do not store your
+        Windows and so on). On the free pinyin, Jyutping, romaji and Korean
+        romanization converters we also count, at most once per visit, that
+        a conversion produced a result and that a copy button was used. The
+        text you type or paste into those converters is converted in your
+        browser and is not sent anywhere for that. The one exception is the
+        optional <strong>Translate</strong> button on the pinyin converter:
+        only if you press it, the text in the box (up to 300 characters) is
+        sent to our server, translated by Baidu or Google depending on the
+        language you chose, and the translation is shown to you. We do not
+        store that text; recent translations may be kept in our server's
+        memory cache for up to 7 days so repeats are answered faster, and the
+        number of requests from your network is counted for a day to stop
+        abuse. The romaji converter
+        downloads its Japanese dictionary from jsDelivr
+        (cdn.jsdelivr.net), a public file server, the first time you type;
+        like any website your browser contacts, jsDelivr receives your IP
+        address with that request, but not your text. We do not set cookies for this, do not store your
         IP address or your browser's user-agent string, and do not assign
         you any identifier, so these counts cannot be linked to you or to
         each other.</li>
