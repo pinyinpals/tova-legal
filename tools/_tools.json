@@ -111,7 +111,8 @@
         "html": "<span class=\"cell\"><span class=\"rd\">nǐ</span><span class=\"ch\">你</span></span><span class=\"cell\"><span class=\"rd\">hǎo</span><span class=\"ch\">好</span></span><span class=\"plainrun\">，</span><span class=\"cell\"><span class=\"rd\">hěn</span><span class=\"ch\">很</span></span><span class=\"cell\"><span class=\"rd\">gāo</span><span class=\"ch\">高</span></span><span class=\"cell\"><span class=\"rd\">xìng</span><span class=\"ch\">兴</span></span><span class=\"cell\"><span class=\"rd\">rèn</span><span class=\"ch\">认</span></span><span class=\"cell\"><span class=\"rd\">shi</span><span class=\"ch\">识</span></span><span class=\"cell\"><span class=\"rd\">nǐ</span><span class=\"ch\">你</span></span>",
         "plain": "nǐ hǎo， hěn gāo xìng rèn shi nǐ",
         "text": "你好，很高兴认识你"
-      }
+      },
+      "sibling": "jyutping-converter"
     },
     {
       "slug": "jyutping-converter",
@@ -138,6 +139,95 @@
         "html": "<span class=\"cell\"><span class=\"rd\">m4</span><span class=\"ch\">唔</span></span><span class=\"cell\"><span class=\"rd\">goi1</span><span class=\"ch\">該</span></span><span class=\"plainrun\">，</span><span class=\"cell\"><span class=\"rd\">maai4</span><span class=\"ch\">埋</span></span><span class=\"cell\"><span class=\"rd\">daan1</span><span class=\"ch\">單</span></span><span class=\"plainrun\">。</span><span class=\"cell\"><span class=\"rd\">ni1</span><span class=\"ch\">呢</span></span><span class=\"cell\"><span class=\"rd\">go3</span><span class=\"ch\">個</span></span><span class=\"cell\"><span class=\"rd\">gei2</span><span class=\"ch\">幾</span></span><span class=\"cell\"><span class=\"rd\">do1</span><span class=\"ch\">多</span></span><span class=\"cell\"><span class=\"rd\">cin2</span><span class=\"ch\">錢</span></span><span class=\"plainrun\">？</span>",
         "plain": "m4 goi1， maai4 daan1。 ni1 go3 gei2 do1 cin2？",
         "text": "唔該，埋單。呢個幾多錢？"
+      },
+      "sibling": "pinyin-converter"
+    },
+    {
+      "slug": "romaji-converter",
+      "tool": "romaji",
+      "lang": "ja",
+      "sibling": "korean-romanization",
+      "sampleTexts": [
+        "すみません、醤油ラーメンをください",
+        "東京駅はどこですか",
+        "禁煙席でお願いします",
+        "ありがとうございます"
+      ],
+      "prefillText": "すみません、醤油ラーメンをください",
+      "sources": [
+        {
+          "name": "kuromoji.js",
+          "url": "https://github.com/takuyaa/kuromoji.js",
+          "license": "Apache-2.0"
+        },
+        {
+          "name": "mecab-ipadic",
+          "url": "https://taku910.github.io/mecab/",
+          "license": "IPADIC licence, © NAIST"
+        }
+      ],
+      "prefill": {
+        "html": "<span class=\"cell\"><span class=\"rd\">su</span><span class=\"ch\">す</span></span><span class=\"cell\"><span class=\"rd\">mi</span><span class=\"ch\">み</span></span><span class=\"cell\"><span class=\"rd\">ma</span><span class=\"ch\">ま</span></span><span class=\"cell\"><span class=\"rd\">se</span><span class=\"ch\">せ</span></span><span class=\"cell\"><span class=\"rd\">n</span><span class=\"ch\">ん</span></span><span class=\"plainrun\">、</span><span class=\"cell\"><span class=\"rd\">shōyu</span><span class=\"ch\">醤油</span></span><span class=\"cell\"><span class=\"rd\">rā</span><span class=\"ch\">ラー</span></span><span class=\"cell\"><span class=\"rd\">me</span><span class=\"ch\">メ</span></span><span class=\"cell\"><span class=\"rd\">n</span><span class=\"ch\">ン</span></span><span class=\"cell\"><span class=\"rd\">o</span><span class=\"ch\">を</span></span><span class=\"cell\"><span class=\"rd\">ku</span><span class=\"ch\">く</span></span><span class=\"cell\"><span class=\"rd\">da</span><span class=\"ch\">だ</span></span><span class=\"cell\"><span class=\"rd\">sa</span><span class=\"ch\">さ</span></span><span class=\"cell\"><span class=\"rd\">i</span><span class=\"ch\">い</span></span>",
+        "plain": "sumimasen, shōyu rāmen o kudasai",
+        "text": "すみません、醤油ラーメンをください"
+      },
+      "publishOn": {
+        "en": "2027-03-17",
+        "zh-cn": "2027-03-20",
+        "ko": "2027-03-23",
+        "zh-tw": "2027-03-26",
+        "ja": "2027-03-29",
+        "de": "2027-04-01",
+        "th": "2027-04-04",
+        "es": "2027-04-07",
+        "it": "2027-04-10",
+        "fr": "2027-04-13",
+        "id": "2027-04-16",
+        "vi": "2027-04-19",
+        "pt": "2027-04-22",
+        "tl": "2027-04-25"
+      }
+    },
+    {
+      "slug": "korean-romanization",
+      "tool": "korean",
+      "lang": "ko",
+      "sibling": "romaji-converter",
+      "sourceKind": "standard",
+      "sampleTexts": [
+        "안녕하세요, 감사합니다",
+        "김치찌개 하나 주세요",
+        "강남역 출구가 어디예요?",
+        "한국어를 조금 해요"
+      ],
+      "prefillText": "강남역 출구가 어디예요?",
+      "sources": [
+        {
+          "name": "Revised Romanization of Korean (국어의 로마자 표기법)",
+          "url": "https://www.korean.go.kr/front_eng/roman/roman_01.do",
+          "license": "public standard, 2000"
+        }
+      ],
+      "prefill": {
+        "html": "<span class=\"cell\"><span class=\"rd\">gang</span><span class=\"ch\">강</span></span><span class=\"cell\"><span class=\"rd\">nam</span><span class=\"ch\">남</span></span><span class=\"cell\"><span class=\"rd\">yeok</span><span class=\"ch\">역</span></span><span class=\"plainrun\"> </span><span class=\"cell\"><span class=\"rd\">chul</span><span class=\"ch\">출</span></span><span class=\"cell\"><span class=\"rd\">gu</span><span class=\"ch\">구</span></span><span class=\"cell\"><span class=\"rd\">ga</span><span class=\"ch\">가</span></span><span class=\"plainrun\"> </span><span class=\"cell\"><span class=\"rd\">eo</span><span class=\"ch\">어</span></span><span class=\"cell\"><span class=\"rd\">di</span><span class=\"ch\">디</span></span><span class=\"cell\"><span class=\"rd\">ye</span><span class=\"ch\">예</span></span><span class=\"cell\"><span class=\"rd\">yo</span><span class=\"ch\">요</span></span><span class=\"plainrun\">?</span>",
+        "plain": "gangnam-yeok chulguga eodiyeyo?",
+        "text": "강남역 출구가 어디예요?"
+      },
+      "publishOn": {
+        "en": "2027-03-17",
+        "zh-cn": "2027-03-20",
+        "ko": "2027-03-23",
+        "zh-tw": "2027-03-26",
+        "ja": "2027-03-29",
+        "de": "2027-04-01",
+        "th": "2027-04-04",
+        "es": "2027-04-07",
+        "it": "2027-04-10",
+        "fr": "2027-04-13",
+        "id": "2027-04-16",
+        "vi": "2027-04-19",
+        "pt": "2027-04-22",
+        "tl": "2027-04-25"
       }
     }
   ]

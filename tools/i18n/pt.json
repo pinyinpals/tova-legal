@@ -37,16 +37,19 @@
     "toneNumbersLabel": "Números de tom",
     "showAlts": "Mostrar outras leituras",
     "footerTagline": "Um app da ZET Studios · Download grátis · Sem cadastro · Funciona na China sem VPN",
+    "macronsLabel": "Mácrons",
+    "loadingJa": "Baixando o dicionário japonês (cerca de 18 MB, só uma vez; o navegador guarda)…",
+    "builtFromStandard": "Segue a norma publicada:",
     "listen": "Ouvir",
     "listenSlow": "Ouvir devagar",
     "stop": "Parar"
   },
   "hub": {
-    "title": "Conversores grátis de pinyin e Jyutping para o chinês",
-    "metaDesc": "Ferramentas gratuitas do Tova Translate: converta caracteres chineses em pinyin, ou cantonês em Jyutping. Leitura por palavra, sem cadastro e com conversão no navegador.",
-    "keywords": "conversor pinyin, chines para pinyin, conversor jyutping, transcricao cantones, ferramentas chines gratis",
+    "title": "Ferramentas grátis: pinyin, jyutping, romaji e coreano",
+    "metaDesc": "Ferramentas grátis do Tova Translate: chinês para pinyin, cantonês para jyutping, japonês para romaji, hangul para letras latinas. Sem cadastro, no navegador.",
+    "keywords": "conversor pinyin, conversor jyutping, conversor romaji, japonês para romaji, romanização coreana, hangul para letras",
     "h1": "Ferramentas grátis",
-    "lede": "Ferramentas pequenas feitas com o mesmo motor de transcrição que roda dentro do Tova Translate. Grátis, sem cadastro, e as conversões acontecem no seu aparelho.",
+    "lede": "Pequenas ferramentas de navegador feitas com o mesmo motor de romanização do app Tova Translate: chinês, cantonês, japonês e coreano. Grátis e sem cadastro; a conversão acontece no seu aparelho. Só o botão opcional “Traduzir” do conversor de pinyin envia texto para o nosso servidor.",
     "pickHeading": "Escolha uma ferramenta",
     "sectionHeading": "Transcrição",
     "appHeading": "Quando o texto não está numa tela",
@@ -55,7 +58,7 @@
       "introH": "Romanização, no seu próprio navegador",
       "intro": [
         "A escrita chinesa não dá qualquer pista sobre a própria pronúncia. Um caractere diz o que uma palavra significa e nada sobre como dizê-la: quem reconhece 谢谢 num letreiro pode perfeitamente não saber que se pronuncia xiè xie. A romanização preenche essa lacuna, porque escreve o som com o alfabeto latino e permite pronunciar uma palavra que de outro modo não se conseguiria ler em voz alta.",
-        "Estas duas ferramentas fazem exatamente isso para os dois idiomas em que mais faz falta. Cole um texto e leia-o com a pronúncia por cima de cada caractere. Tudo roda no navegador: o dicionário é baixado uma vez, a conversão acontece no seu aparelho e nada do que você cola é enviado para lugar nenhum, a não ser que você toque em Traduzir no conversor de pinyin."
+        "Estes quatro conversores cobrem os idiomas em que um viajante mais precisa: mandarim, cantonês, japonês e coreano. Cole um texto e leia-o com a pronúncia acima de cada caractere ou palavra. A conversão roda no navegador; o texto só é enviado se você tocar em “Traduzir” no conversor de pinyin."
       ],
       "pinyinH": "O conversor de pinyin",
       "pinyin": [
@@ -92,7 +95,17 @@
           "q": "Posso usar isto offline?",
           "a": "Depois que o dicionário carrega, a conversão não precisa de conexão. Para texto que não está numa tela — um cardápio, uma placa — o Tova Translate lê pela câmera do celular e continua funcionando offline na China continental, sem VPN."
         }
-      ]
+      ],
+      "romajiH": "O conversor de romaji",
+      "romaji": [
+        "O japonês mistura kanji com dois silabários, e o difícil são os kanji: 生 tem mais de dez leituras e só a palavra ao redor decide qual. O conversor primeiro divide a frase em palavras com um dicionário japonês e depois escreve em Hepburn modificado, o sistema das placas de estação. As vogais longas mantêm o mácron: 東京 vira Tōkyō."
+      ],
+      "romajiLink": "Abrir o conversor de romaji",
+      "koreanH": "A romanização do coreano",
+      "korean": [
+        "O hangul é um alfabeto, mas transcrever cada bloco sozinho não basta: os sons mudam onde as sílabas se encontram. 한국어 se diz han-gu-geo e 국물 gung-mul. A Romanização Revisada, sistema oficial das placas da Coreia do Sul, escreve essas mudanças, e este conversor também."
+      ],
+      "koreanLink": "Abrir a romanização do coreano"
     }
   },
   "tools": {
@@ -229,6 +242,171 @@
       ],
       "siblingName": "Conversor de pinyin",
       "siblingSub": "O mesmo para o mandarim"
+    },
+    "romaji-converter": {
+      "breadcrumb": "Conversor de romaji",
+      "title": "Conversor de romaji — japonês para romaji com kanji, grátis",
+      "metaDesc": "Cole japonês (kanji, hiragana ou katakana) e receba romaji Hepburn com mácrons: 東京 Tōkyō, 醤油ラーメン shōyu rāmen. Lê palavras inteiras. Grátis, no navegador.",
+      "keywords": "conversor romaji, japonês para romaji, kanji para romaji, hiragana para romaji, romanização japonesa, hepburn",
+      "h1": "Conversor de romaji",
+      "lede": "Cole japonês e leia em romaji, com kanji e tudo. A frase é dividida em palavras antes da leitura, então 東京へ行きます vira Tōkyō e ikimasu: partículas, vogais longas e espaços como o sistema Hepburn escreve.",
+      "inputLabel": "Texto em japonês",
+      "placeholder": "Cole ou digite japonês aqui — すみません、駅はどこですか。",
+      "sampleLabels": [
+        "Pedir",
+        "Direções",
+        "Restaurante",
+        "Obrigado"
+      ],
+      "accuracyHeading": "Como ele lê os kanji",
+      "accuracy": [
+        "Passar kana para romaji é uma tabela. Kanji não: 日 é nichi em 日曜日, ka em 三日 e jitsu em 本日. Um conversor que lê caractere por caractere não tem como saber, então chuta ou pula os kanji.",
+        "Este passa a frase inteira por um analisador morfológico japonês (kuromoji, com o dicionário IPADIC), que encontra as palavras, a classe de cada uma e a pronúncia naquela posição; depois escreve em Hepburn modificado. は, へ e を como partículas viram wa, e, o; consoantes duplas são dobradas (matte, kippu) e ん antes de vogal leva apóstrofo (kin'en).",
+        "O dicionário erra algumas palavras que o viajante vê todo dia: lê 出口 como sobrenome e 辛い como «sofrido» em vez de «apimentado». Elas são corrigidas com a mesma lista que o app Tova usa, então a página e o app dão o mesmo resultado. Um nome próprio que o dicionário não conhece pode sair errado: confira com a pessoa ou no mapa."
+      ],
+      "sourceDetails": [
+        "analisador morfológico que encontra as palavras e a pronúncia",
+        "o dicionário japonês que ele consulta"
+      ],
+      "pitchHeading": "Na frente de uma máquina de bilhetes?",
+      "pitch": "Esta página trabalha com texto que você pode colar. Quando o japonês está num cardápio, num painel de estação ou numa placa, aponte a câmera do Tova: o painel da visão de câmera mostra o romaji de cada palavra e a tradução, e você pode ouvir com uma voz japonesa.",
+      "faqs": [
+        {
+          "q": "O conversor de romaji é grátis?",
+          "a": "Sim. Gratuito, sem cadastro e sem limite de uso."
+        },
+        {
+          "q": "Meu texto é enviado para algum lugar?",
+          "a": "Não. O dicionário japonês é baixado no navegador a partir do jsDelivr, um servidor público de arquivos, e a conversão acontece no seu aparelho. O texto colado não é enviado a lugar nenhum."
+        },
+        {
+          "q": "Por que a primeira conversão demora?",
+          "a": "Para ler kanji é preciso um dicionário japonês completo, de cerca de 18 MB. Ele é baixado na primeira vez que você digita e o navegador o guarda, então as próximas visitas começam quase na hora."
+        },
+        {
+          "q": "Por que Tōkyō e não Tóquio?",
+          "a": "Tóquio é o nome em português; Tōkyō é a romanização da pronúncia japonesa. O traço sobre o o marca uma vogal longa. Desligando os mácrons você tem Tokyo, como em muitas placas."
+        },
+        {
+          "q": "Posso tirar os mácrons?",
+          "a": "Sim. Desligados, ō vira o, como nos passaportes japoneses. Mantenha-os quando a diferença importa: obasan é uma tia, obāsan uma avó."
+        },
+        {
+          "q": "Quanto texto posso converter?",
+          "a": "Até 5.000 caracteres por conversão. Cole textos longos em partes."
+        }
+      ],
+      "siblingName": "Romanização coreana",
+      "siblingSub": "Hangul para Romanização Revisada"
+    },
+    "korean-romanization": {
+      "breadcrumb": "Romanização coreana",
+      "title": "Romanização coreana — hangul para letras latinas, grátis",
+      "metaDesc": "Cole coreano e receba a Romanização Revisada com as mudanças de som reais: 한국어 hangugeo, 국물 gungmul, 종로 jongno. O sistema oficial das placas. Grátis, no navegador.",
+      "keywords": "romanização coreana, hangul para letras, coreano para alfabeto latino, romanização revisada do coreano, transcrever coreano",
+      "h1": "Romanização do coreano",
+      "lede": "Cole hangul e leia em letras latinas, com a Romanização Revisada acima de cada sílaba. As mudanças de som entre sílabas são aplicadas, então 한국어 vira hangugeo e 신라 vira silla, como nas placas de estrada.",
+      "inputLabel": "Texto em coreano",
+      "placeholder": "Cole ou digite coreano aqui — 화장실이 어디예요?",
+      "sampleLabels": [
+        "Saudação",
+        "Pedir",
+        "Estação",
+        "Mudanças de som"
+      ],
+      "accuracyHeading": "Por que não é letra por letra",
+      "accuracy": [
+        "A maioria dos conversores transcreve cada bloco separado e dá hanguk-eo, gukmul ou sinra: nem a pronúncia real nem o que as placas coreanas escrevem.",
+        "A Romanização Revisada, oficial desde 2000, escreve a pronúncia: a consoante final passa para a vogal seguinte (한국어 hangugeo), ㄱ ㄷ ㅂ ficam nasais antes de ㄴ e ㅁ (국물 gungmul), ㄴ e ㄹ se assimilam (신라 silla, 종로 jongno), ㅎ aspira a consoante seguinte (좋고 joko) e ㄷ antes de 이 vira j (같이 gachi). O conversor aplica essas regras dentro de cada palavra.",
+        "Não escreve as consoantes tensas (학교 fica hakgyo), porque a norma também não escreve, e não põe maiúscula em nomes próprios. É o mesmo código que o app Tova usa para coreano, conferido com a lista de testes do app."
+      ],
+      "sourceDetails": [
+        "as regras do Instituto Nacional da Língua Coreana, que este conversor aplica"
+      ],
+      "pitchHeading": "Lendo um cardápio em Seul?",
+      "pitch": "Esta página trabalha com texto que você pode colar. Quando o coreano está num cardápio ou numa placa do metrô, aponte a câmera do Tova: o painel da visão de câmera coloca a romanização acima de cada sílaba, com a tradução, e você pode ouvir com uma voz coreana.",
+      "faqs": [
+        {
+          "q": "É grátis?",
+          "a": "Sim. Grátis, sem cadastro e sem limite."
+        },
+        {
+          "q": "Meu texto é enviado?",
+          "a": "Não. O conversor é um pequeno script que roda no navegador; o coreano colado não vai para nenhum servidor."
+        },
+        {
+          "q": "Que sistema ele usa?",
+          "a": "A Romanização Revisada do coreano, oficial na Coreia do Sul desde 2000: a das placas, dos mapas do metrô e de nomes como Busan ou Jeju."
+        },
+        {
+          "q": "Por que não bate com as letras?",
+          "a": "Porque o sistema escreve como a palavra é dita, e as consoantes mudam onde as sílabas se encontram. 국물 se escreve guk-mul mas se diz gung-mul, então vira gungmul."
+        },
+        {
+          "q": "Por que meu nome sai diferente?",
+          "a": "Nomes de pessoas costumam manter grafias de uso (Kim, Lee, Park) e o passaporte segue a escolha de cada um. Use a ferramenta para palavras e lugares; escreva nomes como o dono escreve."
+        },
+        {
+          "q": "Quanto texto posso converter?",
+          "a": "Até 5.000 caracteres por conversão."
+        }
+      ],
+      "siblingName": "Conversor de romaji",
+      "siblingSub": "Japonês, com kanji, para Hepburn"
+    }
+  },
+  "hubBefore": {
+    "title": "Conversores grátis de pinyin e Jyutping para o chinês",
+    "metaDesc": "Ferramentas gratuitas do Tova Translate: converta caracteres chineses em pinyin, ou cantonês em Jyutping. Leitura por palavra, sem cadastro e com conversão no navegador.",
+    "keywords": "conversor pinyin, chines para pinyin, conversor jyutping, transcricao cantones, ferramentas chines gratis",
+    "h1": "Ferramentas grátis",
+    "lede": "Ferramentas pequenas feitas com o mesmo motor de transcrição que roda dentro do Tova Translate. Grátis, sem cadastro, e as conversões acontecem no seu aparelho.",
+    "pickHeading": "Escolha uma ferramenta",
+    "sectionHeading": "Transcrição",
+    "appHeading": "Quando o texto não está numa tela",
+    "appBody": "Estas ferramentas trabalham com texto que dá para colar. O Tova Translate faz o mesmo pela câmera: aponte para um cardápio ou uma placa e um painel na tela da câmera mostra a leitura acima de cada caractere, mais a tradução, e continua funcionando offline na China continental sem VPN.",
+    "body": {
+      "introH": "Romanização, no seu próprio navegador",
+      "intro": [
+        "A escrita chinesa não dá qualquer pista sobre a própria pronúncia. Um caractere diz o que uma palavra significa e nada sobre como dizê-la: quem reconhece 谢谢 num letreiro pode perfeitamente não saber que se pronuncia xiè xie. A romanização preenche essa lacuna, porque escreve o som com o alfabeto latino e permite pronunciar uma palavra que de outro modo não se conseguiria ler em voz alta.",
+        "Estas duas ferramentas fazem exatamente isso para os dois idiomas em que mais faz falta. Cole um texto e leia-o com a pronúncia por cima de cada caractere. Tudo roda no navegador: o dicionário é baixado uma vez, a conversão acontece no seu aparelho e nada do que você cola é enviado para lugar nenhum, a não ser que você toque em Traduzir no conversor de pinyin."
+      ],
+      "pinyinH": "O conversor de pinyin",
+      "pinyin": [
+        "O Hanyu Pinyin é a romanização oficial do mandarim e o sistema usado em toda a China continental, nos dicionários e em quase todos os manuais. Cole caracteres chineses — simplificados ou tradicionais — e o pinyin aparece por cima de cada um, com marcas de tom, com números de tom ou sem tons.",
+        "A parte difícil são os caracteres com mais de uma leitura. 长 lê-se cháng em 长城, a Grande Muralha, e zhǎng em 长大, crescer. Um conversor que consulta os caracteres um a um erra precisamente aí. Este lê palavras inteiras, por isso cada caractere recebe a leitura que o contexto pede, e não apenas a mais comum."
+      ],
+      "pinyinLink": "Abrir o conversor de pinyin",
+      "jyutH": "O conversor de Jyutping",
+      "jyut": [
+        "O cantonês escreve-se praticamente com os mesmos caracteres do mandarim e pronuncia-se de forma completamente diferente, por isso o pinyin não serve de nada em Hong Kong, Macau ou Cantão. O Jyutping é a romanização criada para o cantonês e marca o tom com um número depois de cada sílaba.",
+        "Cole cantonês e veja o Jyutping acima de cada caractere: 唔該 vira m4 goi1, que significa obrigado ou com licença, dependendo do momento. Você pode desligar os números de tom se quiser só as sílabas."
+      ],
+      "jyutLink": "Abrir o conversor de Jyutping",
+      "chooseH": "Pinyin ou Jyutping?",
+      "choose": [
+        "Escolha pelo destino, não pela aparência do texto: os caracteres são em grande medida os mesmos. Na China continental e em Taiwan fala-se mandarim, logo pinyin. Em Hong Kong e Macau fala-se cantonês, logo Jyutping. Em Cantão e em boa parte de Guangdong convivem os dois.",
+        "Romanizar cantonês com pinyin dá a pronúncia mandarina de palavras cantonesas, que ninguém em Hong Kong vai reconhecer. Outras ferramentas fazem essa troca em silêncio, por isso vale a pena dizê-lo com clareza."
+      ],
+      "faqH": "Perguntas frequentes",
+      "faqs": [
+        {
+          "q": "Alguma coisa do que eu colo é enviada?",
+          "a": "Não, no caso das conversões. O dicionário é baixado para o navegador na primeira vez que você usa um conversor e, a partir daí, cada conversão acontece no seu aparelho. A única exceção é o botão Traduzir do conversor de pinyin: ao tocar nele, esse texto é enviado para o servidor do Tova para ser traduzido."
+        },
+        {
+          "q": "Funciona com caracteres tradicionais?",
+          "a": "Sim. Aceita simplificados e tradicionais, e não precisa indicar quais está usando."
+        },
+        {
+          "q": "Por que um caractere mostra uma leitura inesperada?",
+          "a": "Porque o conversor lê palavras inteiras em vez de caracteres isolados: um caractere com várias leituras recebe a que a sua palavra pede. Quase sempre é a que procura. Quando a leitura é mesmo ambígua, são mostradas as alternativas."
+        },
+        {
+          "q": "Posso usar isto offline?",
+          "a": "Depois que o dicionário carrega, a conversão não precisa de conexão. Para texto que não está numa tela — um cardápio, uma placa — o Tova Translate lê pela câmera do celular e continua funcionando offline na China continental, sem VPN."
+        }
+      ]
     }
   }
 }

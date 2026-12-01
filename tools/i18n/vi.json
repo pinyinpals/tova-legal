@@ -37,16 +37,19 @@
     "toneNumbersLabel": "Hiện số thanh điệu",
     "showAlts": "Hiện các cách đọc khác",
     "footerTagline": "Ứng dụng của ZET Studios · Tải miễn phí · Không cần đăng ký · Dùng được ở Trung Quốc, không cần VPN",
+    "macronsLabel": "Dấu trường âm",
+    "loadingJa": "Đang tải từ điển tiếng Nhật (khoảng 18 MB, chỉ một lần — trình duyệt sẽ lưu lại)…",
+    "builtFromStandard": "Theo chuẩn đã công bố:",
     "listen": "Nghe",
     "listenSlow": "Nghe chậm",
     "stop": "Dừng"
   },
   "hub": {
-    "title": "Công cụ phiên âm tiếng Trung miễn phí — Pinyin và Jyutping",
-    "metaDesc": "Công cụ miễn phí của Tova Translate: chuyển chữ Hán sang pinyin, hoặc tiếng Quảng Đông sang Jyutping. Đọc theo từ, không cần đăng ký, chuyển đổi ngay trong trình duyệt.",
-    "keywords": "chuyen doi pinyin, chu han sang pinyin, cong cu jyutping, phien am tieng quang dong, cong cu tieng trung mien phi",
+    "title": "Công cụ phiên âm miễn phí: Pinyin, Jyutping, Romaji, Hàn",
+    "metaDesc": "Công cụ miễn phí của Tova Translate: chữ Hán sang Pinyin, tiếng Quảng sang Jyutping, tiếng Nhật sang romaji, Hangul sang chữ Latinh. Không cần đăng ký.",
+    "keywords": "chuyển pinyin, chuyển jyutping, chuyển tiếng Nhật sang romaji, romaji, phiên âm tiếng Hàn, chuyển hangul sang chữ latinh",
     "h1": "Công cụ miễn phí",
-    "lede": "Những công cụ nhỏ dựng trên đúng bộ máy phiên âm đang chạy bên trong ứng dụng Tova Translate. Miễn phí, không cần đăng ký, và việc chuyển đổi diễn ra ngay trên máy bạn.",
+    "lede": "Những công cụ nhỏ chạy trên trình duyệt, dùng cùng bộ phiên âm với ứng dụng Tova Translate: tiếng Trung, tiếng Quảng, tiếng Nhật và tiếng Hàn. Miễn phí, không cần đăng ký, việc chuyển đổi diễn ra trên thiết bị của bạn. Chỉ nút Dịch (không bắt buộc) trong công cụ Pinyin mới gửi văn bản lên máy chủ của chúng tôi.",
     "pickHeading": "Chọn công cụ",
     "sectionHeading": "Phiên âm",
     "appHeading": "Khi chữ không nằm trên màn hình",
@@ -55,7 +58,7 @@
       "introH": "Phiên âm, ngay trong trình duyệt của bạn",
       "intro": [
         "Chữ Hán không hề gợi ý cách đọc của chính nó. Một chữ cho bạn biết nghĩa của từ, nhưng không cho biết cách phát âm. Vì vậy một người nhận ra 谢谢 trên biển hiệu vẫn có thể không biết nó đọc là xiè xie. Phiên âm lấp khoảng trống đó: âm được viết bằng chữ Latinh, để bạn đọc được thành tiếng một từ mà bình thường bạn không đọc nổi.",
-        "Hai công cụ này làm đúng việc đó cho hai ngôn ngữ cần đến nó nhiều nhất. Dán văn bản vào, rồi đọc lại với phần phiên âm nằm trên mỗi chữ. Mọi thứ chạy trong trình duyệt: từ điển tải về một lần, việc chuyển đổi diễn ra trên thiết bị của bạn, và những gì bạn dán vào không được gửi đi đâu cả, trừ khi bạn bấm Dịch trong công cụ chuyển pinyin."
+        "Bốn công cụ này dành cho bốn ngôn ngữ mà người đi du lịch hay cần đọc nhất: tiếng Phổ thông, tiếng Quảng Đông, tiếng Nhật và tiếng Hàn. Dán văn bản vào là thấy cách đọc phía trên từng chữ hoặc từng từ. Việc chuyển đổi chạy trong trình duyệt; văn bản chỉ được gửi đi khi bạn bấm Dịch trong công cụ Pinyin."
       ],
       "pinyinH": "Công cụ chuyển pinyin",
       "pinyin": [
@@ -92,7 +95,17 @@
           "q": "Tôi dùng được khi ngoại tuyến không?",
           "a": "Sau khi từ điển đã tải xong, việc chuyển đổi không cần kết nối nữa. Với chữ không nằm trên màn hình — thực đơn, biển chỉ đường — Tova Translate đọc bằng camera điện thoại và vẫn hoạt động ngoại tuyến ở Trung Quốc đại lục, không cần VPN."
         }
-      ]
+      ],
+      "romajiH": "Chuyển tiếng Nhật sang romaji",
+      "romaji": [
+        "Tiếng Nhật trộn kanji với hai bảng chữ kana, và khó nhất là kanji: chữ 生 có hơn mười cách đọc, chỉ từ xung quanh mới quyết định đọc thế nào. Công cụ dùng từ điển tiếng Nhật để tách câu thành từ trước, rồi viết theo kiểu Hepburn cải tiến — cách ghi trên biển ga tàu Nhật. Nguyên âm dài giữ dấu trường âm: 東京 thành Tōkyō."
+      ],
+      "romajiLink": "Mở công cụ romaji",
+      "koreanH": "Phiên âm tiếng Hàn",
+      "korean": [
+        "Hangul là chữ ghi âm, nhưng chuyển từng khối chữ riêng lẻ thì không đúng: âm thay đổi ở chỗ các âm tiết nối nhau. 한국어 đọc là han-gu-geo, 국물 đọc là gung-mul. Hệ La-tinh hóa sửa đổi, hệ chính thức trên biển báo Hàn Quốc, ghi lại những biến đổi này, và công cụ cũng vậy."
+      ],
+      "koreanLink": "Mở công cụ phiên âm tiếng Hàn"
     }
   },
   "tools": {
@@ -229,6 +242,171 @@
       ],
       "siblingName": "Chuyển đổi pinyin",
       "siblingSub": "Công cụ tương tự cho tiếng Phổ thông"
+    },
+    "romaji-converter": {
+      "breadcrumb": "Chuyển sang romaji",
+      "title": "Chuyển tiếng Nhật sang romaji — có cả kanji, miễn phí",
+      "metaDesc": "Dán tiếng Nhật (kanji, hiragana hoặc katakana) để có romaji Hepburn kèm dấu trường âm: 東京 Tōkyō, 醤油ラーメン shōyu rāmen. Đọc theo cả từ. Miễn phí, chạy trong trình duyệt.",
+      "keywords": "chuyển tiếng Nhật sang romaji, romaji, kanji sang romaji, hiragana sang romaji, phiên âm tiếng Nhật, cách đọc tiếng Nhật",
+      "h1": "Chuyển tiếng Nhật sang romaji",
+      "lede": "Dán tiếng Nhật và đọc bằng romaji, kể cả kanji. Câu được tách thành từ trước khi đọc, nên 東京へ行きます thành Tōkyō e ikimasu — trợ từ, nguyên âm dài và khoảng cách đúng như cách Hepburn viết.",
+      "inputLabel": "Văn bản tiếng Nhật",
+      "placeholder": "Dán hoặc gõ tiếng Nhật vào đây — すみません、駅はどこですか。",
+      "sampleLabels": [
+        "Gọi món",
+        "Hỏi đường",
+        "Nhà hàng",
+        "Cảm ơn"
+      ],
+      "accuracyHeading": "Kanji được đọc thế nào",
+      "accuracy": [
+        "Chuyển kana sang romaji chỉ là tra bảng. Kanji thì không: 日 đọc là nichi trong 日曜日, ka trong 三日 và jitsu trong 本日. Công cụ đọc từng chữ một không thể biết, nên hoặc đoán, hoặc bỏ qua kanji.",
+        "Công cụ này chạy bộ phân tích hình thái tiếng Nhật (kuromoji, với từ điển IPADIC) trên cả câu: tìm ranh giới từ, từ loại và cách phát âm của từ ở vị trí đó, rồi viết theo Hepburn cải tiến. は, へ, を khi là trợ từ viết thành wa, e, o; phụ âm kép được nhân đôi (matte, kippu); ん trước nguyên âm có dấu nháy (kin'en).",
+        "Từ điển sai ở vài từ du khách gặp hằng ngày — đọc 出口 như một họ, đọc 辛い là «khổ sở» thay vì «cay». Những từ này được sửa bằng cùng danh sách mà ứng dụng Tova dùng, nên trang web và ứng dụng cho cùng kết quả. Tên riêng không có trong từ điển vẫn có thể sai, hãy kiểm tra với người đó hoặc trên bản đồ."
+      ],
+      "sourceDetails": [
+        "bộ phân tích hình thái tìm từ và cách phát âm",
+        "từ điển tiếng Nhật mà nó tra"
+      ],
+      "pitchHeading": "Đứng trước máy bán vé ở Nhật?",
+      "pitch": "Trang này dùng cho văn bản bạn dán được. Khi chữ Nhật nằm trên thực đơn, bảng ga hay biển hiệu, hãy hướng camera của Tova vào: bảng trong khung camera cho romaji của từng từ kèm bản dịch, và bạn có thể nghe đọc bằng giọng Nhật.",
+      "faqs": [
+        {
+          "q": "Công cụ này có miễn phí không?",
+          "a": "Có. Miễn phí, không cần đăng ký, không giới hạn số lần."
+        },
+        {
+          "q": "Văn bản của tôi có bị tải lên đâu không?",
+          "a": "Không. Từ điển tiếng Nhật được tải về trình duyệt từ jsDelivr, một máy chủ tệp công cộng, và việc chuyển đổi diễn ra trên thiết bị của bạn. Văn bản bạn dán không được gửi đi đâu."
+        },
+        {
+          "q": "Vì sao lần chuyển đầu tiên chậm?",
+          "a": "Để đọc kanji cần một từ điển tiếng Nhật đầy đủ, khoảng 18 MB. Từ điển được tải khi bạn gõ lần đầu và trình duyệt giữ lại, nên lần sau gần như dùng được ngay."
+        },
+        {
+          "q": "Kanji có đọc theo âm Hán Việt không?",
+          "a": "Không. Kanji trong tiếng Nhật có cách đọc riêng của tiếng Nhật: 日本 là Nihon chứ không phải «Nhật Bản». Công cụ cho cách đọc tiếng Nhật, để bạn nói được với người Nhật."
+        },
+        {
+          "q": "Có bỏ được dấu trường âm không?",
+          "a": "Được. Tắt đi thì ō thành o, giống hộ chiếu Nhật. Nên giữ khi cần phân biệt: obasan là cô/dì, obāsan là bà."
+        },
+        {
+          "q": "Mỗi lần chuyển được bao nhiêu chữ?",
+          "a": "Tối đa 5.000 ký tự mỗi lần. Văn bản dài hãy dán từng phần."
+        }
+      ],
+      "siblingName": "Phiên âm tiếng Hàn",
+      "siblingSub": "Hangul sang La-tinh hóa sửa đổi"
+    },
+    "korean-romanization": {
+      "breadcrumb": "Phiên âm tiếng Hàn",
+      "title": "Phiên âm tiếng Hàn — chuyển Hangul sang chữ Latinh, miễn phí",
+      "metaDesc": "Dán tiếng Hàn để có La-tinh hóa sửa đổi kèm biến âm thật: 한국어 hangugeo, 국물 gungmul, 종로 jongno. Hệ chính thức trên biển báo Hàn Quốc. Miễn phí, chạy trong trình duyệt.",
+      "keywords": "phiên âm tiếng Hàn, chuyển hangul sang chữ latinh, romanization tiếng Hàn, cách đọc tiếng Hàn, chữ Hàn sang tiếng Anh",
+      "h1": "Phiên âm tiếng Hàn",
+      "lede": "Dán Hangul và đọc bằng chữ Latinh, với La-tinh hóa sửa đổi phía trên từng âm tiết. Biến âm giữa các âm tiết được áp dụng, nên 한국어 thành hangugeo, 신라 thành silla — như trên biển báo đường phố.",
+      "inputLabel": "Văn bản tiếng Hàn",
+      "placeholder": "Dán hoặc gõ tiếng Hàn vào đây — 화장실이 어디예요?",
+      "sampleLabels": [
+        "Chào hỏi",
+        "Gọi món",
+        "Ga tàu",
+        "Biến âm"
+      ],
+      "accuracyHeading": "Vì sao không chuyển từng chữ",
+      "accuracy": [
+        "Đa số công cụ chuyển từng khối chữ riêng, cho ra hanguk-eo, gukmul hay sinra — không phải cách đọc thật, cũng không phải cách biển báo Hàn Quốc viết.",
+        "Hệ La-tinh hóa sửa đổi, chính thức từ năm 2000, ghi theo cách phát âm: phụ âm cuối chuyển sang nguyên âm sau (한국어 hangugeo), ㄱ ㄷ ㅂ thành âm mũi trước ㄴ và ㅁ (국물 gungmul), ㄴ và ㄹ đồng hóa (신라 silla, 종로 jongno), ㅎ bật hơi phụ âm sau (좋고 joko), ㄷ trước 이 thành j (같이 gachi). Công cụ áp dụng các quy tắc này trong mỗi từ.",
+        "Công cụ không ghi phụ âm căng (학교 vẫn là hakgyo) vì chuẩn cũng không ghi, và không viết hoa tên riêng. Đây là cùng đoạn mã ứng dụng Tova dùng cho tiếng Hàn, đã đối chiếu với danh sách kiểm thử của ứng dụng."
+      ],
+      "sourceDetails": [
+        "quy tắc của Viện Quốc ngữ Quốc gia Hàn Quốc, công cụ này thực hiện theo"
+      ],
+      "pitchHeading": "Đang đọc thực đơn ở Seoul?",
+      "pitch": "Trang này dùng cho văn bản bạn dán được. Khi chữ Hàn nằm trên thực đơn hay biển tàu điện ngầm, hãy hướng camera của Tova vào: bảng trong khung camera đặt phiên âm phía trên từng âm tiết, kèm bản dịch, và bạn có thể nghe đọc bằng giọng Hàn.",
+      "faqs": [
+        {
+          "q": "Có miễn phí không?",
+          "a": "Có. Miễn phí, không cần đăng ký, không giới hạn."
+        },
+        {
+          "q": "Văn bản có bị tải lên không?",
+          "a": "Không. Công cụ là một đoạn mã nhỏ chạy trong trình duyệt; tiếng Hàn bạn dán không được gửi tới máy chủ nào."
+        },
+        {
+          "q": "Dùng hệ phiên âm nào?",
+          "a": "Hệ La-tinh hóa sửa đổi tiếng Hàn, chính thức ở Hàn Quốc từ năm 2000 — hệ trên biển báo, bản đồ tàu điện và các tên như Busan, Jeju."
+        },
+        {
+          "q": "Vì sao phiên âm khác với chữ viết?",
+          "a": "Vì hệ này ghi cách nói, và phụ âm thay đổi ở chỗ âm tiết nối nhau. 국물 viết là guk-mul nhưng đọc gung-mul, nên phiên âm là gungmul."
+        },
+        {
+          "q": "Vì sao tên tôi ra khác?",
+          "a": "Tên người thường giữ cách viết quen dùng (Kim, Lee, Park) và hộ chiếu theo lựa chọn của mỗi người. Hãy dùng công cụ cho từ và địa danh; tên người thì viết như chính người đó viết."
+        },
+        {
+          "q": "Mỗi lần chuyển được bao nhiêu chữ?",
+          "a": "Tối đa 5.000 ký tự mỗi lần."
+        }
+      ],
+      "siblingName": "Chuyển sang romaji",
+      "siblingSub": "Tiếng Nhật, có kanji, sang Hepburn"
+    }
+  },
+  "hubBefore": {
+    "title": "Công cụ phiên âm tiếng Trung miễn phí — Pinyin và Jyutping",
+    "metaDesc": "Công cụ miễn phí của Tova Translate: chuyển chữ Hán sang pinyin, hoặc tiếng Quảng Đông sang Jyutping. Đọc theo từ, không cần đăng ký, chuyển đổi ngay trong trình duyệt.",
+    "keywords": "chuyen doi pinyin, chu han sang pinyin, cong cu jyutping, phien am tieng quang dong, cong cu tieng trung mien phi",
+    "h1": "Công cụ miễn phí",
+    "lede": "Những công cụ nhỏ dựng trên đúng bộ máy phiên âm đang chạy bên trong ứng dụng Tova Translate. Miễn phí, không cần đăng ký, và việc chuyển đổi diễn ra ngay trên máy bạn.",
+    "pickHeading": "Chọn công cụ",
+    "sectionHeading": "Phiên âm",
+    "appHeading": "Khi chữ không nằm trên màn hình",
+    "appBody": "Các công cụ này chỉ xử lý phần chữ bạn dán vào được. Tova Translate làm đúng việc đó bằng camera: hướng vào thực đơn hay biển hiệu, một khung trên màn hình camera sẽ hiện cách đọc phía trên mỗi chữ, kèm bản dịch, và vẫn chạy ngoại tuyến ở Trung Quốc đại lục mà không cần VPN.",
+    "body": {
+      "introH": "Phiên âm, ngay trong trình duyệt của bạn",
+      "intro": [
+        "Chữ Hán không hề gợi ý cách đọc của chính nó. Một chữ cho bạn biết nghĩa của từ, nhưng không cho biết cách phát âm. Vì vậy một người nhận ra 谢谢 trên biển hiệu vẫn có thể không biết nó đọc là xiè xie. Phiên âm lấp khoảng trống đó: âm được viết bằng chữ Latinh, để bạn đọc được thành tiếng một từ mà bình thường bạn không đọc nổi.",
+        "Hai công cụ này làm đúng việc đó cho hai ngôn ngữ cần đến nó nhiều nhất. Dán văn bản vào, rồi đọc lại với phần phiên âm nằm trên mỗi chữ. Mọi thứ chạy trong trình duyệt: từ điển tải về một lần, việc chuyển đổi diễn ra trên thiết bị của bạn, và những gì bạn dán vào không được gửi đi đâu cả, trừ khi bạn bấm Dịch trong công cụ chuyển pinyin."
+      ],
+      "pinyinH": "Công cụ chuyển pinyin",
+      "pinyin": [
+        "Hán ngữ bính âm (Hanyu Pinyin) là cách phiên âm chính thức của tiếng Quan Thoại, được dùng khắp Trung Quốc đại lục, trong từ điển và gần như trong mọi sách giáo khoa. Dán chữ Hán — giản thể hay phồn thể đều được — và pinyin sẽ hiện phía trên từng chữ, kèm dấu thanh, kèm số thanh, hoặc không có thanh điệu.",
+        "Phần khó là những chữ có nhiều cách đọc. 长 đọc là cháng trong 长城, Vạn Lý Trường Thành, và là zhǎng trong 长大, lớn lên. Công cụ nào tra từng chữ một sẽ sai ngay ở chỗ này. Công cụ này đọc trọn cả từ, nên mỗi chữ nhận cách đọc mà ngữ cảnh đòi hỏi, chứ không phải cách đọc phổ biến nhất."
+      ],
+      "pinyinLink": "Mở công cụ chuyển pinyin",
+      "jyutH": "Công cụ chuyển Jyutping",
+      "jyut": [
+        "Tiếng Quảng Đông được viết bằng gần như cùng những chữ Hán như tiếng Quan Thoại, nhưng phát âm hoàn toàn khác. Vì vậy ở Hồng Kông, Ma Cao hay Quảng Châu, pinyin không giúp được gì. Jyutping là cách phiên âm dành riêng cho tiếng Quảng Đông, đánh dấu thanh điệu bằng một con số sau mỗi âm tiết.",
+        "Dán văn bản tiếng Quảng Đông và Jyutping sẽ hiện trên từng chữ: 唔該 thành m4 goi1, nghĩa là cảm ơn hoặc xin lỗi tùy hoàn cảnh. Bạn có thể tắt số thanh điệu nếu chỉ cần phần âm tiết."
+      ],
+      "jyutLink": "Mở công cụ chuyển Jyutping",
+      "chooseH": "Nên dùng pinyin hay Jyutping?",
+      "choose": [
+        "Hãy chọn theo nơi bạn sắp đến, không phải theo hình dạng chữ viết — chữ Hán ở hai bên phần lớn là giống nhau. Trung Quốc đại lục và Đài Loan nói tiếng Quan Thoại, nên dùng pinyin. Hồng Kông và Ma Cao nói tiếng Quảng Đông, nên dùng Jyutping. Ở Quảng Châu và phần lớn tỉnh Quảng Đông, cả hai đều được dùng.",
+        "Nếu phiên âm tiếng Quảng Đông bằng pinyin, bạn sẽ có cách đọc Quan Thoại của những từ Quảng Đông, và không ai ở Hồng Kông hiểu được. Một số công cụ âm thầm làm việc thay thế này, nên ở đây chúng tôi nói rõ."
+      ],
+      "faqH": "Câu hỏi thường gặp",
+      "faqs": [
+        {
+          "q": "Nội dung tôi dán vào có bị tải lên không?",
+          "a": "Phần chuyển đổi thì không. Từ điển được tải về trình duyệt trong lần đầu bạn dùng công cụ, và sau đó mọi lần chuyển đổi đều diễn ra trên thiết bị của bạn. Ngoại lệ duy nhất là nút Dịch trong công cụ chuyển pinyin: khi bấm, đoạn văn bản đó sẽ được gửi tới máy chủ của Tova để dịch."
+        },
+        {
+          "q": "Có hỗ trợ chữ phồn thể không?",
+          "a": "Có. Cả giản thể lẫn phồn thể đều được chấp nhận, và bạn không cần cho biết mình đang dùng loại nào."
+        },
+        {
+          "q": "Vì sao một chữ hiện cách đọc khác với tôi nghĩ?",
+          "a": "Vì công cụ đọc trọn cả từ chứ không đọc từng chữ riêng lẻ. Chữ có nhiều cách đọc sẽ nhận cách đọc mà từ đó đòi hỏi. Hầu như lúc nào đó cũng là cách đọc bạn cần. Khi cách đọc thực sự không rõ ràng, các phương án khác sẽ được hiển thị."
+        },
+        {
+          "q": "Tôi dùng được khi ngoại tuyến không?",
+          "a": "Sau khi từ điển đã tải xong, việc chuyển đổi không cần kết nối nữa. Với chữ không nằm trên màn hình — thực đơn, biển chỉ đường — Tova Translate đọc bằng camera điện thoại và vẫn hoạt động ngoại tuyến ở Trung Quốc đại lục, không cần VPN."
+        }
+      ]
     }
   }
 }

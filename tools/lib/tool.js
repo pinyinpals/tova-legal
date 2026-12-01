@@ -1,7 +1,7 @@
 /* Tova free romanization tools — shared engine.
  *
- * One script drives both /tools/pinyin-converter/ and /tools/jyutping-converter/.
- * The page picks the engine with <body data-tool="pinyin"> or "jyutping".
+ * One script drives every converter under /tools/. The page picks the engine
+ * with <body data-tool="pinyin" | "jyutping" | "romaji" | "korean">.
  *
  * Everything runs in the browser. No text is ever sent anywhere — that claim is
  * on the page, so do not add a network call that carries text. The only call
@@ -12,8 +12,14 @@
 (function () {
   'use strict';
 
-  var TOOL = document.body.dataset.tool;          // 'pinyin' | 'jyutping'
+  var TOOL = document.body.dataset.tool;          // 'pinyin' | 'jyutping' | 'romaji' | 'korean'
   var LIB = '/tools/lib/';
+  // Japanese needs kuromoji's IPADIC dictionary (~18 MB gzipped, 12 files).
+  // Served from jsDelivr, pinned to the exact version the Tova backend uses so
+  // the tokenization — and so every reading — matches the app. jsDelivr sends
+  // the .dat.gz files without Content-Encoding, which kuromoji requires (it
+  // gunzips them itself), and with a one-year immutable cache.
+  var KUROMOJI = 'https://cdn.jsdelivr.net/npm/kuromoji@0.1.2/';
   var HAN = /[⺀-⻿⼀-⿟㐀-䶿一-鿿豈-﫿]|[\uD840-\uD87F][\uDC00-\uDFFF]|[\uD869-\uD87E][\uDC00-\uDFFF]/;
 
   var $ = function (s) { return document.querySelector(s); };
@@ -70,7 +76,7 @@
     quiet = background === true;
     if (!quiet) {
       status.classList.add('loading');
-      status.textContent = T.loading || '';
+      status.textContent = (TOOL === 'romaji' && T.loadingJa) || T.loading || '';
     }
     boot();
   }
@@ -100,8 +106,19 @@
     data.primary = {};
     data.alts = {};
 
-    var stage1 = TOOL === 'pinyin'
-      ? loadScript(LIB + 'pinyin-pro.js')
+    var stage1 = TOOL === 'pinyin' ? loadScript(LIB + 'pinyin-pro.js')
+      : TOOL === 'korean' ? (window.TovaKorean ? Promise.resolve() : loadScript(LIB + 'korean-rr.js'))
+      : TOOL === 'romaji' ? Promise.all([
+          loadScript(LIB + 'romaji.js'), loadScript(KUROMOJI + 'build/kuromoji.js')
+        ]).then(function () {
+          return new Promise(function (res, rej) {
+            window.TovaRomaji.loadTokenizer(window.kuromoji, KUROMOJI + 'dict/', function (err, tk) {
+              if (err) return rej(err);
+              data.tokenizer = tk;
+              res();
+            });
+          });
+        })
       : loadJSON('jyutping-core.json').then(function (core) {
           data.primary = core.p;
           data.alts = core.a;
@@ -127,6 +144,7 @@
   // Stage two: never blocks anything, and a failure just leaves the tool at
   // character-level accuracy rather than breaking it.
   function refine() {
+    if (TOOL === 'romaji' || TOOL === 'korean') return;   // single-stage engines
     var note = quiet ? null : document.getElementById('refining');
     if (note) note.hidden = false;
     var job = TOOL === 'pinyin'
@@ -205,7 +223,26 @@
     return res;
   }
 
-  var convert = TOOL === 'pinyin' ? convertPinyin : convertJyutping;
+  // Japanese and Korean return their own romanization line, because word
+  // division (Hepburn: "itai desu"; RR: one word per Hangul run) is not a
+  // join of the tile readings.
+  function convertRomaji(text) {
+    var r = window.TovaRomaji.romanize(data.tokenizer.tokenize(text));
+    if (!$('#macrons').checked) {
+      var f = window.TovaRomaji.flatten;
+      r.plain = f(r.plain);
+      r.items.forEach(function (it) { if (it.reading) it.reading = f(it.reading); });
+    }
+    return r;
+  }
+  function convertKorean(text) { return window.TovaKorean.romanize(text); }
+
+  var ENGINES = { pinyin: convertPinyin, jyutping: convertJyutping, romaji: convertRomaji, korean: convertKorean };
+  var engine = ENGINES[TOOL] || convertJyutping;
+  function convert(text) {
+    var r = engine(text);
+    return Array.isArray(r) ? { items: r, plain: null } : r;
+  }
 
   // ---------------------------------------------------------------- render
   function render() {
@@ -225,7 +262,8 @@
       setCopyState(false);
       return;
     }
-    var items = convert(text);
+    var result = convert(text);
+    var items = result.items;
     // A successful conversion = the reader typed or pasted their own text and
     // got at least one reading back. The pre-rendered example, the sample
     // buttons and the tone switches alone do not count.
@@ -288,7 +326,7 @@
         pending += it.ch;
       }
     });
-    plain.value = (line + pending).replace(/[ \t]+/g, ' ').trim();
+    plain.value = result.plain !== null ? result.plain : (line + pending).replace(/[ \t]+/g, ' ').trim();
     if (plainHg) {
       // Syllables of one run are written together, as Korean writes Chinese
       // names (베이징, 상하이); anything that is not Chinese stays in place.
@@ -382,7 +420,7 @@
   }
 
   function sideBySide() {
-    return convert(input.value).map(function (it) {
+    return convert(input.value).items.map(function (it) {
       return it.reading ? it.ch + '(' + it.reading + ')' : it.ch;
     }).join('');
   }
@@ -421,7 +459,9 @@
     input.addEventListener(ev, function () { start(); }, { once: true });
   });
   if (new URLSearchParams(location.search).get('text')) start();
-  else window.addEventListener('load', function () {
+  // Japanese is not started on idle: an 18 MB dictionary is only worth
+  // downloading for someone who has started typing.
+  else if (TOOL !== 'romaji') window.addEventListener('load', function () {
     (window.requestIdleCallback || function (f) { return setTimeout(f, 1200); })(function () { start(true); }, { timeout: 2500 });
   });
 })();

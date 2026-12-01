@@ -37,16 +37,19 @@
     "toneNumbersLabel": "Tampilkan angka nada",
     "showAlts": "Tampilkan cara baca lain",
     "footerTagline": "Aplikasi ZET Studios · Unduh gratis · Tanpa pendaftaran · Berfungsi di Tiongkok tanpa VPN",
+    "macronsLabel": "Makron",
+    "loadingJa": "Mengunduh kamus bahasa Jepang (sekitar 18 MB, sekali saja — browser menyimpannya)…",
+    "builtFromStandard": "Mengikuti standar yang diterbitkan:",
     "listen": "Dengarkan",
     "listenSlow": "Dengarkan pelan",
     "stop": "Berhenti"
   },
   "hub": {
-    "title": "Alat Transliterasi Mandarin Gratis — Pinyin dan Jyutping",
-    "metaDesc": "Alat gratis dari Tova Translate: ubah aksara Tionghoa jadi pinyin, atau bahasa Kanton jadi Jyutping. Dibaca per kata, tanpa daftar, konversi di peramban Anda.",
-    "keywords": "konverter pinyin, aksara mandarin ke pinyin, konverter jyutping, transliterasi kanton, alat mandarin gratis",
+    "title": "Alat romanisasi gratis: Pinyin, Jyutping, Romaji, Korea",
+    "metaDesc": "Alat gratis Tova Translate: Mandarin ke pinyin, Kanton ke Jyutping, Jepang ke romaji, Hangul ke huruf Latin. Tanpa daftar, berjalan di browser.",
+    "keywords": "konverter pinyin, konverter jyutping, konverter romaji, jepang ke romaji, romanisasi korea, hangul ke huruf latin",
     "h1": "Alat gratis",
-    "lede": "Alat-alat kecil yang dibangun dari mesin transliterasi yang sama dengan yang berjalan di dalam aplikasi Tova Translate. Gratis, tanpa pendaftaran, dan konversinya berjalan di perangkat Anda.",
+    "lede": "Alat kecil di browser yang dibangun dengan mesin romanisasi yang sama dengan aplikasi Tova Translate: Mandarin, Kanton, Jepang, dan Korea. Gratis dan tanpa daftar; konversi berjalan di perangkat Anda. Hanya tombol opsional Terjemahkan di konverter pinyin yang mengirim teks ke server kami.",
     "pickHeading": "Pilih alat",
     "sectionHeading": "Transliterasi",
     "appHeading": "Kalau tulisannya tidak ada di layar",
@@ -55,7 +58,7 @@
       "introH": "Romanisasi, langsung di peramban Anda",
       "intro": [
         "Aksara Tionghoa tidak memberi petunjuk apa pun tentang cara membacanya. Sebuah karakter memberi tahu arti sebuah kata, tetapi tidak cara mengucapkannya. Karena itu orang yang mengenali 谢谢 di sebuah papan bisa saja tetap tidak tahu bahwa itu dibaca xiè xie. Romanisasi menutup jarak itu: bunyinya ditulis dengan huruf Latin, sehingga Anda bisa mengucapkan kata yang tidak bisa Anda baca.",
-        "Dua alat ini melakukan hal itu untuk dua bahasa yang paling sering membutuhkannya. Tempel teks, lalu baca kembali dengan pelafalan di atas setiap karakter. Semuanya berjalan di peramban Anda: kamus diunduh sekali, konversi terjadi di perangkat Anda, dan apa pun yang Anda tempel tidak dikirim ke mana-mana, kecuali Anda menekan Terjemahkan di konverter pinyin."
+        "Keempat konverter ini mencakup bahasa yang paling sering perlu dibaca oleh wisatawan: Mandarin, Kanton, Jepang, dan Korea. Tempel teks, lalu baca dengan pelafalan di atas setiap karakter atau kata. Konversi berjalan di browser; teks hanya dikirim jika Anda menekan Terjemahkan di konverter pinyin."
       ],
       "pinyinH": "Konverter pinyin",
       "pinyin": [
@@ -92,7 +95,17 @@
           "q": "Bisakah dipakai tanpa internet?",
           "a": "Setelah kamus dimuat, proses konversinya tidak perlu koneksi. Untuk teks yang tidak ada di layar — menu, papan jalan — Tova Translate membacanya lewat kamera ponsel dan tetap bekerja tanpa internet di Tiongkok daratan, tanpa VPN."
         }
-      ]
+      ],
+      "romajiH": "Konverter romaji",
+      "romaji": [
+        "Bahasa Jepang mencampur kanji dengan dua aksara kana, dan yang sulit adalah kanji: 生 punya lebih dari sepuluh bacaan, dan hanya kata di sekitarnya yang menentukan. Konverter ini memotong kalimat menjadi kata dengan kamus Jepang lebih dulu, lalu menulisnya dalam Hepburn yang dimodifikasi — sistem di papan stasiun Jepang. Vokal panjang tetap bermakron: 東京 menjadi Tōkyō."
+      ],
+      "romajiLink": "Buka konverter romaji",
+      "koreanH": "Romanisasi bahasa Korea",
+      "korean": [
+        "Hangul adalah alfabet, tetapi menyalin tiap blok sendiri-sendiri tidak tepat: bunyinya berubah di tempat suku kata bertemu. 한국어 diucapkan han-gu-geo dan 국물 gung-mul. Romanisasi yang Direvisi, sistem resmi di rambu Korea Selatan, menuliskan perubahan itu, begitu juga konverter ini."
+      ],
+      "koreanLink": "Buka romanisasi bahasa Korea"
     }
   },
   "tools": {
@@ -229,6 +242,171 @@
       ],
       "siblingName": "Konverter pinyin",
       "siblingSub": "Alat serupa untuk bahasa Mandarin"
+    },
+    "romaji-converter": {
+      "breadcrumb": "Konverter romaji",
+      "title": "Konverter romaji — Jepang ke romaji, termasuk kanji, gratis",
+      "metaDesc": "Tempel teks Jepang (kanji, hiragana, atau katakana) dan dapatkan romaji Hepburn bermakron: 東京 Tōkyō, 醤油ラーメン shōyu rāmen. Membaca per kata. Gratis, di browser.",
+      "keywords": "konverter romaji, jepang ke romaji, kanji ke romaji, hiragana ke romaji, romanisasi jepang, cara baca bahasa jepang",
+      "h1": "Konverter romaji",
+      "lede": "Tempel teks Jepang dan baca dalam romaji, kanji juga. Kalimat dipotong menjadi kata sebelum dibaca, jadi 東京へ行きます menjadi Tōkyō e ikimasu — partikel, vokal panjang, dan spasi sesuai cara Hepburn menulisnya.",
+      "inputLabel": "Teks bahasa Jepang",
+      "placeholder": "Tempel atau ketik bahasa Jepang di sini — すみません、駅はどこですか。",
+      "sampleLabels": [
+        "Memesan",
+        "Tanya arah",
+        "Restoran",
+        "Terima kasih"
+      ],
+      "accuracyHeading": "Cara membaca kanji",
+      "accuracy": [
+        "Mengubah kana ke romaji cukup dengan tabel. Kanji tidak: 日 dibaca nichi di 日曜日, ka di 三日, dan jitsu di 本日. Konverter yang membaca satu per satu tidak bisa tahu, jadi menebak atau melewatkan kanji.",
+        "Konverter ini menjalankan penganalisis morfologi bahasa Jepang (kuromoji, dengan kamus IPADIC) pada seluruh kalimat: mencari batas kata, jenis kata, dan pelafalan kata di posisi itu, lalu menulisnya dalam Hepburn yang dimodifikasi. は, へ, dan を sebagai partikel ditulis wa, e, o; konsonan rangkap digandakan (matte, kippu); ん sebelum vokal diberi apostrof (kin'en).",
+        "Kamus salah membaca beberapa kata yang ditemui wisatawan setiap hari — 出口 dibaca sebagai nama keluarga, 辛い sebagai «menyakitkan» alih-alih «pedas». Kata-kata ini diperbaiki dengan daftar yang sama dengan aplikasi Tova, jadi halaman dan aplikasi memberi hasil yang sama. Nama yang tidak ada di kamus masih bisa salah; periksa dengan orangnya atau di peta."
+      ],
+      "sourceDetails": [
+        "penganalisis morfologi yang mencari kata dan pelafalannya",
+        "kamus bahasa Jepang yang dibacanya"
+      ],
+      "pitchHeading": "Berdiri di depan mesin tiket?",
+      "pitch": "Halaman ini untuk teks yang bisa ditempel. Jika bahasa Jepangnya ada di menu, papan stasiun, atau papan nama, arahkan kamera Tova: panel di tampilan kamera menampilkan romaji setiap kata beserta terjemahannya, dan Anda bisa mendengarnya dengan suara Jepang.",
+      "faqs": [
+        {
+          "q": "Apakah konverter romaji ini gratis?",
+          "a": "Ya. Gratis, tanpa daftar, dan tanpa batas pemakaian."
+        },
+        {
+          "q": "Apakah teks saya diunggah?",
+          "a": "Tidak. Kamus bahasa Jepang diunduh ke browser dari jsDelivr, server file publik, dan konversi berjalan di perangkat Anda. Teks yang ditempel tidak dikirim ke mana pun."
+        },
+        {
+          "q": "Kenapa konversi pertama lambat?",
+          "a": "Untuk membaca kanji diperlukan kamus Jepang lengkap sekitar 18 MB. Kamus diunduh saat pertama mengetik dan disimpan browser, jadi kunjungan berikutnya hampir langsung siap."
+        },
+        {
+          "q": "Bisakah makron dimatikan?",
+          "a": "Bisa. Jika dimatikan, ō menjadi o, seperti di paspor Jepang. Biarkan menyala bila bedanya penting: obasan berarti bibi, obāsan berarti nenek."
+        },
+        {
+          "q": "Kenapa ditulis kin'en dengan apostrof?",
+          "a": "Supaya ん sebelum vokal tidak terbaca sebagai suku kata lain: kin'en (禁煙, dilarang merokok) dibaca kin-en, sedangkan kinen akan terbaca ki-nen."
+        },
+        {
+          "q": "Berapa banyak teks sekali konversi?",
+          "a": "Hingga 5.000 karakter per konversi. Tempel teks panjang secara bertahap."
+        }
+      ],
+      "siblingName": "Romanisasi Korea",
+      "siblingSub": "Hangul ke Romanisasi yang Direvisi"
+    },
+    "korean-romanization": {
+      "breadcrumb": "Romanisasi Korea",
+      "title": "Romanisasi Korea — Hangul ke huruf Latin, gratis",
+      "metaDesc": "Tempel teks Korea dan dapatkan Romanisasi yang Direvisi dengan perubahan bunyi yang sebenarnya: 한국어 hangugeo, 국물 gungmul, 종로 jongno. Sistem resmi di rambu Korea. Gratis, di browser.",
+      "keywords": "romanisasi korea, hangul ke huruf latin, cara baca bahasa korea, tulisan korea ke latin, romanisasi bahasa korea",
+      "h1": "Romanisasi bahasa Korea",
+      "lede": "Tempel Hangul dan baca dalam huruf Latin, dengan Romanisasi yang Direvisi di atas setiap suku kata. Perubahan bunyi antarsuku kata diterapkan, jadi 한국어 menjadi hangugeo dan 신라 menjadi silla — seperti di rambu jalan.",
+      "inputLabel": "Teks bahasa Korea",
+      "placeholder": "Tempel atau ketik bahasa Korea di sini — 화장실이 어디예요?",
+      "sampleLabels": [
+        "Salam",
+        "Memesan",
+        "Stasiun",
+        "Perubahan bunyi"
+      ],
+      "accuracyHeading": "Kenapa tidak huruf per huruf",
+      "accuracy": [
+        "Kebanyakan konverter menyalin tiap blok sendiri-sendiri dan menghasilkan hanguk-eo, gukmul, atau sinra — bukan pelafalan sebenarnya, dan bukan yang ditulis rambu Korea.",
+        "Romanisasi yang Direvisi, resmi sejak 2000, menuliskan pelafalan: konsonan akhir pindah ke vokal berikutnya (한국어 hangugeo), ㄱ ㄷ ㅂ menjadi sengau sebelum ㄴ dan ㅁ (국물 gungmul), ㄴ dan ㄹ berasimilasi (신라 silla, 종로 jongno), ㅎ membuat konsonan berikutnya beraspirasi (좋고 joko), dan ㄷ sebelum 이 menjadi j (같이 gachi). Konverter menerapkan aturan ini di dalam setiap kata.",
+        "Konsonan tegang tidak ditulis (학교 tetap hakgyo) karena standarnya juga tidak menulisnya, dan nama diri tidak diberi huruf kapital. Ini kode yang sama dengan yang dipakai aplikasi Tova untuk bahasa Korea, dicek dengan daftar uji aplikasi."
+      ],
+      "sourceDetails": [
+        "aturan Institut Nasional Bahasa Korea, yang diterapkan konverter ini"
+      ],
+      "pitchHeading": "Membaca menu di Seoul?",
+      "pitch": "Halaman ini untuk teks yang bisa ditempel. Jika bahasa Koreanya ada di menu atau rambu kereta bawah tanah, arahkan kamera Tova: panel di tampilan kamera menaruh romanisasi di atas setiap suku kata beserta terjemahannya, dan Anda bisa mendengarnya dengan suara Korea.",
+      "faqs": [
+        {
+          "q": "Apakah gratis?",
+          "a": "Ya. Gratis, tanpa daftar, tanpa batas."
+        },
+        {
+          "q": "Apakah teks saya diunggah?",
+          "a": "Tidak. Konverter ini skrip kecil yang berjalan di browser; teks Korea yang ditempel tidak dikirim ke server mana pun."
+        },
+        {
+          "q": "Sistem apa yang dipakai?",
+          "a": "Romanisasi yang Direvisi untuk bahasa Korea, resmi di Korea Selatan sejak 2000 — yang dipakai di rambu jalan, peta kereta bawah tanah, dan nama seperti Busan atau Jeju."
+        },
+        {
+          "q": "Kenapa hasilnya tidak sesuai hurufnya?",
+          "a": "Karena sistem ini menulis cara kata diucapkan, dan konsonan berubah di tempat suku kata bertemu. 국물 dieja guk-mul tetapi diucapkan gung-mul, jadi ditulis gungmul."
+        },
+        {
+          "q": "Kenapa nama saya keluar berbeda?",
+          "a": "Nama orang sering memakai ejaan yang lazim (Kim, Lee, Park) dan paspor mengikuti pilihan pemiliknya. Gunakan alat ini untuk kata dan nama tempat; tulis nama orang sesuai ejaan pemiliknya."
+        },
+        {
+          "q": "Berapa banyak teks sekali konversi?",
+          "a": "Hingga 5.000 karakter per konversi."
+        }
+      ],
+      "siblingName": "Konverter romaji",
+      "siblingSub": "Jepang dengan kanji ke Hepburn"
+    }
+  },
+  "hubBefore": {
+    "title": "Alat Transliterasi Mandarin Gratis — Pinyin dan Jyutping",
+    "metaDesc": "Alat gratis dari Tova Translate: ubah aksara Tionghoa jadi pinyin, atau bahasa Kanton jadi Jyutping. Dibaca per kata, tanpa daftar, konversi di peramban Anda.",
+    "keywords": "konverter pinyin, aksara mandarin ke pinyin, konverter jyutping, transliterasi kanton, alat mandarin gratis",
+    "h1": "Alat gratis",
+    "lede": "Alat-alat kecil yang dibangun dari mesin transliterasi yang sama dengan yang berjalan di dalam aplikasi Tova Translate. Gratis, tanpa pendaftaran, dan konversinya berjalan di perangkat Anda.",
+    "pickHeading": "Pilih alat",
+    "sectionHeading": "Transliterasi",
+    "appHeading": "Kalau tulisannya tidak ada di layar",
+    "appBody": "Alat ini hanya menangani teks yang bisa Anda tempel. Tova Translate melakukan hal yang sama lewat kamera: arahkan ke menu atau papan nama, dan panel di tampilan kamera menampilkan cara baca di atas tiap aksara, lengkap dengan terjemahannya, dan tetap jalan luring di Tiongkok daratan tanpa VPN.",
+    "body": {
+      "introH": "Romanisasi, langsung di peramban Anda",
+      "intro": [
+        "Aksara Tionghoa tidak memberi petunjuk apa pun tentang cara membacanya. Sebuah karakter memberi tahu arti sebuah kata, tetapi tidak cara mengucapkannya. Karena itu orang yang mengenali 谢谢 di sebuah papan bisa saja tetap tidak tahu bahwa itu dibaca xiè xie. Romanisasi menutup jarak itu: bunyinya ditulis dengan huruf Latin, sehingga Anda bisa mengucapkan kata yang tidak bisa Anda baca.",
+        "Dua alat ini melakukan hal itu untuk dua bahasa yang paling sering membutuhkannya. Tempel teks, lalu baca kembali dengan pelafalan di atas setiap karakter. Semuanya berjalan di peramban Anda: kamus diunduh sekali, konversi terjadi di perangkat Anda, dan apa pun yang Anda tempel tidak dikirim ke mana-mana, kecuali Anda menekan Terjemahkan di konverter pinyin."
+      ],
+      "pinyinH": "Konverter pinyin",
+      "pinyin": [
+        "Hanyu Pinyin adalah romanisasi resmi bahasa Mandarin dan sistem yang dipakai di seluruh Tiongkok daratan, di kamus, dan di hampir semua buku pelajaran. Tempel karakter Tionghoa — sederhana maupun tradisional — dan pinyin akan muncul di atas setiap karakter, dengan tanda nada, dengan angka nada, atau tanpa nada sama sekali.",
+        "Bagian yang sulit adalah karakter yang punya lebih dari satu cara baca. 长 dibaca cháng dalam 长城, Tembok Besar, dan zhǎng dalam 长大, tumbuh besar. Alat yang mencari karakter satu per satu pasti keliru di sini. Konverter ini membaca kata secara utuh, jadi setiap karakter mendapat bacaan yang sesuai konteksnya, bukan sekadar yang paling umum."
+      ],
+      "pinyinLink": "Buka konverter pinyin",
+      "jyutH": "Konverter Jyutping",
+      "jyut": [
+        "Bahasa Kanton ditulis dengan karakter yang hampir sama dengan Mandarin, tetapi dilafalkan sama sekali berbeda. Karena itu pinyin tidak membantu di Hong Kong, Makau, atau Guangzhou. Jyutping adalah romanisasi yang dibuat khusus untuk bahasa Kanton, dan nadanya ditandai dengan angka setelah tiap suku kata.",
+        "Tempel teks Kanton dan Jyutping akan muncul di atas setiap karakter: 唔該 menjadi m4 goi1, yang berarti terima kasih atau permisi tergantung situasinya. Angka nada bisa dimatikan jika Anda hanya butuh suku katanya."
+      ],
+      "jyutLink": "Buka konverter Jyutping",
+      "chooseH": "Pinyin atau Jyutping?",
+      "choose": [
+        "Pilih berdasarkan tujuan perjalanan Anda, bukan berdasarkan bentuk tulisannya — karakternya sebagian besar sama. Tiongkok daratan dan Taiwan berbahasa Mandarin, jadi gunakan pinyin. Hong Kong dan Makau berbahasa Kanton, jadi gunakan Jyutping. Di Guangzhou dan sebagian besar Guangdong, keduanya dipakai.",
+        "Jika bahasa Kanton diromanisasi dengan pinyin, hasilnya adalah pelafalan Mandarin untuk kata Kanton, dan tidak ada orang di Hong Kong yang akan mengenalinya. Alat lain kadang melakukan penggantian ini tanpa memberi tahu, jadi kami menyebutkannya dengan jelas."
+      ],
+      "faqH": "Pertanyaan umum",
+      "faqs": [
+        {
+          "q": "Apakah teks yang saya tempel diunggah?",
+          "a": "Tidak untuk konversinya. Kamus diunduh ke peramban Anda saat pertama kali memakai konverter, dan setelah itu setiap konversi terjadi di perangkat Anda. Satu-satunya pengecualian adalah tombol Terjemahkan di konverter pinyin: jika ditekan, teks itu dikirim ke server Tova untuk diterjemahkan."
+        },
+        {
+          "q": "Apakah karakter tradisional didukung?",
+          "a": "Ya. Karakter sederhana dan tradisional sama-sama diterima, dan Anda tidak perlu memberi tahu yang mana yang Anda pakai."
+        },
+        {
+          "q": "Mengapa sebuah karakter menampilkan bacaan yang tidak saya duga?",
+          "a": "Karena konverter membaca kata secara utuh, bukan karakter satu per satu. Karakter dengan beberapa bacaan akan mendapat bacaan yang dituntut kata tersebut. Hampir selalu itulah yang Anda cari. Jika bacaannya memang ambigu, pilihan lain ikut ditampilkan."
+        },
+        {
+          "q": "Bisakah dipakai tanpa internet?",
+          "a": "Setelah kamus dimuat, proses konversinya tidak perlu koneksi. Untuk teks yang tidak ada di layar — menu, papan jalan — Tova Translate membacanya lewat kamera ponsel dan tetap bekerja tanpa internet di Tiongkok daratan, tanpa VPN."
+        }
+      ]
     }
   }
 }

@@ -58,6 +58,21 @@ function localReader(ui) {
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, '_tools.json'), 'utf8'));
 const { locales, tools } = cfg;
 
+/* Release gate (2026-12-01). A tool with `publishOn: { <locale>: "YYYY-MM-DD" }`
+ * is built for that locale only from that date (UTC). TOVA_BUILD_DATE overrides
+ * the date, for tests and for the scheduled release runs. Until a locale has
+ * every tool live, its hub uses `hubBefore` (the text that was live before the
+ * new tools), so no page links to, or hreflangs, a page that does not exist.
+ * With the gate closed the output is byte-identical to what was live. */
+const TODAY = process.env.TOVA_BUILD_DATE || new Date().toISOString().slice(0, 10);
+const isLive = (t, code) => !t.publishOn || (!!t.publishOn[code] && t.publishOn[code] <= TODAY);
+const liveAt = (p, code) => {
+  const m = /^\/tools\/([^/]+)\/$/.exec(p);
+  const t = m && tools.find(x => x.slug === m[1]);
+  return !t || isLive(t, code);
+};
+const toolsFor = (code) => tools.filter(t => isLive(t, code));
+
 const strings = {};
 for (const loc of locales) {
   strings[loc.code] = JSON.parse(fs.readFileSync(path.join(ROOT, 'i18n', loc.code + '.json'), 'utf8'));
@@ -222,9 +237,10 @@ const LANG_CSS = { ko: `
 /* Every page in the cluster advertises every other. x-default points at
    English, which is also the bare-path version. */
 function alternates(pathAfterPrefix) {
-  const rows = locales.map(l =>
+  const rows = locales.filter(l => liveAt(pathAfterPrefix, l.code)).map(l =>
     `<link rel="alternate" hreflang="${l.hreflang}" href="${SITE}${l.prefix}${pathAfterPrefix}">`);
-  rows.unshift(`<link rel="alternate" hreflang="x-default" href="${SITE}${pathAfterPrefix}">`);
+  if (liveAt(pathAfterPrefix, 'en'))
+    rows.unshift(`<link rel="alternate" hreflang="x-default" href="${SITE}${pathAfterPrefix}">`);
   return rows.join('\n');
 }
 
@@ -266,7 +282,7 @@ const NATIVE = {
   vi: 'Tiếng Việt', th: 'ไทย', id: 'Bahasa Indonesia', tl: 'Tagalog'
 };
 function langBar(current, pathAfterPrefix) {
-  return `<div class="langbar">` + locales.map(l =>
+  return `<div class="langbar">` + locales.filter(l => liveAt(pathAfterPrefix, l.code)).map(l =>
     l.code === current
       ? `<b>${NATIVE[l.code]}</b>`
       : `<a href="${l.prefix}${pathAfterPrefix}" hreflang="${l.hreflang}">${NATIVE[l.code]}</a>`
@@ -298,6 +314,10 @@ function optionsFor(t, ui) {
 <label><input type="radio" name="tone" value="none"> ${esc(ui.toneNone)} <span style="color:var(--muted)">ni hao</span></label>
 </div>${ui.hangulToggle ? `<div class="opt"><label><input type="checkbox" id="hangul" checked> ${esc(ui.hangulToggle)} <span style="color:var(--muted)" lang="${localReader(ui).lang}">${localReader(ui).sample}</span></label></div>` : ''}</div>`;
   }
+  if (t.tool === 'romaji') {
+    return `<div class="opts"><div class="opt"><label><input type="checkbox" id="macrons" checked> ${esc(ui.macronsLabel)} <span style="color:var(--muted)">Tōkyō</span></label></div></div>`;
+  }
+  if (t.tool === 'korean') return '';
   return `<div class="opts">
 <div class="opt"><label><input type="checkbox" id="tones" checked> ${esc(ui.toneNumbersLabel)} <span style="color:var(--muted)">hou2</span></label></div>
 <div class="opt"><label><input type="checkbox" id="alts"> ${esc(ui.showAlts)}</label></div>
@@ -338,7 +358,7 @@ function toolBlock(t, s, ui) {
 <script type="application/json" id="i18n">${i18n.replace(/</g, '\\u003c')}</script>
 <div class="tlabel"><label for="in">${esc(s.inputLabel)}</label><span class="count" id="count">${pf ? Array.from(pf.text).length : 0} / 5000</span></div>
 <textarea id="in" placeholder="${esc(s.placeholder)}" spellcheck="false" autocapitalize="off"
-  autocomplete="off" lang="zh" aria-describedby="status">${pf ? esc(pf.text) : ''}</textarea>
+  autocomplete="off" lang="${t.lang || 'zh'}" aria-describedby="status">${pf ? esc(pf.text) : ''}</textarea>
 <p id="status" role="status" aria-live="polite"></p>
 <p id="refining" hidden>${esc(ui.refining)}</p>
 <div class="samples"><b>${esc(ui.try)}</b>${samples}<button type="button" id="clear">${esc(ui.clear)}</button></div>
@@ -349,7 +369,7 @@ ${listen}<button type="button" class="copy" id="copy-rom" disabled>${esc(ui.copy
 ${hangul ? `<button type="button" class="copy" id="copy-hg" disabled>${esc(ui.copyHangul)}</button>` : ''}
 <button type="button" class="copy" id="copy-both" disabled>${esc(ui.copyBoth)}</button>
 </div></div>
-<div id="stacked" lang="zh">${pf ? pf.html : `<p class="empty">${esc(ui.emptyState)}</p>`}</div>
+<div id="stacked" lang="${t.lang || 'zh'}">${pf ? pf.html : `<p class="empty">${esc(ui.emptyState)}</p>`}</div>
 <label for="plain" style="position:absolute;left:-9999px">${esc(ui.romOnly)}</label>
 <textarea id="plain" readonly placeholder="${esc(ui.romOnly)}">${pf ? esc(pf.plain) : ''}</textarea>
 ${hangul ? `<label for="plainhg" style="position:absolute;left:-9999px">${esc(ui.hangulToggle)}</label>
@@ -363,7 +383,7 @@ function toolPage(t, loc) {
   const s = L.tools[t.slug];
   const altPath = `/tools/${t.slug}/`;
   const url = `${SITE}${loc.prefix}${altPath}`;
-  const sibling = tools.find(x => x.slug !== t.slug);
+  const sibling = tools.find(x => x.slug === t.sibling) || tools.find(x => x.slug !== t.slug);
 
   const jsonld = {
     "@context": "https://schema.org",
@@ -398,7 +418,7 @@ function toolPage(t, loc) {
   // since linking a Japanese reader to English-only prose is a dead end.
   const cards = [`<a class="rcard" href="${loc.prefix}/tools/${sibling.slug}/">${esc(s.siblingName)}<span>${esc(s.siblingSub)}</span></a>`];
   if (loc.code === 'en') {
-    for (const r of L.extraRelated) {
+    for (const r of (s.extraRelated || L.extraRelated)) {
       cards.push(`<a class="rcard" href="${r.href}">${esc(r.name)}<span>${esc(r.sub)}</span></a>`);
     }
   } else {
@@ -408,12 +428,12 @@ function toolPage(t, loc) {
   // No <link rel=preload> for the dictionary any more: the page ships a
   // pre-rendered example, so the 320 KB engine is not needed for first paint
   // and preloading it only competed with the page for bandwidth.
-  const preload = t.tool === 'pinyin'
-    ? '<link rel="preload" as="script" href="/tools/lib/pinyin-pro.js">'
-    : '<link rel="preload" as="fetch" type="application/json" crossorigin href="/tools/lib/jyutping-core.json">';
+  // Japanese loads its 18 MB dictionary only once someone types; warming the
+  // connection to jsDelivr shortens that first wait at no cost to first paint.
+  const preload = t.tool === 'romaji' ? '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>' : '';
 
   return pageHead({ lang: loc.lang, title: s.title, desc: s.metaDesc, keywords: s.keywords,
-                    canonical: url, jsonld, altPath })
+                    canonical: url, jsonld, altPath, preload })
     + ` data-tool="${t.tool}">`
     + '\n<!--tv:header--><!--/tv:header-->'
     + `<div class="wrap toolwrap"><div class="crumbs"><a href="${loc.prefix || ''}/">Tova</a> › <a href="${loc.prefix}/tools/">${esc(ui.tools)}</a> › ${esc(s.breadcrumb)}</div>
@@ -425,7 +445,7 @@ ${toolBlock(t, s, ui)}
 <section class="band"><div class="wrap">
 <div class="eyebrow">${esc(ui.accuracy)}</div><h2>${esc(s.accuracyHeading)}</h2>
 ${accuracy}
-<div class="srcnote">${esc(ui.builtFrom)}
+<div class="srcnote">${esc(t.sourceKind === 'standard' ? ui.builtFromStandard : ui.builtFrom)}
 <ul style="margin:6px 0 0;padding-left:20px">${sources}</ul></div>
 
 <div class="eyebrow" style="margin-top:30px">${esc(ui.fromMakers)}</div><h2>${esc(s.pitchHeading)}</h2>
@@ -438,7 +458,7 @@ ${faqs}
 <div class="eyebrow" style="margin-top:30px">${esc(ui.keepGoing)}</div><h2>${esc(ui.related)}</h2>
 <div class="related">${cards.join('')}</div>
 </div></section>
-${t.tool === 'pinyin' && ui.hangulToggle ? `<script src="/tools/lib/${localReader(ui).js}" defer></script>\n` : ''}<script src="/tools/lib/tool.js" defer></script>${t.tool === 'pinyin' ? '\n<script src="/tools/lib/translate-button.js" defer></script>' : ''}`
+${t.tool === 'pinyin' && ui.hangulToggle ? `<script src="/tools/lib/${localReader(ui).js}" defer></script>\n` : ''}${t.tool === 'korean' ? '<script src="/tools/lib/korean-rr.js" defer></script>\n' : ''}<script src="/tools/lib/tool.js" defer></script>${t.tool === 'pinyin' ? '\n<script src="/tools/lib/translate-button.js" defer></script>' : ''}`
     + '<!--tv:footer--><!--/tv:footer--><!--zet-beacon--><script>(function(){try{var u="https://zet-scan.fly.dev/api/hit",d=JSON.stringify({p:"tovatranslate.app"+location.pathname,r:document.referrer||"",s:new URLSearchParams(location.search).get("src")||""});if(!(navigator.sendBeacon&&navigator.sendBeacon(u,new Blob([d],{type:"text/plain"}))))fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors",headers:{"content-type":"text/plain"}});}catch(e){}})();</script></body></html>';
 }
 
@@ -467,6 +487,8 @@ function hubBody(h, loc) {
     + toolLink('pinyin-converter', b.pinyinLink)
     + `<h2>${esc(b.jyutH)}</h2>${paras(b.jyut)}`
     + toolLink('jyutping-converter', b.jyutLink)
+    + (b.romajiH ? `<h2>${esc(b.romajiH)}</h2>${paras(b.romaji)}` + toolLink('romaji-converter', b.romajiLink) : '')
+    + (b.koreanH ? `<h2>${esc(b.koreanH)}</h2>${paras(b.korean)}` + toolLink('korean-romanization', b.koreanLink) : '')
     + `<h2>${esc(b.chooseH)}</h2>${paras(b.choose)}`
     + (faqs ? `<h2>${esc(b.faqH)}</h2>${faqs}` : '')
     + `</div>`;
@@ -474,7 +496,8 @@ function hubBody(h, loc) {
 
 function hubPage(loc) {
   const L = strings[loc.code];
-  const ui = L.ui, h = L.hub;
+  const live = toolsFor(loc.code);
+  const ui = L.ui, h = (live.length < tools.length && L.hubBefore) ? L.hubBefore : L.hub;
   const altPath = '/tools/';
   const url = `${SITE}${loc.prefix}${altPath}`;
   const jsonld = {
@@ -485,7 +508,7 @@ function hubPage(loc) {
       { "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Tova Translate", "item": `${SITE}${loc.prefix}/` },
         { "@type": "ListItem", "position": 2, "name": ui.tools, "item": url } ] },
-      { "@type": "ItemList", "itemListElement": tools.map((t, i) => (
+      { "@type": "ItemList", "itemListElement": live.map((t, i) => (
         { "@type": "ListItem", "position": i + 1, "url": `${SITE}${loc.prefix}/tools/${t.slug}/`,
           "name": L.tools[t.slug].breadcrumb })) },
       ...((h.body && h.body.faqs && h.body.faqs.length) ? [{
@@ -495,7 +518,7 @@ function hubPage(loc) {
             "acceptedAnswer": { "@type": "Answer", "text": f.a } })) }] : [])
     ]
   };
-  const cards = tools.map(t => {
+  const cards = live.map(t => {
     const s = L.tools[t.slug];
     return `<a class="rcard" href="${loc.prefix}/tools/${t.slug}/">${esc(s.breadcrumb)}<span>${esc(s.lede.slice(0, 96))}…</span></a>`;
   }).join('');
@@ -522,7 +545,7 @@ ${hubBody(h, loc)}
 let written = 0;
 for (const loc of locales) {
   const base = path.join(ROOT, '..', loc.prefix.replace(/^\//, ''), 'tools');
-  for (const t of tools) {
+  for (const t of toolsFor(loc.code)) {
     const dir = path.join(base, t.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'), toolPage(t, loc));
@@ -540,7 +563,7 @@ console.log('\n--- paste into ../sitemap.xml before </urlset> ---\n');
 console.log('  <!-- ===== Free browser tools ===== -->');
 for (const loc of locales) {
   console.log(`  <url><loc>${SITE}${loc.prefix}/tools/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`);
-  for (const t of tools) {
+  for (const t of toolsFor(loc.code)) {
     console.log(`  <url><loc>${SITE}${loc.prefix}/tools/${t.slug}/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>${loc.code === 'en' ? '0.9' : '0.8'}</priority></url>`);
   }
 }

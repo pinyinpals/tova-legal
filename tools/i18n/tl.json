@@ -37,16 +37,19 @@
     "toneNumbersLabel": "Ipakita ang numero ng tono",
     "showAlts": "Ipakita ang ibang basa",
     "footerTagline": "App ng ZET Studios · Libreng download · Walang sign-up · Gumagana sa China nang walang VPN",
+    "macronsLabel": "Macron",
+    "loadingJa": "Dina-download ang Japanese dictionary (mga 18 MB, isang beses lang — itatabi ito ng browser)…",
+    "builtFromStandard": "Sumusunod sa opisyal na pamantayan:",
     "listen": "Pakinggan",
     "listenSlow": "Pakinggan nang mabagal",
     "stop": "Ihinto"
   },
   "hub": {
-    "title": "Libreng Tools sa Pagbasa ng Chinese — Pinyin at Jyutping",
-    "metaDesc": "Libreng tools mula sa Tova Translate: gawing pinyin ang mga Chinese character, o gawing Jyutping ang Cantonese. Buong salita ang basa, walang sign-up, sa browser ginagawa ang conversion.",
-    "keywords": "pinyin converter, chinese character sa pinyin, jyutping converter, pagbasa ng cantonese, libreng chinese tools",
+    "title": "Libreng Tools: Pinyin, Jyutping, Romaji at Korean",
+    "metaDesc": "Libreng tools mula sa Tova Translate: Chinese sa pinyin, Cantonese sa Jyutping, Japanese sa romaji, Hangul sa letrang Latin. Walang sign-up, sa browser mo.",
+    "keywords": "pinyin converter, jyutping converter, romaji converter, japanese sa romaji, korean romanization, hangul sa letrang ingles",
     "h1": "Libreng tools",
-    "lede": "Maliliit na tool na gawa sa mismong engine ng pagbasa na tumatakbo sa loob ng Tova Translate. Libre, walang sign-up, at sa device mo nangyayari ang mga conversion.",
+    "lede": "Maliliit na browser tool na gawa sa parehong romanization engine ng Tova Translate app — Chinese, Cantonese, Japanese at Korean. Libre at walang sign-up; sa device mo ginagawa ang conversion. Ang opsyonal na Isalin button lang sa pinyin converter ang nagpapadala ng text sa server namin.",
     "pickHeading": "Pumili ng tool",
     "sectionHeading": "Pagbasa ng titik",
     "appHeading": "Kapag wala sa screen ang teksto",
@@ -55,7 +58,7 @@
       "introH": "Romanisasyon, sa mismong browser mo",
       "intro": [
         "Ang sulat na Tsino ay walang ibinibigay na palatandaan kung paano ito binibigkas. Sinasabi ng isang karakter kung ano ang ibig sabihin ng salita, pero hindi kung paano ito sabihin. Kaya ang taong nakakakilala ng 谢谢 sa isang karatula ay maaaring hindi pa rin alam na xiè xie ang bigkas nito. Tinutulay iyon ng romanisasyon: isinusulat ang tunog gamit ang alpabetong Latin, para mabigkas mo ang salitang hindi mo mabasa nang malakas.",
-        "Ito mismo ang ginagawa ng dalawang tool na ito para sa dalawang wikang pinakamadalas mangailangan nito. I-paste ang teksto, at babasahin mo itong muli na may bigkas sa ibabaw ng bawat karakter. Lahat ay tumatakbo sa browser mo: isang beses lang na-download ang diksyunaryo, sa device mo nangyayari ang conversion, at hindi ipinapadala kahit saan ang anumang i-paste mo, maliban kung pindutin mo ang Isalin sa pinyin converter."
+        "Sakop ng apat na converter na ito ang mga wikang madalas kailanganin ng biyahero: Mandarin, Cantonese, Japanese at Korean. I-paste ang text at basahin ito na may bigkas sa itaas ng bawat character o salita. Tumatakbo sa browser mo ang conversion; ipinapadala lang ang text kapag pinindot mo ang Isalin sa pinyin converter."
       ],
       "pinyinH": "Ang pinyin converter",
       "pinyin": [
@@ -92,7 +95,17 @@
           "q": "Magagamit ko ba ito offline?",
           "a": "Kapag na-load na ang diksyunaryo, hindi na nangangailangan ng koneksyon ang conversion. Para sa tekstong wala sa screen — menu, karatula sa kalye — binabasa ito ng Tova Translate gamit ang camera ng telepono at patuloy itong gumagana offline sa mainland China, nang walang VPN."
         }
-      ]
+      ],
+      "romajiH": "Ang romaji converter",
+      "romaji": [
+        "Pinaghahalo ng Japanese ang kanji at dalawang kana, at ang kanji ang mahirap: higit sa sampu ang basa ng 生, at ang salitang nakapaligid lang ang nagpapasya. Hinahati muna ng converter ang pangungusap sa mga salita gamit ang Japanese dictionary, saka isinusulat sa modified Hepburn — ang sistemang nasa mga karatula ng istasyon sa Japan. May macron ang mahahabang patinig: 東京 ay Tōkyō."
+      ],
+      "romajiLink": "Buksan ang romaji converter",
+      "koreanH": "Ang Korean romanization",
+      "korean": [
+        "Alpabeto ang Hangul, pero hindi tama kung isa-isa mong isasalin ang bawat block: nagbabago ang tunog kung saan nagtatagpo ang mga pantig. 한국어 ay binibigkas na han-gu-geo, at 국물 ay gung-mul. Isinusulat ng Revised Romanization, ang opisyal na sistema sa mga karatula ng South Korea, ang mga pagbabagong iyon — gayundin ang converter na ito."
+      ],
+      "koreanLink": "Buksan ang Korean romanization"
     }
   },
   "tools": {
@@ -229,6 +242,171 @@
       ],
       "siblingName": "Pinyin converter",
       "siblingSub": "Ganito rin pero para sa Mandarin"
+    },
+    "romaji-converter": {
+      "breadcrumb": "Romaji converter",
+      "title": "Romaji Converter — Japanese sa romaji, may kanji",
+      "metaDesc": "I-paste ang Japanese (kanji, hiragana o katakana) at makuha ang Hepburn romaji na may macron: 東京 Tōkyō, 醤油ラーメン shōyu rāmen. Bumabasa ng buong salita. Libre, sa browser.",
+      "keywords": "romaji converter, japanese sa romaji, kanji sa romaji, hiragana sa romaji, japanese romanization, paano basahin ang japanese",
+      "h1": "Romaji converter",
+      "lede": "I-paste ang Japanese at basahin sa romaji, pati ang kanji. Hinahati muna sa mga salita ang pangungusap bago basahin, kaya ang 東京へ行きます ay nagiging Tōkyō e ikimasu — particle, mahabang patinig at puwang ayon sa Hepburn.",
+      "inputLabel": "Japanese na text",
+      "placeholder": "I-paste o i-type ang Japanese dito — すみません、駅はどこですか。",
+      "sampleLabels": [
+        "Pag-order",
+        "Direksyon",
+        "Restawran",
+        "Salamat"
+      ],
+      "accuracyHeading": "Paano nito binabasa ang kanji",
+      "accuracy": [
+        "Talaan lang ang kailangan para gawing romaji ang kana. Iba ang kanji: ang 日 ay nichi sa 日曜日, ka sa 三日, at jitsu sa 本日. Ang converter na isa-isang bumabasa ay hindi malalaman ito, kaya nanghuhula o nilalaktawan ang kanji.",
+        "Pinapatakbo muna nito ang buong pangungusap sa Japanese morphological analyzer (kuromoji, gamit ang IPADIC dictionary): hinahanap ang mga salita, uri ng bawat isa, at bigkas nito sa puwestong iyon, saka isinusulat sa modified Hepburn. Ang は, へ at を bilang particle ay wa, e, o; dinodoble ang dobleng katinig (matte, kippu); at may apostrophe ang ん bago ang patinig (kin'en).",
+        "May ilang salitang laging nakikita ng biyahero na mali ang basa ng dictionary — binabasa ang 出口 bilang apelyido, at ang 辛い bilang «masakit» imbes na «maanghang». Itinatama ang mga ito gamit ang parehong listahan ng Tova app, kaya pareho ang sagot ng page at ng app. Puwedeng mali pa rin ang pangalang wala sa dictionary; tiyakin ito sa tao o sa mapa."
+      ],
+      "sourceDetails": [
+        "morphological analyzer na naghahanap ng mga salita at bigkas",
+        "ang Japanese dictionary na binabasa nito"
+      ],
+      "pitchHeading": "Nasa harap ng ticket machine?",
+      "pitch": "Para sa text na kaya mong i-paste ang page na ito. Kapag nasa menu, karatula ng istasyon o signboard ang Japanese, itutok ang camera ng Tova: ipapakita ng panel sa camera view ang romaji ng bawat salita at ang salin, at puwede mo itong pakinggan sa boses na Japanese.",
+      "faqs": [
+        {
+          "q": "Libre ba ang romaji converter na ito?",
+          "a": "Oo. Libre, walang sign-up, at walang limitasyon."
+        },
+        {
+          "q": "Na-a-upload ba ang text ko?",
+          "a": "Hindi. Dina-download ang Japanese dictionary sa browser mo mula sa jsDelivr, isang pampublikong file server, at sa device mo ginagawa ang conversion. Hindi ipinapadala kahit saan ang text na ipina-paste mo."
+        },
+        {
+          "q": "Bakit mabagal ang unang conversion?",
+          "a": "Para mabasa ang kanji, kailangan ng buong Japanese dictionary na mga 18 MB. Dina-download ito sa unang pag-type at itinatabi ng browser, kaya halos agad na sa susunod."
+        },
+        {
+          "q": "Puwede bang alisin ang macron?",
+          "a": "Oo. Kapag pinatay, ang ō ay nagiging o, gaya sa pasaporte ng Japan. Panatilihin kung mahalaga ang pagkakaiba: ang obasan ay tiya, ang obāsan ay lola."
+        },
+        {
+          "q": "Bakit may apostrophe ang kin'en?",
+          "a": "Para hindi mabasa bilang ibang pantig ang ん bago ang patinig: ang kin'en (禁煙, bawal manigarilyo) ay kin-en, samantalang ang kinen ay mababasang ki-nen."
+        },
+        {
+          "q": "Gaano karaming text ang puwede?",
+          "a": "Hanggang 5,000 character kada conversion. Hatiin ang mahahabang text."
+        }
+      ],
+      "siblingName": "Korean romanization",
+      "siblingSub": "Hangul sa Revised Romanization"
+    },
+    "korean-romanization": {
+      "breadcrumb": "Korean romanization",
+      "title": "Korean Romanization — Hangul sa letrang Ingles, libre",
+      "metaDesc": "I-paste ang Korean at makuha ang Revised Romanization na may tunay na pagbabago ng tunog: 한국어 hangugeo, 국물 gungmul, 종로 jongno. Ang opisyal na sistema sa mga karatula. Libre, sa browser.",
+      "keywords": "korean romanization, hangul sa letrang ingles, korean sa english letters, paano basahin ang korean, hangul romanization",
+      "h1": "Korean romanization converter",
+      "lede": "I-paste ang Hangul at basahin sa letrang Latin, na may Revised Romanization sa itaas ng bawat pantig. Inilalapat ang pagbabago ng tunog sa pagitan ng mga pantig, kaya ang 한국어 ay hangugeo at ang 신라 ay silla — gaya sa mga karatula sa kalsada.",
+      "inputLabel": "Korean na text",
+      "placeholder": "I-paste o i-type ang Korean dito — 화장실이 어디예요?",
+      "sampleLabels": [
+        "Pagbati",
+        "Pag-order",
+        "Istasyon",
+        "Pagbabago ng tunog"
+      ],
+      "accuracyHeading": "Bakit hindi letra-por-letra",
+      "accuracy": [
+        "Karamihan sa mga converter ay isa-isang isinasalin ang bawat block at nagbibigay ng hanguk-eo, gukmul o sinra — hindi ang tunay na bigkas, at hindi ang nakasulat sa mga karatula ng Korea.",
+        "Isinusulat ng Revised Romanization, opisyal mula 2000, ang bigkas: lumilipat ang huling katinig sa kasunod na patinig (한국어 hangugeo), nagiging pang-ilong ang ㄱ ㄷ ㅂ bago ang ㄴ at ㅁ (국물 gungmul), nagkakaasimila ang ㄴ at ㄹ (신라 silla, 종로 jongno), pinahihingahan ng ㅎ ang kasunod na katinig (좋고 joko), at nagiging j ang ㄷ bago ang 이 (같이 gachi). Inilalapat ng converter ang mga patakarang ito sa loob ng bawat salita.",
+        "Hindi nito isinusulat ang tense consonants (학교 ay hakgyo pa rin) dahil hindi rin ito isinusulat ng pamantayan, at hindi nito kina-capitalize ang mga pangalan. Ito ang parehong code na ginagamit ng Tova app para sa Korean, sinuri gamit ang test list ng app."
+      ],
+      "sourceDetails": [
+        "ang mga patakaran ng National Institute of Korean Language, na ipinatutupad ng converter na ito"
+      ],
+      "pitchHeading": "Nagbabasa ng menu sa Seoul?",
+      "pitch": "Para sa text na kaya mong i-paste ang page na ito. Kapag nasa menu o karatula ng subway ang Korean, itutok ang camera ng Tova: inilalagay ng panel sa camera view ang romanization sa itaas ng bawat pantig kasama ang salin, at puwede mo itong pakinggan sa boses na Korean.",
+      "faqs": [
+        {
+          "q": "Libre ba?",
+          "a": "Oo. Libre, walang sign-up, walang limitasyon."
+        },
+        {
+          "q": "Na-a-upload ba ang text ko?",
+          "a": "Hindi. Maliit na script na tumatakbo sa browser ang converter; hindi ipinapadala sa anumang server ang Korean na ipina-paste mo."
+        },
+        {
+          "q": "Anong sistema ang gamit?",
+          "a": "Ang Revised Romanization of Korean, opisyal sa South Korea mula 2000 — ang nasa mga karatula sa kalsada, mapa ng subway, at mga pangalang gaya ng Busan at Jeju."
+        },
+        {
+          "q": "Bakit hindi tugma sa mga letra?",
+          "a": "Dahil isinusulat ng sistemang ito kung paano binibigkas ang salita, at nagbabago ang mga katinig kung saan nagtatagpo ang mga pantig. Ang 국물 ay binabaybay na guk-mul pero binibigkas na gung-mul, kaya gungmul."
+        },
+        {
+          "q": "Bakit iba ang lumabas sa pangalan ko?",
+          "a": "Madalas na nakasanayang baybay ang gamit sa pangalan ng tao (Kim, Lee, Park), at sumusunod ang pasaporte sa pinili ng may-ari. Gamitin ang tool para sa mga salita at lugar; isulat ang pangalan ng tao ayon sa baybay niya."
+        },
+        {
+          "q": "Gaano karaming text ang puwede?",
+          "a": "Hanggang 5,000 character kada conversion."
+        }
+      ],
+      "siblingName": "Romaji converter",
+      "siblingSub": "Japanese na may kanji sa Hepburn"
+    }
+  },
+  "hubBefore": {
+    "title": "Libreng Tools sa Pagbasa ng Chinese — Pinyin at Jyutping",
+    "metaDesc": "Libreng tools mula sa Tova Translate: gawing pinyin ang mga Chinese character, o gawing Jyutping ang Cantonese. Buong salita ang basa, walang sign-up, sa browser ginagawa ang conversion.",
+    "keywords": "pinyin converter, chinese character sa pinyin, jyutping converter, pagbasa ng cantonese, libreng chinese tools",
+    "h1": "Libreng tools",
+    "lede": "Maliliit na tool na gawa sa mismong engine ng pagbasa na tumatakbo sa loob ng Tova Translate. Libre, walang sign-up, at sa device mo nangyayari ang mga conversion.",
+    "pickHeading": "Pumili ng tool",
+    "sectionHeading": "Pagbasa ng titik",
+    "appHeading": "Kapag wala sa screen ang teksto",
+    "appBody": "Teksto lang na kaya mong i-paste ang kayang hawakan ng mga tool na ito. Ganito rin ang ginagawa ng Tova Translate gamit ang camera: itutok ito sa menu o karatula at ipapakita ng panel sa camera view ang basa sa itaas ng bawat titik, kasama ang salin, at patuloy itong gumagana offline sa mainland China nang walang VPN.",
+    "body": {
+      "introH": "Romanisasyon, sa mismong browser mo",
+      "intro": [
+        "Ang sulat na Tsino ay walang ibinibigay na palatandaan kung paano ito binibigkas. Sinasabi ng isang karakter kung ano ang ibig sabihin ng salita, pero hindi kung paano ito sabihin. Kaya ang taong nakakakilala ng 谢谢 sa isang karatula ay maaaring hindi pa rin alam na xiè xie ang bigkas nito. Tinutulay iyon ng romanisasyon: isinusulat ang tunog gamit ang alpabetong Latin, para mabigkas mo ang salitang hindi mo mabasa nang malakas.",
+        "Ito mismo ang ginagawa ng dalawang tool na ito para sa dalawang wikang pinakamadalas mangailangan nito. I-paste ang teksto, at babasahin mo itong muli na may bigkas sa ibabaw ng bawat karakter. Lahat ay tumatakbo sa browser mo: isang beses lang na-download ang diksyunaryo, sa device mo nangyayari ang conversion, at hindi ipinapadala kahit saan ang anumang i-paste mo, maliban kung pindutin mo ang Isalin sa pinyin converter."
+      ],
+      "pinyinH": "Ang pinyin converter",
+      "pinyin": [
+        "Ang Hanyu Pinyin ang opisyal na romanisasyon ng Mandarin at siyang ginagamit sa buong mainland China, sa mga diksyunaryo, at sa halos lahat ng aklat-aralin. I-paste ang mga karakter na Tsino — simplified man o traditional — at lalabas ang pinyin sa ibabaw ng bawat isa, may tone marks, may tone numbers, o wala talagang tono.",
+        "Ang mahirap na bahagi ay ang mga karakter na may mahigit isang pagbasa. Ang 长 ay cháng sa 长城, ang Great Wall, at zhǎng naman sa 长大, ang lumaki. Ang tool na tumitingin ng isa-isang karakter ay talagang magkakamali rito. Ang converter na ito ay bumabasa ng buong salita, kaya nakukuha ng bawat karakter ang pagbasang hinihingi ng konteksto, hindi basta ang pinakakaraniwan."
+      ],
+      "pinyinLink": "Buksan ang pinyin converter",
+      "jyutH": "Ang Jyutping converter",
+      "jyut": [
+        "Halos pareho ang mga karakter na ginagamit ng Cantonese at Mandarin, pero magkaiba talaga ang bigkas. Kaya sa Hong Kong, Macau, o Guangzhou ay walang silbi ang pinyin. Ang Jyutping ang romanisasyong ginawa para sa Cantonese, at minamarkahan nito ang tono gamit ang numero pagkatapos ng bawat pantig.",
+        "I-paste ang tekstong Cantonese at lalabas ang Jyutping sa ibabaw ng bawat karakter: ang 唔該 ay nagiging m4 goi1, na ang ibig sabihin ay salamat o excuse me depende sa sitwasyon. Puwede mong patayin ang tone numbers kung ang pantig lang ang kailangan mo."
+      ],
+      "jyutLink": "Buksan ang Jyutping converter",
+      "chooseH": "Pinyin ba o Jyutping?",
+      "choose": [
+        "Pumili batay sa pupuntahan mo, hindi sa hitsura ng teksto — halos pareho naman ang mga karakter. Mandarin ang sinasalita sa mainland China at Taiwan, kaya pinyin. Cantonese naman sa Hong Kong at Macau, kaya Jyutping. Sa Guangzhou at sa malaking bahagi ng Guangdong, pareho ang gamit.",
+        "Kapag ni-romanisa mo ang Cantonese gamit ang pinyin, ang makukuha mo ay bigkas-Mandarin ng mga salitang Cantonese, at walang makakaintindi niyon sa Hong Kong. May ibang tool na tahimik na gumagawa nito, kaya sinasabi namin nang malinaw."
+      ],
+      "faqH": "Mga karaniwang tanong",
+      "faqs": [
+        {
+          "q": "Na-a-upload ba ang ini-paste ko?",
+          "a": "Hindi, para sa mga conversion. Nada-download ang diksyunaryo sa browser mo sa unang paggamit ng converter, at pagkatapos noon ay sa device mo na nangyayari ang bawat conversion. Ang tanging eksepsiyon ay ang button na Isalin sa pinyin converter: kapag pinindot ito, ipinapadala ang tekstong iyon sa server ng Tova para isalin."
+        },
+        {
+          "q": "Gumagana ba ito sa traditional na karakter?",
+          "a": "Oo. Tanggap ang simplified at traditional, at hindi mo na kailangang sabihin kung alin ang gamit mo."
+        },
+        {
+          "q": "Bakit ibang pagbasa ang lumalabas sa inaasahan ko?",
+          "a": "Dahil buong salita ang binabasa ng converter, hindi isa-isang karakter. Ang karakter na maraming pagbasa ay kukunin ang hinihingi ng salitang kinabibilangan nito. Halos palagi, iyon ang hinahanap mo. Kapag talagang malabo ang pagbasa, ipinapakita ang ibang posibilidad."
+        },
+        {
+          "q": "Magagamit ko ba ito offline?",
+          "a": "Kapag na-load na ang diksyunaryo, hindi na nangangailangan ng koneksyon ang conversion. Para sa tekstong wala sa screen — menu, karatula sa kalye — binabasa ito ng Tova Translate gamit ang camera ng telepono at patuloy itong gumagana offline sa mainland China, nang walang VPN."
+        }
+      ]
     }
   }
 }
