@@ -464,7 +464,9 @@ def _tag_links(chunk, ct):
             return m.group(0)
         base, _, q = url.partition('?')
         keep = [x for x in re.split(r'&amp;|&', q) if x and not x.startswith(('pt=', 'ct=', 'mt='))]
-        params = keep + [f'pt={APPLE_PT}', f'ct={ct[:40]}', 'mt=8']
+        # mt=12 = Mac App Store (Safari extension); everything else is the iPhone app.
+        mt = 'mt=12' if re.search(r'(^|&)mt=12($|&)', q.replace('&amp;', '&')) else 'mt=8'
+        params = keep + [f'pt={APPLE_PT}', f'ct={ct[:40]}', mt]
         return f'{m.group(1)}{base}?{"&amp;".join(params)}{m.group(3)}'
     return re.sub(r'(href=")(https://apps\.apple\.com/[^"]*)(")', fix, chunk)
 
