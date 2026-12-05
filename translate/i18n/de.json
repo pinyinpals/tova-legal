@@ -28,15 +28,15 @@
  },
  "plates": {
   "read_signs": {
-   "alt": "Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der englischen Übersetzung „Welcome — please come in“ (Willkommen, treten Sie ein) im Feld darunter",
+   "alt": "Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der deutschen Übersetzung „Willkommen — treten Sie ein“ im Feld darunter",
    "caption": "Ein Live-Scan: die Lesung über jedem Zeichen, die Übersetzung darunter."
   },
   "menu_scan": {
-   "alt": "Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem Gerichtnamen darunter",
+   "alt": "Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem deutschen Gerichtnamen darunter",
    "caption": "Eine Aufnahme liest die ganze Karte: Kung-Pao-Huhn, Suppenteigtaschen, Mapo-Tofu."
   },
   "china_offline": {
-   "alt": "Tova übersetzt „Can I have a glass of water?“ (Kann ich ein Glas Wasser haben?) in 请给我一杯水 mit Pinyin, gekennzeichnet als auf dem Gerät übersetzt, ohne Netzwerk, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert",
+   "alt": "Tova übersetzt „Könnte ich ein Glas Wasser haben?“ in 请给我一杯水 mit Pinyin, gekennzeichnet als „Auf dem Gerät übersetzt · ohne Netz“, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert",
    "caption": "Keine Verbindung: Die Übersetzung läuft auf dem Handy, und das Pinyin ist trotzdem da."
   },
   "packs": {
@@ -68,8 +68,8 @@
    "caption": "Stellen Sie die Frage und sehen Sie, welche Antworten wahrscheinlich zurückkommen."
   },
   "speak": {
-   "alt": "Tovas Sprechen-Bildschirm mit der gesprochenen Frage 洗手间在哪里? samt Pinyin xǐ shǒu jiān zài nǎ lǐ, der englischen Übersetzung „Where is the bathroom?“ (Wo ist die Toilette?) und einer Anhören-Schaltfläche",
-   "caption": "Auf Englisch sagen, auf Chinesisch zeigen und mit dem Pinyin selbst aussprechen."
+   "alt": "Tovas Sprechen-Bildschirm mit der gehörten Frage 洗手间在哪里? samt Pinyin xǐ shǒu jiān zài nǎ lǐ, der deutschen Übersetzung „Wo ist die Toilette?“ und einer Anhören-Schaltfläche",
+   "caption": "Was auf Chinesisch gesagt wird, steht auf Deutsch da – und mit dem Pinyin sprechen Sie es selbst nach."
   },
   "boardroom": {
    "alt": "Tovas Dreiergespräch im Boardroom-Modus mit Englisch, Chinesisch und Japanisch: 我们同意，但需要折扣 mit Pinyin und der englischen Übersetzung „Agreed — but we need a discount“ (Einverstanden, aber wir brauchen einen Rabatt)",
@@ -79,8 +79,8 @@
    "alt": "Tovas Tab „Gespeichert“ mit vier Sätzen – 你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in Romaji und 안녕하세요 in Umschrift –, jeweils mit einer Anhören-Schaltfläche",
    "caption": "Gespeicherte Sätze behalten ihre Lesung, damit Sie sie später wieder sagen können."
   },
-"keyboard": {"alt": "Die Tova-Tastatur in einem Chat geöffnet: eine englische Nachricht ins Chinesische übersetzt, mit Pinyin, einer Zeile „Bedeutet:“ und einer Schaltfläche „Ersetzen“", "caption": "Die Tova-Tastatur im Chat: das Chinesisch, sein Pinyin und eine Zeile, die sagt, was es bedeutet."},
-"screen_ios": {"alt": "Eine chinesische Essenslieferungs-App auf einem iPhone, oben das Tova-Fenster, das die Namen und Platzierungen der Geschäfte darunter auf Englisch zeigt", "caption": "Bildschirmübersetzung auf dem iPhone: Das Tova-Fenster zeigt die App darunter auf Englisch."}
+"keyboard": {"alt": "Die Tova-Tastatur in einem Chat: eine deutsche Nachricht ins Chinesische übersetzt, mit Pinyin, einer Zeile „Bedeutet:“ und einer Schaltfläche „Ersetzen“", "caption": "Die Tova-Tastatur im Chat: das Chinesisch, sein Pinyin und eine Zeile, die sagt, was es bedeutet."},
+"screen_ios": {"alt": "Eine chinesische Restaurant-App auf einem iPhone, oben das Tova-Fenster, das die Texte der App darunter auf Deutsch zeigt", "caption": "Bildschirmübersetzung auf dem iPhone: Das Tova-Fenster zeigt die App darunter auf Deutsch."}
 },
  "guides": {
   "chinese-menu": {

@@ -27,20 +27,21 @@
   }
  },
  "plates": {
+  "speak": {"alt": "Layar Speak Tova dengan pertanyaan yang terdengar 洗手间在哪里?, pinyin xǐ shǒu jiān zài nǎ lǐ, terjemahan “Toiletnya di mana?” dan tombol Listen", "caption": "Ucapan berbahasa Mandarin tampil dalam bahasa Indonesia, dengan pinyin untuk Anda tirukan."},
   "read_signs": {
-   "alt": "Layar kamera Tova diarahkan ke papan merah bertuliskan 欢迎光临, dengan pinyin huān yíng guāng lín di atas setiap karakter dan terjemahan bahasa Inggris “Welcome — please come in” di panel bawah",
+   "alt": "Layar kamera Tova diarahkan ke papan merah bertuliskan 欢迎光临, dengan pinyin huān yíng guāng lín di atas setiap karakter dan terjemahan bahasa Indonesia “Selamat datang — silakan masuk” di panel bawah",
    "caption": "Pindaian langsung: cara baca ada di atas setiap karakter, terjemahannya di bawah."
   },
   "menu_scan": {
-   "alt": "Layar kamera Tova membaca menu berbahasa Mandarin (宫保鸡丁, 小笼包 dan 麻婆豆腐), setiap hidangan dengan pinyin di atas karakter dan nama bahasa Inggris di bawahnya",
+   "alt": "Layar kamera Tova membaca menu berbahasa Mandarin (宫保鸡丁, 小笼包 dan 麻婆豆腐), setiap hidangan dengan pinyin di atas karakter dan namanya dalam bahasa Indonesia di bawahnya",
    "caption": "Satu jepretan membaca seluruh menu: ayam kung pao, xiaolongbao, tahu mapo."
   },
   "china_offline": {
-   "alt": "Tova menerjemahkan “Can I have a glass of water?” menjadi 请给我一杯水 dengan pinyin, berlabel “Translated on-device · no network used”, di bawah spanduk bahwa Tova bisa offline di China tanpa VPN",
+   "alt": "Tova menerjemahkan “Boleh minta segelas air?” menjadi 请给我一杯水 dengan pinyin, berlabel “Translated on-device · no network used”, di bawah spanduk bahwa Tova bisa offline di China tanpa VPN",
    "caption": "Tanpa koneksi: terjemahan berjalan di ponsel, dan pinyin tetap muncul."
   },
-"keyboard": {"alt": "Tova Keyboard terbuka di sebuah chat: pesan bahasa Inggris diterjemahkan ke bahasa Mandarin, dengan pinyin, baris “Means:” dan tombol Replace", "caption": "Tova Keyboard di chat: teks Mandarin, pinyin-nya, dan baris yang menyebutkan artinya."},
-"screen_ios": {"alt": "Aplikasi pesan-antar makanan berbahasa Mandarin di iPhone, dengan jendela Tova di bagian atas yang menampilkan nama toko dan peringkat di bawahnya dalam bahasa Inggris", "caption": "Terjemahan layar di iPhone: jendela Tova menampilkan aplikasi di bawahnya dalam bahasa Inggris."}
+"keyboard": {"alt": "Tova Keyboard terbuka di sebuah chat: pesan bahasa Indonesia diterjemahkan ke bahasa Mandarin, dengan pinyin, baris “Means:” dan tombol Replace", "caption": "Tova Keyboard di chat: teks Mandarin, pinyin-nya, dan baris yang menyebutkan artinya."},
+"screen_ios": {"alt": "Aplikasi pesan-antar makanan berbahasa Mandarin di iPhone, dengan jendela Tova di bagian atas yang menampilkan nama toko dan peringkat di bawahnya dalam bahasa Indonesia", "caption": "Terjemahan layar di iPhone: jendela Tova menampilkan aplikasi di bawahnya dalam bahasa Indonesia."}
 },
  "guides": {
   "best-translator-app-for-china": {

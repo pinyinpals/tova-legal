@@ -28,15 +28,15 @@
  },
  "plates": {
   "read_signs": {
-   "alt": "Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction anglaise « Welcome — please come in » (Bienvenue, entrez) dans le panneau en dessous",
+   "alt": "Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction française « Bienvenue — entrez » dans le panneau du bas",
    "caption": "Une lecture en direct : la prononciation au-dessus de chaque caractère, la traduction en dessous."
   },
   "menu_scan": {
-   "alt": "Écran appareil photo de Tova lisant un menu chinois — 宫保鸡丁, 小笼包 et 麻婆豆腐 — avec le pinyin au-dessus des caractères et le nom du plat en dessous",
+   "alt": "Écran appareil photo de Tova lisant un menu chinois (宫保鸡丁, 小笼包 et 麻婆豆腐), chaque plat avec le pinyin au-dessus des caractères et son nom en français en dessous",
    "caption": "Une seule prise lit tout le menu : poulet Kung Pao, raviolis à la soupe, tofu mapo."
   },
   "china_offline": {
-   "alt": "Tova traduisant « Can I have a glass of water? » (Je peux avoir un verre d'eau ?) en 请给我一杯水 avec le pinyin, avec la mention traduit sur l'appareil, sans réseau, sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN",
+   "alt": "Tova traduit « Puis-je avoir un verre d’eau ? » en 请给我一杯水 avec le pinyin, avec la mention « Traduit sur l’appareil · sans réseau », sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN",
    "caption": "Pas de connexion : la traduction se fait sur le téléphone, et le pinyin est toujours là."
   },
   "packs": {
@@ -68,8 +68,8 @@
    "caption": "Posez la question, puis voyez les réponses qu'on risque de vous faire."
   },
   "speak": {
-   "alt": "L'écran Parler de Tova avec la question dite à voix haute 洗手间在哪里? et son pinyin xǐ shǒu jiān zài nǎ lǐ, la traduction anglaise « Where is the bathroom? » (Où sont les toilettes ?) et un bouton Écouter",
-   "caption": "Dites-le dans votre langue, montrez-le en chinois, et lisez le pinyin pour le prononcer vous-même."
+   "alt": "L’écran Parler de Tova avec la question entendue 洗手间在哪里? et son pinyin xǐ shǒu jiān zài nǎ lǐ, la traduction « Où sont les toilettes ? » et un bouton Écouter",
+   "caption": "Ce qu’on vous dit en chinois s’affiche en français, avec le pinyin pour le répéter vous-même."
   },
   "boardroom": {
    "alt": "Le mode Boardroom de Tova, une conversation à trois en anglais, chinois et japonais : 我们同意，但需要折扣 avec le pinyin et la traduction anglaise « Agreed — but we need a discount » (D'accord, mais il nous faut une remise)",
@@ -79,8 +79,8 @@
    "alt": "L'onglet Enregistré de Tova avec quatre phrases — 你好 en pinyin, 你好 en jyutping, こんにちは en romaji et 안녕하세요 en romanisation — chacune avec un bouton d'écoute",
    "caption": "Les phrases enregistrées gardent leur prononciation, pour pouvoir les redire plus tard."
   },
-"keyboard": {"alt": "Le clavier Tova ouvert dans une conversation : un message en anglais traduit en chinois, avec le pinyin, une ligne « Means: » (signifie) et un bouton Replace (remplacer)", "caption": "Le clavier Tova dans une conversation : le chinois, son pinyin, et une ligne qui dit ce que ça veut dire."},
-"screen_ios": {"alt": "Une application chinoise de livraison de repas sur un iPhone, avec en haut la fenêtre Tova qui affiche en anglais les noms des boutiques et les classements situés en dessous", "caption": "« Traduire l'écran » sur iPhone : la fenêtre Tova montre en anglais l'application située en dessous."}
+"keyboard": {"alt": "Le clavier Tova ouvert dans une conversation : un message en français traduit en chinois, avec le pinyin, une ligne « Signifie : » et le bouton Remplacer", "caption": "Le clavier Tova dans une conversation : le chinois, son pinyin, et une ligne qui dit ce que ça veut dire."},
+"screen_ios": {"alt": "Une application chinoise de livraison de repas sur un iPhone, avec en haut la fenêtre Tova qui affiche en français les noms des boutiques et les classements situés en dessous", "caption": "« Traduire l’écran » sur iPhone : la fenêtre Tova montre en français l’application située en dessous."}
 },
  "guides": {
   "chinese-menu": {

@@ -28,15 +28,15 @@
   },
   "plates": {
     "read_signs": {
-      "alt": "Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示英文翻譯「Welcome — please come in」",
+      "alt": "Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示繁體譯文「歡迎光臨」",
       "caption": "即時掃描：讀音標在每個字上方，翻譯在下方。"
     },
     "menu_scan": {
-      "alt": "Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是英文菜名",
+      "alt": "Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是繁體菜名",
       "caption": "拍一次就讀完整份菜單：宮保雞丁、小籠包、麻婆豆腐。"
     },
     "china_offline": {
-      "alt": "Tova 把「Can I have a glass of water?」翻譯成「请给我一杯水」並附上拼音，標示「Translated on-device · no network used」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN",
+      "alt": "Tova 把「可以給我一杯水嗎？」翻譯成「请给我一杯水」並附上拼音，標示「裝置端翻譯 · 未使用網路」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN",
       "caption": "沒有網路時，翻譯在手機上完成，拼音照樣顯示。"
     },
     "packs": {
@@ -68,8 +68,8 @@
       "caption": "先問問題，再看對方可能怎麼回答。"
     },
     "speak": {
-      "alt": "Tova 的語音畫面：說出的問題「洗手间在哪里?」附上拼音 xǐ shǒu jiān zài nǎ lǐ、英文「Where is the bathroom?」和 Listen 按鈕",
-      "caption": "用英文說出來，顯示成中文，再照著拼音自己唸。"
+      "alt": "Tova 的語音畫面：對方說出的問題「洗手间在哪里?」附上拼音 xǐ shǒu jiān zài nǎ lǐ、繁體譯文「洗手間在哪裡？」和播放按鈕",
+      "caption": "對方說的話顯示成文字，再照著拼音自己唸。"
     },
     "boardroom": {
       "alt": "Tova 的三方 Boardroom 模式，有英文、中文和日文三位說話者：「我们同意，但需要折扣」附上拼音，英文是「Agreed — but we need a discount」",
@@ -79,8 +79,8 @@
       "alt": "Tova 的收藏分頁有四個詞句：附漢語拼音的「你好」、附粵拼的「你好」、附羅馬拼音的「こんにちは」和附韓文羅馬拼音的「안녕하세요」，每個都有播放按鈕",
       "caption": "收藏的詞句會保留讀音，之後可以再唸一次。"
     },
-"keyboard": {"alt": "聊天畫面中開啟的 Tova 鍵盤：一則英文訊息翻成中文，附上拼音、一行「Means:」和 Replace 按鈕", "caption": "聊天中的 Tova 鍵盤：中文、它的拼音，還有一行說明意思的文字。"},
-"screen_ios": {"alt": "iPhone 上的大陸外送 App，上方的 Tova 視窗用英文顯示下方的店名和排行", "caption": "iPhone 上的螢幕翻譯：Tova 視窗把下方的 App 顯示成英文。"}
+"keyboard": {"alt": "聊天畫面中開啟的 Tova 鍵盤：「請問，最近的地鐵站在哪裡？」被轉成簡體中文，附上拼音、一行「意思：」和取代按鈕", "caption": "聊天中的 Tova 鍵盤：中文、它的拼音，還有一行說明意思的文字。"},
+"screen_ios": {"alt": "iPhone 上的大陸外送 App，上方的 Tova 視窗用繁體中文顯示下方的店名和排行", "caption": "iPhone 上的螢幕翻譯：Tova 視窗把下方的 App 顯示成繁體中文。"}
 },
   "guides": {
     "best-translator-app-for-china": {

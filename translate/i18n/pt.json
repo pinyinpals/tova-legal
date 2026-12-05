@@ -27,20 +27,21 @@
   }
  },
  "plates": {
+  "speak": {"alt": "A tela Falar do Tova com a pergunta ouvida 洗手间在哪里?, o pinyin xǐ shǒu jiān zài nǎ lǐ, a tradução “Onde fica o banheiro?” e um botão Ouvir", "caption": "O que dizem em chinês aparece em português, com o pinyin para você repetir."},
   "read_signs": {
-   "alt": "Tela da câmera do Tova apontada para uma placa vermelha com 欢迎光临, com o pinyin huān yíng guāng lín acima de cada caractere e a tradução em inglês “Welcome — please come in” no painel abaixo",
+   "alt": "Tela da câmera do Tova apontada para uma placa vermelha com 欢迎光临, com o pinyin huān yíng guāng lín acima de cada caractere e a tradução em português “Bem-vindo — entre” no painel de baixo",
    "caption": "Uma leitura ao vivo: a pronúncia fica acima de cada caractere, a tradução embaixo."
   },
   "menu_scan": {
-   "alt": "Tela da câmera do Tova lendo um cardápio chinês (宫保鸡丁, 小笼包 e 麻婆豆腐), cada prato com o pinyin acima dos caracteres e o nome em inglês embaixo",
+   "alt": "Tela da câmera do Tova lendo um cardápio chinês (宫保鸡丁, 小笼包 e 麻婆豆腐), cada prato com o pinyin acima dos caracteres e o nome em português embaixo",
    "caption": "Uma única captura lê o cardápio inteiro: frango Kung Pao, xiaolongbao, tofu mapo."
   },
   "china_offline": {
-   "alt": "Tova traduzindo “Can I have a glass of water?” para 请给我一杯水 com pinyin, com a etiqueta “Translated on-device · no network used”, abaixo de um aviso de que o Tova funciona offline na China sem VPN",
+   "alt": "O Tova traduzindo “Pode me trazer um copo d’água?” para 请给我一杯水 com pinyin, com a etiqueta “Traduzido no aparelho · sem rede”, abaixo de um aviso de que o Tova funciona offline na China, sem VPN",
    "caption": "Sem conexão: a tradução roda no celular, e o pinyin continua lá."
   },
-"keyboard": {"alt": "Teclado Tova aberto numa conversa: uma mensagem em inglês traduzida para o chinês, com pinyin, uma linha “Means:” e um botão “Replace”", "caption": "O Teclado Tova numa conversa: o chinês, o pinyin e uma linha que diz o que a mensagem significa."},
-"screen_ios": {"alt": "Um app chinês de entrega de comida num iPhone, com a janela do Tova no alto mostrando em inglês os nomes das lojas e as posições no ranking que ficam embaixo dela", "caption": "Tradução de tela no iPhone: a janela do Tova mostra em inglês o app que fica embaixo dela."}
+"keyboard": {"alt": "O Teclado Tova aberto num chat: uma mensagem em português traduzida para o chinês, com pinyin, uma linha “Significa:” e o botão Substituir", "caption": "O Teclado Tova numa conversa: o chinês, o pinyin e uma linha que diz o que a mensagem significa."},
+"screen_ios": {"alt": "Um app chinês de entrega de comida num iPhone, com a janela do Tova no alto mostrando em português os nomes das lojas e as posições no ranking que ficam embaixo", "caption": "Tradução de tela no iPhone: a janela do Tova mostra em português o app que fica embaixo dela."}
 },
  "guides": {
   "best-translator-app-for-china": {

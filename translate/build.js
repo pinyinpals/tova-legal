@@ -790,11 +790,19 @@ function renderTable(t, inline, ui, hanLang) {
     + (stack ? '' : `<p class="tablehint">${esc(ui.tableHint)}</p>`);
 }
 
-function renderShots(items, plates) {
+/* A translated guide shows the app in the reader's language: Chinese in, the
+ * reader's language out. media/app/<locale>/<plate>.webp holds that capture
+ * (sources: zet-frame/raw/tova_v2/guide/<locale>/); the English file is the
+ * fallback only when a locale has no capture for a plate. */
+function shotSrc(plate, loc) {
+  const file = plate.replace(/_/g, '-');
+  if (loc && fs.existsSync(path.join(ROOT, '..', 'media', 'app', loc.code, file + '.webp'))) return `/media/app/${loc.code}/${file}.webp`;
+  return `/media/app/${file}.webp`;
+}
+function renderShots(items, plates, loc) {
   return '<div class="shots">' + items.map(it => {
     const p = plates[it.plate] || PLATES[it.plate];
-    const file = it.plate.replace(/_/g, '-');
-    return `<figure><img src="/media/app/${file}.webp" width="${IMG_W}" height="${IMG_H}" loading="lazy" decoding="async" alt="${esc(p.alt)}">`
+    return `<figure><img src="${shotSrc(it.plate, loc)}" width="${IMG_W}" height="${IMG_H}" loading="lazy" decoding="async" alt="${esc(p.alt)}">`
       + `<figcaption>${esc(it.caption || p.caption)}</figcaption></figure>`;
   }).join('') + '</div>';
 }
@@ -820,7 +828,7 @@ function seriesNav(g, loc) {
     : `<a href="${loc ? `/${loc.code}` : ''}/translate/${x.slug}/">${esc(loc ? I18N[loc.code].guides[x.slug].countryLabel || x.country : x.country)}</a>`).join('') + '</nav>';
 }
 function renderBody(g, src, ctx) {
-  const { inline, ui, plates } = ctx;
+  const { inline, ui, plates, loc } = ctx;
   const sections = src.sections || [];
   const imgsAfter = {};
   for (const im of src.images || []) (imgsAfter[im.after] = imgsAfter[im.after] || []).push(im);
@@ -856,7 +864,7 @@ function renderBody(g, src, ctx) {
       + `<span>${esc(ctx.url.replace('https://', ''))}</span></p><ul class="checklist">`
       + sec.checklist.map((c, n) => `<li><label for="c${n + 1}"><input type="checkbox" id="c${n + 1}"><span>${inline(c)}</span></label></li>`).join('')
       + `</ul><p class="noprint"><button type="button" class="printbtn">${esc(ui.printList)}</button></p></div>`;
-    if (imgsAfter[i]) out += renderShots(imgsAfter[i], plates);
+    if (imgsAfter[i]) out += renderShots(imgsAfter[i], plates, loc);
     if (i === mid) out += midHtml;
   });
   if (!sections.length) out += midHtml;
@@ -931,7 +939,7 @@ function guidePage(g, loc) {
       "dateModified": src.updated,
       "author": { "@type": "Organization", "name": "ZET Studios", "url": "https://zetstudios.ca/" },
       "publisher": { "@type": "Organization", "name": "ZET Studios", "url": "https://zetstudios.ca/" },
-      "image": (src.images || []).map(im => `${SITE}/media/app/${im.plate.replace(/_/g, '-')}.webp`).concat([SITE + '/og-image.png']),
+      "image": (src.images || []).map(im => SITE + shotSrc(im.plate, loc)).concat([SITE + '/og-image.png']),
       "mainEntityOfPage": url },
     { "@type": "WebPage", "@id": url, "url": url, "name": src.title, "dateModified": src.updated,
       "isPartOf": { "@id": SITE + "/#site" }, "about": { "@id": SITE + "/#app" },

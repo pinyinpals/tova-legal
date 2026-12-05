@@ -28,15 +28,15 @@
  },
  "plates": {
   "read_signs": {
-   "alt": "Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione inglese “Welcome — please come in” nel pannello sottostante",
+   "alt": "Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione italiana «Benvenuti — entrate pure» nel pannello sotto",
    "caption": "Una scansione dal vivo: la lettura sopra ogni carattere, la traduzione sotto."
   },
   "menu_scan": {
-   "alt": "Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in inglese sotto",
+   "alt": "Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in italiano sotto",
    "caption": "Una sola foto legge tutto il menu: pollo Kung Pao, xiaolongbao, mapo tofu."
   },
   "china_offline": {
-   "alt": "Tova che traduce “Can I have a glass of water?” in 请给我一杯水 con il pinyin, con la dicitura “Translated on-device · no network used”, sotto un banner che dice che Tova funziona offline in Cina senza VPN",
+   "alt": "Tova traduce «Posso avere un bicchiere d’acqua?» in 请给我一杯水 con il pinyin, con la scritta «Tradotto sul dispositivo · senza rete», sotto un avviso che Tova funziona offline in Cina senza VPN",
    "caption": "Senza connessione: la traduzione avviene sul telefono, e il pinyin c'è ancora."
   },
   "packs": {
@@ -68,8 +68,8 @@
    "caption": "Fai la domanda, poi guarda le risposte che probabilmente ti daranno."
   },
   "speak": {
-   "alt": "La schermata Speak di Tova con la domanda pronunciata 洗手间在哪里?, il pinyin xǐ shǒu jiān zài nǎ lǐ, l'inglese “Where is the bathroom?” e un pulsante Listen",
-   "caption": "Dillo nella tua lingua, mostralo in cinese e leggi il pinyin per dirlo tu."
+   "alt": "La schermata Parla di Tova con la domanda sentita 洗手间在哪里?, il pinyin xǐ shǒu jiān zài nǎ lǐ, la traduzione «Dov’è il bagno?» e un pulsante Ascolta",
+   "caption": "Quello che ti dicono in cinese appare in italiano, con il pinyin per ripeterlo tu."
   },
   "boardroom": {
    "alt": "La modalità Boardroom a tre voci di Tova con interlocutori in inglese, cinese e giapponese: 我们同意，但需要折扣 con il pinyin e l'inglese “Agreed — but we need a discount”",
@@ -79,8 +79,8 @@
    "alt": "La scheda Saved di Tova con quattro frasi (你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in romaji e 안녕하세요 in romanizzazione), ognuna con un pulsante di ascolto",
    "caption": "Le frasi salvate mantengono la lettura, così puoi ripeterle più tardi."
   },
-"keyboard": {"alt": "La tastiera Tova aperta in una chat: un messaggio in inglese tradotto in cinese, con il pinyin, una riga “Means:” e un pulsante Replace", "caption": "La tastiera Tova in una chat: il cinese, il suo pinyin e una riga che dice cosa significa."},
-"screen_ios": {"alt": "Un'app cinese di consegna di cibo su un iPhone, con in alto la finestra di Tova che mostra in inglese i nomi dei negozi e le classifiche che ha sotto", "caption": "Traduci schermo su iPhone: la finestra di Tova mostra in inglese l'app che ha sotto."}
+"keyboard": {"alt": "La tastiera Tova aperta in una chat: un messaggio in italiano tradotto in cinese, con il pinyin, una riga «Significa:» e il pulsante Sostituisci", "caption": "La tastiera Tova in una chat: il cinese, il suo pinyin e una riga che dice cosa significa."},
+"screen_ios": {"alt": "Un’app cinese di consegna di cibo su un iPhone, con in alto la finestra di Tova che mostra in italiano i nomi dei negozi e le classifiche che ha sotto", "caption": "Traduci schermo su iPhone: la finestra di Tova mostra in italiano l’app che ha sotto."}
 },
  "guides": {
   "chinese-menu": {
