@@ -3322,6 +3322,10 @@
       {
         "q": "Does it work offline?",
         "a": "The camera recognition and per-character pinyin run on your phone, so it keeps working with no connection — including inside China without a VPN."
+      },
+      {
+        "q": "Is there a Chinese reader camera app?",
+        "a": "Yes. Tova Translate's camera works as a Chinese reader: point it at a sign, menu or page and it reads the characters, shows Hanyu Pinyin for each one and the English meaning, and you can tap to hear it in Mandarin. It is a free download on iPhone and Android."
       }
     ],
     "updated": "2026-09-26",

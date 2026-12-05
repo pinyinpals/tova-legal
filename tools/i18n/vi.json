@@ -147,6 +147,10 @@
           "a": "Với phần pinyin thì không. Từ điển chỉ tải về trình duyệt một lần, còn việc chuyển đổi diễn ra ngay trên máy bạn, nên đoạn tiếng Trung bạn dán vào không được gửi tới máy chủ. Ngoại lệ duy nhất là nút Dịch: nếu bạn bấm, đoạn văn bản đó sẽ được gửi tới máy chủ của Tova để dịch và bản dịch hiện ra bên dưới. Nếu bạn không bao giờ bấm, không có gì rời khỏi trình duyệt của bạn."
         },
         {
+          "q": "Có dịch nghĩa sang tiếng Việt được không?",
+          "a": "Có. Dán đoạn chữ Hán, xem pinyin hiện trên từng chữ, rồi bấm Dịch để xem nghĩa tiếng Việt bên dưới. Đoạn văn chỉ được gửi tới máy chủ của Tova khi bạn bấm nút này; phần pinyin vẫn chạy trên trình duyệt. Công cụ cần chữ Hán: đoạn chỉ có pinyin mà không có chữ Hán thì không dịch được ở đây."
+        },
+        {
           "q": "Tôi có nghe được cách phát âm không?",
           "a": "Có, nếu máy bạn có giọng đọc tiếng Phổ thông. Bấm Nghe để nghe đọc đoạn văn, hoặc Nghe chậm để nghe với tốc độ chậm hơn. Công cụ dùng giọng đọc có sẵn trên máy bạn nên văn bản không được gửi đi đâu cả. Nếu không thấy các nút này, máy bạn chưa có giọng đọc tiếng Phổ thông; bạn có thể thêm trong phần cài đặt giọng nói hoặc trợ năng. Giọng đọc tự đọc chữ Hán, nên với chữ có nhiều cách đọc, nó có thể đọc khác với pinyin đang hiển thị. Nếu hai bên khác nhau, hãy theo pinyin."
         },
