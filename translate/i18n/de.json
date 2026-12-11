@@ -2648,7 +2648,7 @@
           [
             "Kosten und Werbung",
             "Kostenlos, ohne Werbung",
-            "Kostenlos mit Werbung; Pro 8,99 $/Monat, 54,99 $/Jahr oder ein Travel Pass für 7 Tage zu 5,99 $"
+            "Kostenlos mit Werbung; Pro 7,99 $/Monat, 49,99 $/Jahr oder ein Travel Pass für 7 Tage zu 4,99 $"
           ]
         ]
       }
@@ -2826,7 +2826,7 @@
           [
             "Kosten",
             "Basis-App kostenlos; Erweiterungen als Einmalkauf",
-            "Kostenlos; Pro 8,99 $/Monat oder 54,99 $/Jahr, oder ein Travel Pass für 7 Tage zu 5,99 $"
+            "Kostenlos; Pro 7,99 $/Monat oder 49,99 $/Jahr, oder ein Travel Pass für 7 Tage zu 4,99 $"
           ]
         ]
       }
@@ -2885,7 +2885,7 @@
     },
     {
       "q": "Ist Tova kostenlos?",
-      "a": "Ja, mit Werbung. Kamera-Scan, Lesungen pro Zeichen, Übersetzung in 118 Sprachen und Sprachübersetzung in beide Richtungen sind kostenlos, ebenso fünf Übersetzungen mit der Tova-Tastatur und fünf Minuten Bildschirmübersetzung pro Tag. Pro entfernt die Werbung und die Tageslimits und bringt Funktionen wie Boardroom für Dreiergespräche und „Häufige Antworten“, für 8,99 $ im Monat, 54,99 $ im Jahr oder einen einmaligen Travel Pass für sieben Tage zu 5,99 $ (US-Preise)."
+      "a": "Ja, mit Werbung. Kamera-Scan, Lesungen pro Zeichen, Übersetzung in 118 Sprachen und Sprachübersetzung in beide Richtungen sind kostenlos, ebenso fünf Übersetzungen mit der Tova-Tastatur und fünf Minuten Bildschirmübersetzung pro Tag. Pro entfernt die Werbung und die Tageslimits und bringt Funktionen wie Boardroom für Dreiergespräche und „Häufige Antworten“, für 7,99 $ im Monat, 49,99 $ im Jahr oder einen einmaligen Travel Pass für sieben Tage zu 4,99 $ (US-Preise)."
     }
   ],
   "toolCta": {

@@ -23,8 +23,8 @@
 
 ## Plans (US prices; the stores show local prices)
 - Free, with ads: all 118 languages, camera scanning with readings, two-way voice, offline translation and phrase packs, five saved phrases, five Tova Keyboard translations a day, five minutes of screen translate a day.
-- Pro, $8.99 a month or $54.99 a year: no ads; unlimited saved phrases, keyboard translations and screen translate; Common Replies; Explain this menu; Boardroom three-way conversations; document and PDF reading; DeepL, OpenAI and Baidu engines; Apple Watch app.
-- 7-Day Travel Pass, $5.99 paid once: everything in Pro for one week; it ends by itself.
+- Pro, $7.99 a month or $49.99 a year: no ads; unlimited saved phrases, keyboard translations and screen translate; Common Replies; Explain this menu; Boardroom three-way conversations; document and PDF reading; DeepL, OpenAI and Baidu engines; Apple Watch app.
+- 7-Day Travel Pass, $4.99 paid once: everything in Pro for one week; it ends by itself.
 
 ## Free browser tools
 - [Pinyin converter](https://tovatranslate.app/tools/pinyin-converter/): Paste Chinese, get Hanyu Pinyin above each character. Handles polyphones at word level (银行 = yin hang, not yin xing) and works with simplified and traditional. Runs in the browser; text is sent to Tova's server only if you press Translate.

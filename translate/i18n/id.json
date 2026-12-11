@@ -1803,7 +1803,7 @@
           [
             "Biaya dan iklan",
             "Gratis, tanpa iklan",
-            "Gratis dengan iklan; Pro $8.99/bulan, $54.99/tahun atau Travel Pass 7 hari $5.99"
+            "Gratis dengan iklan; Pro $7.99/bulan, $49.99/tahun atau Travel Pass 7 hari $4.99"
           ]
         ]
       }
@@ -1981,7 +1981,7 @@
           [
             "Biaya",
             "Aplikasi dasar gratis; tambahan sekali beli",
-            "Gratis; Pro $8.99/bulan atau $54.99/tahun, atau Travel Pass 7 hari $5.99"
+            "Gratis; Pro $7.99/bulan atau $49.99/tahun, atau Travel Pass 7 hari $4.99"
           ]
         ]
       }
@@ -2040,7 +2040,7 @@
     },
     {
       "q": "Apakah Tova gratis?",
-      "a": "Ya, dengan iklan. Pemindaian kamera, cara baca per karakter, terjemahan ke 118 bahasa dan suara dua arah gratis, begitu juga lima terjemahan Tova Keyboard dan lima menit terjemahan layar per hari. Pro menghapus iklan dan batas harian serta menambahkan fitur seperti percakapan tiga arah Boardroom dan Balasan Umum, seharga $8.99 per bulan, $54.99 per tahun, atau Travel Pass tujuh hari sekali bayar $5.99 (harga AS)."
+      "a": "Ya, dengan iklan. Pemindaian kamera, cara baca per karakter, terjemahan ke 118 bahasa dan suara dua arah gratis, begitu juga lima terjemahan Tova Keyboard dan lima menit terjemahan layar per hari. Pro menghapus iklan dan batas harian serta menambahkan fitur seperti percakapan tiga arah Boardroom dan Balasan Umum, seharga $7.99 per bulan, $49.99 per tahun, atau Travel Pass tujuh hari sekali bayar $4.99 (harga AS)."
     }
   ],
   "toolCta": {
