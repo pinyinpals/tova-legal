@@ -2648,7 +2648,7 @@
           [
             "Prix et publicité",
             "Gratuit, sans publicité",
-            "Gratuite avec publicité ; Pro à 8,99 $/mois, 54,99 $/an, ou Travel Pass 7 jours à 5,99 $"
+            "Gratuite avec publicité ; Pro à 7,99 $/mois, 49,99 $/an, ou Travel Pass 7 jours à 4,99 $"
           ]
         ]
       }
@@ -2826,7 +2826,7 @@
           [
             "Prix",
             "Appli de base gratuite ; modules à achat unique",
-            "Gratuite ; Pro à 8,99 $/mois ou 54,99 $/an, ou Travel Pass 7 jours à 5,99 $"
+            "Gratuite ; Pro à 7,99 $/mois ou 49,99 $/an, ou Travel Pass 7 jours à 4,99 $"
           ]
         ]
       }
@@ -2885,7 +2885,7 @@
     },
     {
       "q": "Tova est-elle gratuite ?",
-      "a": "Oui, avec publicité. Le scan par l'appareil photo, les lectures caractère par caractère, la traduction vers 118 langues et la voix dans les deux sens sont gratuits, tout comme cinq traductions par jour avec le clavier Tova et cinq minutes par jour de « Traduire l'écran ». Pro supprime la publicité et les limites quotidiennes et ajoute des fonctions comme la conversation à trois du mode Boardroom et les « Réponses courantes », pour 8,99 $ par mois, 54,99 $ par an, ou un Travel Pass de sept jours à 5,99 $ en paiement unique (prix américains)."
+      "a": "Oui, avec publicité. Le scan par l'appareil photo, les lectures caractère par caractère, la traduction vers 118 langues et la voix dans les deux sens sont gratuits, tout comme cinq traductions par jour avec le clavier Tova et cinq minutes par jour de « Traduire l'écran ». Pro supprime la publicité et les limites quotidiennes et ajoute des fonctions comme la conversation à trois du mode Boardroom et les « Réponses courantes », pour 7,99 $ par mois, 49,99 $ par an, ou un Travel Pass de sept jours à 4,99 $ en paiement unique (prix américains)."
     }
   ],
   "toolCta": {

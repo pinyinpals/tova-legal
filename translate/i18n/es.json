@@ -2648,7 +2648,7 @@
           [
             "Precio y anuncios",
             "Gratis, sin anuncios",
-            "Gratis con anuncios; Pro a $8.99 al mes, $54.99 al año o un Travel Pass de 7 días por $5.99"
+            "Gratis con anuncios; Pro a $7.99 al mes, $49.99 al año o un Travel Pass de 7 días por $4.99"
           ]
         ]
       }
@@ -2826,7 +2826,7 @@
           [
             "Precio",
             "App básica gratis; complementos de pago único",
-            "Gratis; Pro a $8.99 al mes o $54.99 al año, o un Travel Pass de 7 días por $5.99"
+            "Gratis; Pro a $7.99 al mes o $49.99 al año, o un Travel Pass de 7 días por $4.99"
           ]
         ]
       }
@@ -2885,7 +2885,7 @@
     },
     {
       "q": "¿Tova es gratis?",
-      "a": "Sí, con anuncios. El escaneo con la cámara, la lectura de cada carácter, la traducción a 118 idiomas y la voz en los dos sentidos son gratis, igual que cinco traducciones al día con el teclado Tova y cinco minutos al día de «Traducir pantalla». Pro quita los anuncios y los límites diarios y añade funciones como Boardroom (voz entre tres) y «Respuestas comunes», por $8.99 al mes, $54.99 al año o un Travel Pass único de siete días por $5.99 (precios de EE. UU.)."
+      "a": "Sí, con anuncios. El escaneo con la cámara, la lectura de cada carácter, la traducción a 118 idiomas y la voz en los dos sentidos son gratis, igual que cinco traducciones al día con el teclado Tova y cinco minutos al día de «Traducir pantalla». Pro quita los anuncios y los límites diarios y añade funciones como Boardroom (voz entre tres) y «Respuestas comunes», por $7.99 al mes, $49.99 al año o un Travel Pass único de siete días por $4.99 (precios de EE. UU.)."
     }
   ],
   "toolCta": {
