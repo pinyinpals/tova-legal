@@ -30,6 +30,18 @@
     <image:image><image:loc>https://tovatranslate.app/media/app/boardroom.webp</image:loc><image:caption>Tova's three-way Boardroom mode with English, Chinese and Japanese speakers: 我们同意，但需要折扣 with pinyin and the English “Agreed — but we need a discount”</image:caption></image:image>
   </url>
   <url>
+    <loc>https://tovatranslate.app/browser-extension/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/browser-word-card.webp</image:loc><image:caption>A Chinese web page with a Tova word card for 躺平 showing tǎng píng in tone colours and its meanings</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/browser-word.webp</image:loc><image:caption>A Chinese article with a Tova word card for 躺平, showing tǎng píng and two meanings</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/browser-translate.webp</image:loc><image:caption>A highlighted Chinese paragraph translated by Tova, with pinyin above each character</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/browser-readings.webp</image:loc><image:caption>A Chinese web page with pinyin shown above the words</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/browser-reply.webp</image:loc><image:caption>Tova's reply card turning an English message into Chinese with pinyin and a Means line</image:caption></image:image>
+  </url>
+  <url>
     <loc>https://tovatranslate.app/de/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -979,7 +991,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/th/tools/pinyin-converter/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/tools/pinyin-converter/"/>
@@ -1105,7 +1117,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/vi/tools/pinyin-converter/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/tools/pinyin-converter/"/>
@@ -1231,7 +1243,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/zh-tw/tools/pinyin-converter/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/tools/pinyin-converter/"/>
@@ -1252,7 +1264,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/de/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1268,15 +1280,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der englischen Übersetzung „Welcome — please come in“ (Willkommen, treten Sie ein) im Feld darunter</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem Gerichtnamen darunter</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>Die Tova-Tastatur in einem Chat geöffnet: eine englische Nachricht ins Chinesische übersetzt, mit Pinyin, einer Zeile „Bedeutet:“ und einer Schaltfläche „Ersetzen“</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Eine chinesische Essenslieferungs-App auf einem iPhone, oben das Tova-Fenster, das die Namen und Platzierungen der Geschäfte darunter auf Englisch zeigt</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova übersetzt „Can I have a glass of water?“ (Kann ich ein Glas Wasser haben?) in 请给我一杯水 mit Pinyin, gekennzeichnet als auf dem Gerät übersetzt, ohne Netzwerk, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/read-signs.webp</image:loc><image:caption>Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der deutschen Übersetzung „Willkommen — treten Sie ein“ im Feld darunter</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/menu-scan.webp</image:loc><image:caption>Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem deutschen Gerichtnamen darunter</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/keyboard.webp</image:loc><image:caption>Die Tova-Tastatur in einem Chat: eine deutsche Nachricht ins Chinesische übersetzt, mit Pinyin, einer Zeile „Bedeutet:“ und einer Schaltfläche „Ersetzen“</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/screen-ios.webp</image:loc><image:caption>Eine chinesische Restaurant-App auf einem iPhone, oben das Tova-Fenster, das die Texte der App darunter auf Deutsch zeigt</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/china-offline.webp</image:loc><image:caption>Tova übersetzt „Könnte ich ein Glas Wasser haben?“ in 请给我一杯水 mit Pinyin, gekennzeichnet als „Auf dem Gerät übersetzt · ohne Netz“, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/de/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1290,13 +1302,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova übersetzt „Can I have a glass of water?“ (Kann ich ein Glas Wasser haben?) in 请给我一杯水 mit Pinyin, gekennzeichnet als auf dem Gerät übersetzt, ohne Netzwerk, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tovas Bildschirm mit den Offline-Paketen: Chinesisch (vereinfacht), Kantonesisch und Japanisch heruntergeladen, Koreanisch und Thai bereit zum Laden, dazu eine Schaltfläche zum Herunterladen aller Pakete</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der englischen Übersetzung „Welcome — please come in“ (Willkommen, treten Sie ein) im Feld darunter</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/china-offline.webp</image:loc><image:caption>Tova übersetzt „Könnte ich ein Glas Wasser haben?“ in 请给我一杯水 mit Pinyin, gekennzeichnet als „Auf dem Gerät übersetzt · ohne Netz“, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/packs.webp</image:loc><image:caption>Tovas Bildschirm mit den Offline-Paketen: Chinesisch (vereinfacht), Kantonesisch und Japanisch heruntergeladen, Koreanisch und Thai bereit zum Laden, dazu eine Schaltfläche zum Herunterladen aller Pakete</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/read-signs.webp</image:loc><image:caption>Tova-Kamerabildschirm auf ein rotes Schild 欢迎光临 gerichtet, mit dem Pinyin huān yíng guāng lín über jedem Zeichen und der deutschen Übersetzung „Willkommen — treten Sie ein“ im Feld darunter</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/de/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1310,13 +1322,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem Gerichtnamen darunter</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova übersetzt „Can I have a glass of water?“ (Kann ich ein Glas Wasser haben?) in 请给我一杯水 mit Pinyin, gekennzeichnet als auf dem Gerät übersetzt, ohne Netzwerk, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>Tovas Tab „Gespeichert“ mit vier Sätzen – 你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in Romaji und 안녕하세요 in Umschrift –, jeweils mit einer Anhören-Schaltfläche</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/menu-scan.webp</image:loc><image:caption>Tova-Kamerabildschirm liest eine chinesische Speisekarte – 宫保鸡丁, 小笼包 und 麻婆豆腐 – jeweils mit Pinyin über den Zeichen und dem deutschen Gerichtnamen darunter</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/china-offline.webp</image:loc><image:caption>Tova übersetzt „Könnte ich ein Glas Wasser haben?“ in 请给我一杯水 mit Pinyin, gekennzeichnet als „Auf dem Gerät übersetzt · ohne Netz“, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/saved.webp</image:loc><image:caption>Tovas Tab „Gespeichert“ mit vier Sätzen – 你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in Romaji und 안녕하세요 in Umschrift –, jeweils mit einer Anhören-Schaltfläche</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/de/translate/offline-translator-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1330,13 +1342,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tovas Bildschirm mit den Offline-Paketen: Chinesisch (vereinfacht), Kantonesisch und Japanisch heruntergeladen, Koreanisch und Thai bereit zum Laden, dazu eine Schaltfläche zum Herunterladen aller Pakete</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>Tovas Liste der Zielsprachen, durchsuchbar über 118 Sprachen, mit vereinfachtem und traditionellem Chinesisch, Kantonesisch, Japanisch, Koreanisch, Thai, Vietnamesisch und Arabisch</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova übersetzt „Can I have a glass of water?“ (Kann ich ein Glas Wasser haben?) in 请给我一杯水 mit Pinyin, gekennzeichnet als auf dem Gerät übersetzt, ohne Netzwerk, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/packs.webp</image:loc><image:caption>Tovas Bildschirm mit den Offline-Paketen: Chinesisch (vereinfacht), Kantonesisch und Japanisch heruntergeladen, Koreanisch und Thai bereit zum Laden, dazu eine Schaltfläche zum Herunterladen aller Pakete</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/languages.webp</image:loc><image:caption>Tovas Liste der Zielsprachen, durchsuchbar über 118 Sprachen, mit vereinfachtem und traditionellem Chinesisch, Kantonesisch, Japanisch, Koreanisch, Thai, Vietnamesisch und Arabisch</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/de/china-offline.webp</image:loc><image:caption>Tova übersetzt „Könnte ich ein Glas Wasser haben?“ in 请给我一杯水 mit Pinyin, gekennzeichnet als „Auf dem Gerät übersetzt · ohne Netz“, unter einem Hinweis, dass Tova in China offline und ohne VPN funktioniert</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/es/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1352,15 +1364,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Pantalla de cámara de Tova apuntando a un cartel rojo con 欢迎光临, con el pinyin huān yíng guāng lín encima de cada carácter y la traducción al inglés “Welcome — please come in” en el panel inferior</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Pantalla de cámara de Tova leyendo un menú chino (宫保鸡丁, 小笼包 y 麻婆豆腐), cada plato con el pinyin encima de los caracteres y el nombre en inglés debajo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>El teclado Tova abierto en un chat: un mensaje en inglés traducido al chino, con pinyin, una línea «Means:» y un botón Replace</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Una app china de comida a domicilio en un iPhone con la ventana de Tova arriba, que muestra en inglés los nombres de las tiendas y las clasificaciones que hay debajo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduciendo “Can I have a glass of water?” a 请给我一杯水 con pinyin, con la etiqueta “Translated on-device · no network used”, bajo un aviso que dice que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/read-signs.webp</image:loc><image:caption>Pantalla de cámara de Tova apuntando a un cartel rojo con 欢迎光临, con el pinyin huān yíng guāng lín encima de cada carácter y la traducción al español «Bienvenido — pase» en el panel de abajo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/menu-scan.webp</image:loc><image:caption>Pantalla de cámara de Tova leyendo un menú chino (宫保鸡丁, 小笼包 y 麻婆豆腐), cada plato con el pinyin encima de los caracteres y su nombre en español debajo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/keyboard.webp</image:loc><image:caption>El teclado Tova abierto en un chat: un mensaje en español traducido al chino, con pinyin, una línea «Significa:» y el botón Reemplazar</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/screen-ios.webp</image:loc><image:caption>Una app china de comida a domicilio en un iPhone con la ventana de Tova arriba, que muestra en español los nombres de las tiendas y las clasificaciones</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/es/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1374,13 +1386,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduciendo “Can I have a glass of water?” a 请给我一杯水 con pinyin, con la etiqueta “Translated on-device · no network used”, bajo un aviso que dice que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Pantalla Offline packs de Tova, con chino (simplificado), cantonés y japonés descargados, coreano y tailandés listos para descargar y un botón Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Pantalla de cámara de Tova apuntando a un cartel rojo con 欢迎光临, con el pinyin huān yíng guāng lín encima de cada carácter y la traducción al inglés “Welcome — please come in” en el panel inferior</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/packs.webp</image:loc><image:caption>Pantalla Offline packs de Tova, con chino (simplificado), cantonés y japonés descargados, coreano y tailandés listos para descargar y un botón Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/read-signs.webp</image:loc><image:caption>Pantalla de cámara de Tova apuntando a un cartel rojo con 欢迎光临, con el pinyin huān yíng guāng lín encima de cada carácter y la traducción al español «Bienvenido — pase» en el panel de abajo</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/es/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1394,13 +1406,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Pantalla de cámara de Tova leyendo un menú chino (宫保鸡丁, 小笼包 y 麻婆豆腐), cada plato con el pinyin encima de los caracteres y el nombre en inglés debajo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduciendo “Can I have a glass of water?” a 请给我一杯水 con pinyin, con la etiqueta “Translated on-device · no network used”, bajo un aviso que dice que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>Pestaña Saved de Tova con cuatro frases (你好 en Hanyu Pinyin, 你好 en Jyutping, こんにちは en romaji y 안녕하세요 en romanización), cada una con un botón para escucharla</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/menu-scan.webp</image:loc><image:caption>Pantalla de cámara de Tova leyendo un menú chino (宫保鸡丁, 小笼包 y 麻婆豆腐), cada plato con el pinyin encima de los caracteres y su nombre en español debajo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/saved.webp</image:loc><image:caption>Pestaña Saved de Tova con cuatro frases (你好 en Hanyu Pinyin, 你好 en Jyutping, こんにちは en romaji y 안녕하세요 en romanización), cada una con un botón para escucharla</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/es/translate/offline-translator-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1414,13 +1426,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Pantalla Offline packs de Tova, con chino (simplificado), cantonés y japonés descargados, coreano y tailandés listos para descargar y un botón Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>Lista Translate into de Tova, con búsqueda entre 118 idiomas, que muestra chino simplificado y tradicional, cantonés, japonés, coreano, tailandés, vietnamita y árabe</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduciendo “Can I have a glass of water?” a 请给我一杯水 con pinyin, con la etiqueta “Translated on-device · no network used”, bajo un aviso que dice que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/packs.webp</image:loc><image:caption>Pantalla Offline packs de Tova, con chino (simplificado), cantonés y japonés descargados, coreano y tailandés listos para descargar y un botón Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/languages.webp</image:loc><image:caption>Lista Translate into de Tova, con búsqueda entre 118 idiomas, que muestra chino simplificado y tradicional, cantonés, japonés, coreano, tailandés, vietnamita y árabe</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/fr/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1436,15 +1448,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction anglaise « Welcome — please come in » (Bienvenue, entrez) dans le panneau en dessous</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Écran appareil photo de Tova lisant un menu chinois — 宫保鸡丁, 小笼包 et 麻婆豆腐 — avec le pinyin au-dessus des caractères et le nom du plat en dessous</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>Le clavier Tova ouvert dans une conversation : un message en anglais traduit en chinois, avec le pinyin, une ligne « Means: » (signifie) et un bouton Replace (remplacer)</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Une application chinoise de livraison de repas sur un iPhone, avec en haut la fenêtre Tova qui affiche en anglais les noms des boutiques et les classements situés en dessous</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduisant « Can I have a glass of water? » (Je peux avoir un verre d'eau ?) en 请给我一杯水 avec le pinyin, avec la mention traduit sur l'appareil, sans réseau, sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/read-signs.webp</image:loc><image:caption>Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction française « Bienvenue — entrez » dans le panneau du bas</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/menu-scan.webp</image:loc><image:caption>Écran appareil photo de Tova lisant un menu chinois (宫保鸡丁, 小笼包 et 麻婆豆腐), chaque plat avec le pinyin au-dessus des caractères et son nom en français en dessous</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/keyboard.webp</image:loc><image:caption>Le clavier Tova ouvert dans une conversation : un message en français traduit en chinois, avec le pinyin, une ligne « Signifie : » et le bouton Remplacer</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/screen-ios.webp</image:loc><image:caption>Une application chinoise de livraison de repas sur un iPhone, avec en haut la fenêtre Tova qui affiche en français les noms des boutiques et les classements situés en dessous</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/china-offline.webp</image:loc><image:caption>Tova traduit « Puis-je avoir un verre d’eau ? » en 请给我一杯水 avec le pinyin, avec la mention « Traduit sur l’appareil · sans réseau », sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/fr/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1458,13 +1470,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduisant « Can I have a glass of water? » (Je peux avoir un verre d'eau ?) en 请给我一杯水 avec le pinyin, avec la mention traduit sur l'appareil, sans réseau, sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>L'écran des packs hors ligne de Tova, avec le chinois (simplifié), le cantonais et le japonais téléchargés, le coréen et le thaï prêts à télécharger, et un bouton pour tout télécharger</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction anglaise « Welcome — please come in » (Bienvenue, entrez) dans le panneau en dessous</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/china-offline.webp</image:loc><image:caption>Tova traduit « Puis-je avoir un verre d’eau ? » en 请给我一杯水 avec le pinyin, avec la mention « Traduit sur l’appareil · sans réseau », sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/packs.webp</image:loc><image:caption>L'écran des packs hors ligne de Tova, avec le chinois (simplifié), le cantonais et le japonais téléchargés, le coréen et le thaï prêts à télécharger, et un bouton pour tout télécharger</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/read-signs.webp</image:loc><image:caption>Écran appareil photo de Tova pointé sur une enseigne rouge 欢迎光临, avec le pinyin huān yíng guāng lín au-dessus de chaque caractère et la traduction française « Bienvenue — entrez » dans le panneau du bas</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/fr/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1478,13 +1490,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Écran appareil photo de Tova lisant un menu chinois — 宫保鸡丁, 小笼包 et 麻婆豆腐 — avec le pinyin au-dessus des caractères et le nom du plat en dessous</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduisant « Can I have a glass of water? » (Je peux avoir un verre d'eau ?) en 请给我一杯水 avec le pinyin, avec la mention traduit sur l'appareil, sans réseau, sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>L'onglet Enregistré de Tova avec quatre phrases — 你好 en pinyin, 你好 en jyutping, こんにちは en romaji et 안녕하세요 en romanisation — chacune avec un bouton d'écoute</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/menu-scan.webp</image:loc><image:caption>Écran appareil photo de Tova lisant un menu chinois (宫保鸡丁, 小笼包 et 麻婆豆腐), chaque plat avec le pinyin au-dessus des caractères et son nom en français en dessous</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/china-offline.webp</image:loc><image:caption>Tova traduit « Puis-je avoir un verre d’eau ? » en 请给我一杯水 avec le pinyin, avec la mention « Traduit sur l’appareil · sans réseau », sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/saved.webp</image:loc><image:caption>L'onglet Enregistré de Tova avec quatre phrases — 你好 en pinyin, 你好 en jyutping, こんにちは en romaji et 안녕하세요 en romanisation — chacune avec un bouton d'écoute</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/fr/translate/offline-translator-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1498,13 +1510,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>L'écran des packs hors ligne de Tova, avec le chinois (simplifié), le cantonais et le japonais téléchargés, le coréen et le thaï prêts à télécharger, et un bouton pour tout télécharger</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>La liste des langues cibles de Tova, avec recherche parmi 118 langues : chinois simplifié et traditionnel, cantonais, japonais, coréen, thaï, vietnamien et arabe</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduisant « Can I have a glass of water? » (Je peux avoir un verre d'eau ?) en 请给我一杯水 avec le pinyin, avec la mention traduit sur l'appareil, sans réseau, sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/packs.webp</image:loc><image:caption>L'écran des packs hors ligne de Tova, avec le chinois (simplifié), le cantonais et le japonais téléchargés, le coréen et le thaï prêts à télécharger, et un bouton pour tout télécharger</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/languages.webp</image:loc><image:caption>La liste des langues cibles de Tova, avec recherche parmi 118 langues : chinois simplifié et traditionnel, cantonais, japonais, coréen, thaï, vietnamien et arabe</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/fr/china-offline.webp</image:loc><image:caption>Tova traduit « Puis-je avoir un verre d’eau ? » en 请给我一杯水 avec le pinyin, avec la mention « Traduit sur l’appareil · sans réseau », sous un bandeau indiquant que Tova fonctionne hors ligne en Chine, sans VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/id/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1520,15 +1532,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Layar kamera Tova diarahkan ke papan merah bertuliskan 欢迎光临, dengan pinyin huān yíng guāng lín di atas setiap karakter dan terjemahan bahasa Inggris “Welcome — please come in” di panel bawah</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Layar kamera Tova membaca menu berbahasa Mandarin (宫保鸡丁, 小笼包 dan 麻婆豆腐), setiap hidangan dengan pinyin di atas karakter dan nama bahasa Inggris di bawahnya</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>Tova Keyboard terbuka di sebuah chat: pesan bahasa Inggris diterjemahkan ke bahasa Mandarin, dengan pinyin, baris “Means:” dan tombol Replace</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Aplikasi pesan-antar makanan berbahasa Mandarin di iPhone, dengan jendela Tova di bagian atas yang menampilkan nama toko dan peringkat di bawahnya dalam bahasa Inggris</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova menerjemahkan “Can I have a glass of water?” menjadi 请给我一杯水 dengan pinyin, berlabel “Translated on-device · no network used”, di bawah spanduk bahwa Tova bisa offline di China tanpa VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/id/read-signs.webp</image:loc><image:caption>Layar kamera Tova diarahkan ke papan merah bertuliskan 欢迎光临, dengan pinyin huān yíng guāng lín di atas setiap karakter dan terjemahan bahasa Indonesia “Selamat datang — silakan masuk” di panel bawah</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/id/menu-scan.webp</image:loc><image:caption>Layar kamera Tova membaca menu berbahasa Mandarin (宫保鸡丁, 小笼包 dan 麻婆豆腐), setiap hidangan dengan pinyin di atas karakter dan namanya dalam bahasa Indonesia di bawahnya</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/id/keyboard.webp</image:loc><image:caption>Tova Keyboard terbuka di sebuah chat: pesan bahasa Indonesia diterjemahkan ke bahasa Mandarin, dengan pinyin, baris “Means:” dan tombol Replace</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/id/screen-ios.webp</image:loc><image:caption>Aplikasi pesan-antar makanan berbahasa Mandarin di iPhone, dengan jendela Tova di bagian atas yang menampilkan nama toko dan peringkat di bawahnya dalam bahasa Indonesia</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/id/china-offline.webp</image:loc><image:caption>Tova menerjemahkan “Boleh minta segelas air?” menjadi 请给我一杯水 dengan pinyin, berlabel “Translated on-device · no network used”, di bawah spanduk bahwa Tova bisa offline di China tanpa VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/it/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1544,15 +1556,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione inglese “Welcome — please come in” nel pannello sottostante</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in inglese sotto</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>La tastiera Tova aperta in una chat: un messaggio in inglese tradotto in cinese, con il pinyin, una riga “Means:” e un pulsante Replace</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Un'app cinese di consegna di cibo su un iPhone, con in alto la finestra di Tova che mostra in inglese i nomi dei negozi e le classifiche che ha sotto</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova che traduce “Can I have a glass of water?” in 请给我一杯水 con il pinyin, con la dicitura “Translated on-device · no network used”, sotto un banner che dice che Tova funziona offline in Cina senza VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/read-signs.webp</image:loc><image:caption>Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione italiana «Benvenuti — entrate pure» nel pannello sotto</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/menu-scan.webp</image:loc><image:caption>Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in italiano sotto</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/keyboard.webp</image:loc><image:caption>La tastiera Tova aperta in una chat: un messaggio in italiano tradotto in cinese, con il pinyin, una riga «Significa:» e il pulsante Sostituisci</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/screen-ios.webp</image:loc><image:caption>Un’app cinese di consegna di cibo su un iPhone, con in alto la finestra di Tova che mostra in italiano i nomi dei negozi e le classifiche che ha sotto</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/china-offline.webp</image:loc><image:caption>Tova traduce «Posso avere un bicchiere d’acqua?» in 请给我一杯水 con il pinyin, con la scritta «Tradotto sul dispositivo · senza rete», sotto un avviso che Tova funziona offline in Cina senza VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/it/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1566,13 +1578,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova che traduce “Can I have a glass of water?” in 请给我一杯水 con il pinyin, con la dicitura “Translated on-device · no network used”, sotto un banner che dice che Tova funziona offline in Cina senza VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>La schermata Offline packs di Tova, con cinese (semplificato), cantonese e giapponese scaricati, coreano e thailandese pronti da scaricare e un pulsante Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione inglese “Welcome — please come in” nel pannello sottostante</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/china-offline.webp</image:loc><image:caption>Tova traduce «Posso avere un bicchiere d’acqua?» in 请给我一杯水 con il pinyin, con la scritta «Tradotto sul dispositivo · senza rete», sotto un avviso che Tova funziona offline in Cina senza VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/packs.webp</image:loc><image:caption>La schermata Offline packs di Tova, con cinese (semplificato), cantonese e giapponese scaricati, coreano e thailandese pronti da scaricare e un pulsante Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/read-signs.webp</image:loc><image:caption>Schermata della fotocamera di Tova puntata su un cartello rosso 欢迎光临, con il pinyin huān yíng guāng lín sopra ogni carattere e la traduzione italiana «Benvenuti — entrate pure» nel pannello sotto</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/it/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1586,13 +1598,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in inglese sotto</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova che traduce “Can I have a glass of water?” in 请给我一杯水 con il pinyin, con la dicitura “Translated on-device · no network used”, sotto un banner che dice che Tova funziona offline in Cina senza VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>La scheda Saved di Tova con quattro frasi (你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in romaji e 안녕하세요 in romanizzazione), ognuna con un pulsante di ascolto</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/menu-scan.webp</image:loc><image:caption>Schermata della fotocamera di Tova che legge un menu cinese (宫保鸡丁, 小笼包 e 麻婆豆腐), ogni piatto con il pinyin sopra i caratteri e il nome in italiano sotto</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/china-offline.webp</image:loc><image:caption>Tova traduce «Posso avere un bicchiere d’acqua?» in 请给我一杯水 con il pinyin, con la scritta «Tradotto sul dispositivo · senza rete», sotto un avviso che Tova funziona offline in Cina senza VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/saved.webp</image:loc><image:caption>La scheda Saved di Tova con quattro frasi (你好 in Hanyu Pinyin, 你好 in Jyutping, こんにちは in romaji e 안녕하세요 in romanizzazione), ognuna con un pulsante di ascolto</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/it/translate/offline-translator-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1606,13 +1618,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>La schermata Offline packs di Tova, con cinese (semplificato), cantonese e giapponese scaricati, coreano e thailandese pronti da scaricare e un pulsante Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>L'elenco Translate into di Tova, con ricerca tra 118 lingue, che mostra cinese semplificato e tradizionale, cantonese, giapponese, coreano, thailandese, vietnamita e arabo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova che traduce “Can I have a glass of water?” in 请给我一杯水 con il pinyin, con la dicitura “Translated on-device · no network used”, sotto un banner che dice che Tova funziona offline in Cina senza VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/packs.webp</image:loc><image:caption>La schermata Offline packs di Tova, con cinese (semplificato), cantonese e giapponese scaricati, coreano e thailandese pronti da scaricare e un pulsante Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/languages.webp</image:loc><image:caption>L'elenco Translate into di Tova, con ricerca tra 118 lingue, che mostra cinese semplificato e tradizionale, cantonese, giapponese, coreano, thailandese, vietnamita e arabo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/it/china-offline.webp</image:loc><image:caption>Tova traduce «Posso avere un bicchiere d’acqua?» in 请给我一杯水 con il pinyin, con la scritta «Tradotto sul dispositivo · senza rete», sotto un avviso che Tova funziona offline in Cina senza VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ja/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1628,15 +1640,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>赤い「欢迎光临」の看板に向けたTovaのカメラ画面。下のパネルに、各漢字の上にピンイン huān yíng guāng lín、その下に英訳 “Welcome — please come in” が表示されている</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>中国語のメニュー（宫保鸡丁、小笼包、麻婆豆腐）を読み取るTovaのカメラ画面。各料理名の漢字の上にピンイン、下に英語の料理名が表示されている</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>チャットで開いた Tova キーボード。英語のメッセージが中国語に訳され、ピンイン、「Means:」の行、Replace ボタンが表示されている</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>iPhone で開いた中国のフードデリバリーアプリ。上部に Tova のウィンドウがあり、その下の店名とランキングを英語で表示している</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?” を「请给我一杯水」とピンイン付きで訳したTovaの画面。「Translated on-device · no network used」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/read-signs.webp</image:loc><image:caption>赤い「欢迎光临」の看板に向けたTovaのカメラ画面。下のパネルに、各漢字の上にピンイン huān yíng guāng lín、その下に日本語訳「いらっしゃいませ」が表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/menu-scan.webp</image:loc><image:caption>中国語のメニュー（宫保鸡丁、小笼包、麻婆豆腐）を読み取るTovaのカメラ画面。各料理名の漢字の上にピンイン、下に日本語の料理名（宮保鶏丁、小籠包、麻婆豆腐）が表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/keyboard.webp</image:loc><image:caption>チャットで開いた Tova キーボード。日本語の「すみません、一番近い地下鉄の駅はどこですか？」が中国語に訳され、ピンイン、「意味：」の行、置き換えボタンが表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/screen-ios.webp</image:loc><image:caption>iPhone で開いた中国のフードデリバリーアプリ。上部に Tova のウィンドウがあり、その下の店名とランキングを日本語で表示している</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/china-offline.webp</image:loc><image:caption>「お水を一杯いただけますか？」を「请给我一杯水」とピンイン付きで訳したTovaの画面。「端末内で翻訳 · 通信なし」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ja/translate/china-no-vpn/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1650,13 +1662,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?” を「请给我一杯水」とピンイン付きで訳したTovaの画面。「Translated on-device · no network used」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tovaのオフラインパック画面。中国語（簡体字）、広東語、日本語がダウンロード済みで、韓国語とタイ語はダウンロード可能、「すべてダウンロード」ボタンがある</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>赤い「欢迎光临」の看板に向けたTovaのカメラ画面。下のパネルに、各漢字の上にピンイン huān yíng guāng lín、その下に英訳 “Welcome — please come in” が表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/china-offline.webp</image:loc><image:caption>「お水を一杯いただけますか？」を「请给我一杯水」とピンイン付きで訳したTovaの画面。「端末内で翻訳 · 通信なし」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/packs.webp</image:loc><image:caption>Tovaのオフラインパック画面。中国語（簡体字）、広東語、日本語がダウンロード済みで、韓国語とタイ語はダウンロード可能、「すべてダウンロード」ボタンがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/read-signs.webp</image:loc><image:caption>赤い「欢迎光临」の看板に向けたTovaのカメラ画面。下のパネルに、各漢字の上にピンイン huān yíng guāng lín、その下に日本語訳「いらっしゃいませ」が表示されている</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ja/translate/chinese-menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1670,13 +1682,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>中国語のメニュー（宫保鸡丁、小笼包、麻婆豆腐）を読み取るTovaのカメラ画面。各料理名の漢字の上にピンイン、下に英語の料理名が表示されている</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?” を「请给我一杯水」とピンイン付きで訳したTovaの画面。「Translated on-device · no network used」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>Tovaの保存タブ。ピンイン付きの你好、ジュッピン付きの你好、ローマ字付きのこんにちは、ローマ字表記付きの안녕하세요 の4つのフレーズがそれぞれ再生ボタン付きで並んでいる</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/menu-scan.webp</image:loc><image:caption>中国語のメニュー（宫保鸡丁、小笼包、麻婆豆腐）を読み取るTovaのカメラ画面。各料理名の漢字の上にピンイン、下に日本語の料理名（宮保鶏丁、小籠包、麻婆豆腐）が表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/china-offline.webp</image:loc><image:caption>「お水を一杯いただけますか？」を「请给我一杯水」とピンイン付きで訳したTovaの画面。「端末内で翻訳 · 通信なし」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/saved.webp</image:loc><image:caption>Tovaの保存タブ。ピンイン付きの你好、ジュッピン付きの你好、ローマ字付きのこんにちは、ローマ字表記付きの안녕하세요 の4つのフレーズがそれぞれ再生ボタン付きで並んでいる</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ja/translate/offline-translator-china/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1690,13 +1702,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tovaのオフラインパック画面。中国語（簡体字）、広東語、日本語がダウンロード済みで、韓国語とタイ語はダウンロード可能、「すべてダウンロード」ボタンがある</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>118言語から検索できるTovaの翻訳先リスト。中国語（簡体字・繁体字）、広東語、日本語、韓国語、タイ語、ベトナム語、アラビア語が表示されている</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?” を「请给我一杯水」とピンイン付きで訳したTovaの画面。「Translated on-device · no network used」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/packs.webp</image:loc><image:caption>Tovaのオフラインパック画面。中国語（簡体字）、広東語、日本語がダウンロード済みで、韓国語とタイ語はダウンロード可能、「すべてダウンロード」ボタンがある</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/languages.webp</image:loc><image:caption>118言語から検索できるTovaの翻訳先リスト。中国語（簡体字・繁体字）、広東語、日本語、韓国語、タイ語、ベトナム語、アラビア語が表示されている</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ja/china-offline.webp</image:loc><image:caption>「お水を一杯いただけますか？」を「请给我一杯水」とピンイン付きで訳したTovaの画面。「端末内で翻訳 · 通信なし」の表示と、中国でもVPNなしでオフライン利用できることを知らせるバナーがある</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1712,11 +1724,11 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 영어 번역 “Welcome — please come in”이 표시되어 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>중국어 메뉴(宫保鸡丁, 小笼包, 麻婆豆腐)를 읽는 Tova 카메라 화면. 요리 이름마다 글자 위에 병음, 아래에 영어 요리명이 표시되어 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>채팅 중에 열린 Tova 키보드. 영어 메시지를 중국어로 번역한 결과와 병음, 무슨 뜻인지 보여 주는 줄, 바꾸기 버튼이 보인다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>iPhone의 중국 음식 배달 앱 위쪽에 Tova 창이 떠 있고, 그 아래에 있는 가게 이름과 순위를 영어로 보여 준다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘Translated on-device · no network used’ 표시와 중국에서 VPN 없이 오프라인으로 작동한다는 배너가 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 한국어 번역 “어서 오세요”가 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/menu-scan.webp</image:loc><image:caption>중국어 메뉴(宫保鸡丁, 小笼包, 麻婆豆腐)를 읽는 Tova 카메라 화면. 요리 이름마다 글자 위에 병음, 아래에 한국어 이름(궁보계정, 샤오롱바오, 마파두부)이 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/keyboard.webp</image:loc><image:caption>채팅에서 연 Tova 키보드. 한국어 “실례합니다, 가장 가까운 지하철역이 어디예요?”가 중국어로 번역되고, 병음, ‘뜻:’ 줄, 바꾸기 버튼이 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/screen-ios.webp</image:loc><image:caption>iPhone의 중국 음식 배달 앱 위쪽에 Tova 창이 떠 있고, 그 아래에 있는 가게 이름과 순위를 한국어로 보여 준다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/china-offline.webp</image:loc><image:caption>“물 한 잔 주시겠어요?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘기기에서 번역 · 네트워크 미사용’ 표시와, 중국에서 VPN 없이 오프라인으로 쓸 수 있다는 배너가 있다</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/china-for-gamers/</loc>
@@ -1730,7 +1742,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/china-no-vpn/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1744,13 +1756,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘Translated on-device · no network used’ 표시와 중국에서 VPN 없이 오프라인으로 작동한다는 배너가 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tova 오프라인 팩 화면. 중국어(간체), 광둥어, 일본어는 다운로드 완료, 한국어와 태국어는 받을 수 있는 상태이며 ‘모두 다운로드’ 버튼이 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 영어 번역 “Welcome — please come in”이 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/china-offline.webp</image:loc><image:caption>“물 한 잔 주시겠어요?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘기기에서 번역 · 네트워크 미사용’ 표시와, 중국에서 VPN 없이 오프라인으로 쓸 수 있다는 배너가 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/packs.webp</image:loc><image:caption>Tova 오프라인 팩 화면. 중국어(간체), 광둥어, 일본어는 다운로드 완료, 한국어와 태국어는 받을 수 있는 상태이며 ‘모두 다운로드’ 버튼이 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 한국어 번역 “어서 오세요”가 표시되어 있다</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1764,13 +1776,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>중국어 메뉴(宫保鸡丁, 小笼包, 麻婆豆腐)를 읽는 Tova 카메라 화면. 요리 이름마다 글자 위에 병음, 아래에 영어 요리명이 표시되어 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘Translated on-device · no network used’ 표시와 중국에서 VPN 없이 오프라인으로 작동한다는 배너가 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>Tova 저장 탭에 네 개의 표현이 있다. 병음이 붙은 你好, Jyutping이 붙은 你好, 로마자가 붙은 こんにちは, 로마자 표기가 붙은 안녕하세요, 각각 듣기 버튼 포함</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/menu-scan.webp</image:loc><image:caption>중국어 메뉴(宫保鸡丁, 小笼包, 麻婆豆腐)를 읽는 Tova 카메라 화면. 요리 이름마다 글자 위에 병음, 아래에 한국어 이름(궁보계정, 샤오롱바오, 마파두부)이 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/china-offline.webp</image:loc><image:caption>“물 한 잔 주시겠어요?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘기기에서 번역 · 네트워크 미사용’ 표시와, 중국에서 VPN 없이 오프라인으로 쓸 수 있다는 배너가 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/saved.webp</image:loc><image:caption>Tova 저장 탭에 네 개의 표현이 있다. 병음이 붙은 你好, Jyutping이 붙은 你好, 로마자가 붙은 こんにちは, 로마자 표기가 붙은 안녕하세요, 각각 듣기 버튼 포함</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/offline-translator-china/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1784,9 +1796,9 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tova 오프라인 팩 화면. 중국어(간체), 광둥어, 일본어는 다운로드 완료, 한국어와 태국어는 받을 수 있는 상태이며 ‘모두 다운로드’ 버튼이 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>118개 언어를 검색할 수 있는 Tova 번역 대상 언어 목록. 중국어 간체·번체, 광둥어, 일본어, 한국어, 태국어, 베트남어, 아랍어가 보인다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘Translated on-device · no network used’ 표시와 중국에서 VPN 없이 오프라인으로 작동한다는 배너가 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/packs.webp</image:loc><image:caption>Tova 오프라인 팩 화면. 중국어(간체), 광둥어, 일본어는 다운로드 완료, 한국어와 태국어는 받을 수 있는 상태이며 ‘모두 다운로드’ 버튼이 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/languages.webp</image:loc><image:caption>118개 언어를 검색할 수 있는 Tova 번역 대상 언어 목록. 중국어 간체·번체, 광둥어, 일본어, 한국어, 태국어, 베트남어, 아랍어가 보인다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/china-offline.webp</image:loc><image:caption>“물 한 잔 주시겠어요?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘기기에서 번역 · 네트워크 미사용’ 표시와, 중국에서 VPN 없이 오프라인으로 쓸 수 있다는 배너가 있다</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/top-places-to-visit-china/</loc>
@@ -1805,21 +1817,21 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>채팅 중에 열린 Tova 키보드. 영어 메시지를 중국어로 번역한 결과와 병음, 무슨 뜻인지 보여 주는 줄, 바꾸기 버튼이 보인다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>iPhone의 중국 음식 배달 앱 위쪽에 Tova 창이 떠 있고, 그 아래에 있는 가게 이름과 순위를 영어로 보여 준다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 영어 번역 “Welcome — please come in”이 표시되어 있다</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>“Can I have a glass of water?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘Translated on-device · no network used’ 표시와 중국에서 VPN 없이 오프라인으로 작동한다는 배너가 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/keyboard.webp</image:loc><image:caption>채팅에서 연 Tova 키보드. 한국어 “실례합니다, 가장 가까운 지하철역이 어디예요?”가 중국어로 번역되고, 병음, ‘뜻:’ 줄, 바꾸기 버튼이 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/screen-ios.webp</image:loc><image:caption>iPhone의 중국 음식 배달 앱 위쪽에 Tova 창이 떠 있고, 그 아래에 있는 가게 이름과 순위를 한국어로 보여 준다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/read-signs.webp</image:loc><image:caption>빨간 ‘欢迎光临’ 간판을 비추는 Tova 카메라 화면. 아래 패널에 각 글자 위로 병음 huān yíng guāng lín, 그 아래 한국어 번역 “어서 오세요”가 표시되어 있다</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/ko/china-offline.webp</image:loc><image:caption>“물 한 잔 주시겠어요?”를 병음과 함께 ‘请给我一杯水’로 번역한 Tova 화면. ‘기기에서 번역 · 네트워크 미사용’ 표시와, 중국에서 VPN 없이 오프라인으로 쓸 수 있다는 배너가 있다</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/pt/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1835,15 +1847,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Tela da câmera do Tova apontada para uma placa vermelha com 欢迎光临, com o pinyin huān yíng guāng lín acima de cada caractere e a tradução em inglês “Welcome — please come in” no painel abaixo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Tela da câmera do Tova lendo um cardápio chinês (宫保鸡丁, 小笼包 e 麻婆豆腐), cada prato com o pinyin acima dos caracteres e o nome em inglês embaixo</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>Teclado Tova aberto numa conversa: uma mensagem em inglês traduzida para o chinês, com pinyin, uma linha “Means:” e um botão “Replace”</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>Um app chinês de entrega de comida num iPhone, com a janela do Tova no alto mostrando em inglês os nomes das lojas e as posições no ranking que ficam embaixo dela</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova traduzindo “Can I have a glass of water?” para 请给我一杯水 com pinyin, com a etiqueta “Translated on-device · no network used”, abaixo de um aviso de que o Tova funciona offline na China sem VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/pt/read-signs.webp</image:loc><image:caption>Tela da câmera do Tova apontada para uma placa vermelha com 欢迎光临, com o pinyin huān yíng guāng lín acima de cada caractere e a tradução em português “Bem-vindo — entre” no painel de baixo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/pt/menu-scan.webp</image:loc><image:caption>Tela da câmera do Tova lendo um cardápio chinês (宫保鸡丁, 小笼包 e 麻婆豆腐), cada prato com o pinyin acima dos caracteres e o nome em português embaixo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/pt/keyboard.webp</image:loc><image:caption>O Teclado Tova aberto num chat: uma mensagem em português traduzida para o chinês, com pinyin, uma linha “Significa:” e o botão Substituir</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/pt/screen-ios.webp</image:loc><image:caption>Um app chinês de entrega de comida num iPhone, com a janela do Tova no alto mostrando em português os nomes das lojas e as posições no ranking que ficam embaixo</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/pt/china-offline.webp</image:loc><image:caption>O Tova traduzindo “Pode me trazer um copo d’água?” para 请给我一杯水 com pinyin, com a etiqueta “Traduzido no aparelho · sem rede”, abaixo de um aviso de que o Tova funciona offline na China, sem VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/th/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -1859,15 +1871,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>หน้ากล้องของ Tova เล็งไปที่ป้ายสีแดง 欢迎光临 มีพินอิน huān yíng guāng lín อยู่เหนือตัวอักษรแต่ละตัว และคำแปลภาษาอังกฤษ “Welcome — please come in” ในแผงด้านล่าง</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>หน้ากล้องของ Tova อ่านเมนูจีน 宫保鸡丁, 小笼包 และ 麻婆豆腐 แต่ละจานมีพินอินเหนือตัวอักษร และชื่ออาหารภาษาอังกฤษอยู่ด้านล่าง</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>แป้นพิมพ์ Tova เปิดอยู่ในแชต ข้อความภาษาอังกฤษถูกแปลเป็นภาษาจีน พร้อมพินอิน บรรทัด “Means:” และปุ่ม Replace</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>แอปสั่งอาหารของจีนบน iPhone มีหน้าต่าง Tova อยู่ด้านบน แสดงชื่อร้านและอันดับที่อยู่ด้านล่างเป็นภาษาอังกฤษ</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova แปล “Can I have a glass of water?” เป็น 请给我一杯水 พร้อมพินอิน มีป้ายกำกับ “Translated on-device · no network used” ใต้แบนเนอร์ที่บอกว่า Tova ใช้แบบออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/read-signs.webp</image:loc><image:caption>หน้ากล้องของ Tova เล็งไปที่ป้ายสีแดง 欢迎光临 มีพินอิน huān yíng guāng lín อยู่เหนือตัวอักษรแต่ละตัว และคำแปลภาษาไทย “ยินดีต้อนรับ” ในแผงด้านล่าง</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/menu-scan.webp</image:loc><image:caption>หน้ากล้องของ Tova อ่านเมนูภาษาจีน (宫保鸡丁, 小笼包, 麻婆豆腐) แต่ละเมนูมีพินอินอยู่เหนือตัวอักษร และชื่อเมนูภาษาไทยอยู่ด้านล่าง</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/keyboard.webp</image:loc><image:caption>แป้นพิมพ์ Tova ในแชต: ข้อความภาษาไทยถูกแปลเป็นภาษาจีน พร้อมพินอิน บรรทัด “ความหมาย:” และปุ่มแทนที่</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/screen-ios.webp</image:loc><image:caption>แอปร้านอาหารของจีนบน iPhone มีหน้าต่าง Tova อยู่ด้านบน แสดงชื่อร้านและข้อความที่อยู่ด้านล่างเป็นภาษาไทย</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/china-offline.webp</image:loc><image:caption>Tova แปล “ขอน้ำสักแก้วได้ไหม” เป็น 请给我一杯水 พร้อมพินอิน มีป้าย “แปลบนอุปกรณ์ · ไม่ใช้เครือข่าย” ใต้แถบแจ้งว่า Tova ใช้งานออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/th/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1881,13 +1893,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova แปล “Can I have a glass of water?” เป็น 请给我一杯水 พร้อมพินอิน มีป้ายกำกับ “Translated on-device · no network used” ใต้แบนเนอร์ที่บอกว่า Tova ใช้แบบออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>หน้าแพ็กออฟไลน์ของ Tova ภาษาจีนตัวย่อ กวางตุ้ง และญี่ปุ่นดาวน์โหลดแล้ว ภาษาเกาหลีและไทยพร้อมให้ดาวน์โหลด และมีปุ่ม Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>หน้ากล้องของ Tova เล็งไปที่ป้ายสีแดง 欢迎光临 มีพินอิน huān yíng guāng lín อยู่เหนือตัวอักษรแต่ละตัว และคำแปลภาษาอังกฤษ “Welcome — please come in” ในแผงด้านล่าง</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/china-offline.webp</image:loc><image:caption>Tova แปล “ขอน้ำสักแก้วได้ไหม” เป็น 请给我一杯水 พร้อมพินอิน มีป้าย “แปลบนอุปกรณ์ · ไม่ใช้เครือข่าย” ใต้แถบแจ้งว่า Tova ใช้งานออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/packs.webp</image:loc><image:caption>หน้าแพ็กออฟไลน์ของ Tova ภาษาจีนตัวย่อ กวางตุ้ง และญี่ปุ่นดาวน์โหลดแล้ว ภาษาเกาหลีและไทยพร้อมให้ดาวน์โหลด และมีปุ่ม Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/read-signs.webp</image:loc><image:caption>หน้ากล้องของ Tova เล็งไปที่ป้ายสีแดง 欢迎光临 มีพินอิน huān yíng guāng lín อยู่เหนือตัวอักษรแต่ละตัว และคำแปลภาษาไทย “ยินดีต้อนรับ” ในแผงด้านล่าง</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/th/translate/chinese-menu/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -1901,13 +1913,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>หน้ากล้องของ Tova อ่านเมนูจีน 宫保鸡丁, 小笼包 และ 麻婆豆腐 แต่ละจานมีพินอินเหนือตัวอักษร และชื่ออาหารภาษาอังกฤษอยู่ด้านล่าง</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova แปล “Can I have a glass of water?” เป็น 请给我一杯水 พร้อมพินอิน มีป้ายกำกับ “Translated on-device · no network used” ใต้แบนเนอร์ที่บอกว่า Tova ใช้แบบออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>แท็บ “บันทึกไว้” ของ Tova มีสี่วลี ได้แก่ 你好 พร้อมพินอิน 你好 พร้อม Jyutping こんにちは พร้อมโรมาจิ และ 안녕하세요 พร้อมคำอ่านอักษรโรมัน แต่ละวลีมีปุ่มฟังเสียง</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/menu-scan.webp</image:loc><image:caption>หน้ากล้องของ Tova อ่านเมนูภาษาจีน (宫保鸡丁, 小笼包, 麻婆豆腐) แต่ละเมนูมีพินอินอยู่เหนือตัวอักษร และชื่อเมนูภาษาไทยอยู่ด้านล่าง</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/china-offline.webp</image:loc><image:caption>Tova แปล “ขอน้ำสักแก้วได้ไหม” เป็น 请给我一杯水 พร้อมพินอิน มีป้าย “แปลบนอุปกรณ์ · ไม่ใช้เครือข่าย” ใต้แถบแจ้งว่า Tova ใช้งานออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/saved.webp</image:loc><image:caption>แท็บ “บันทึกไว้” ของ Tova มีสี่วลี ได้แก่ 你好 พร้อมพินอิน 你好 พร้อม Jyutping こんにちは พร้อมโรมาจิ และ 안녕하세요 พร้อมคำอ่านอักษรโรมัน แต่ละวลีมีปุ่มฟังเสียง</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/th/translate/offline-translator-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -1921,9 +1933,9 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>หน้าแพ็กออฟไลน์ของ Tova ภาษาจีนตัวย่อ กวางตุ้ง และญี่ปุ่นดาวน์โหลดแล้ว ภาษาเกาหลีและไทยพร้อมให้ดาวน์โหลด และมีปุ่ม Download all</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>รายการภาษาปลายทางของ Tova ค้นหาได้ 118 ภาษา แสดงภาษาจีนตัวย่อและตัวเต็ม กวางตุ้ง ญี่ปุ่น เกาหลี ไทย เวียดนาม และอาหรับ</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova แปล “Can I have a glass of water?” เป็น 请给我一杯水 พร้อมพินอิน มีป้ายกำกับ “Translated on-device · no network used” ใต้แบนเนอร์ที่บอกว่า Tova ใช้แบบออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/packs.webp</image:loc><image:caption>หน้าแพ็กออฟไลน์ของ Tova ภาษาจีนตัวย่อ กวางตุ้ง และญี่ปุ่นดาวน์โหลดแล้ว ภาษาเกาหลีและไทยพร้อมให้ดาวน์โหลด และมีปุ่ม Download all</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/languages.webp</image:loc><image:caption>รายการภาษาปลายทางของ Tova ค้นหาได้ 118 ภาษา แสดงภาษาจีนตัวย่อและตัวเต็ม กวางตุ้ง ญี่ปุ่น เกาหลี ไทย เวียดนาม และอาหรับ</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/th/china-offline.webp</image:loc><image:caption>Tova แปล “ขอน้ำสักแก้วได้ไหม” เป็น 请给我一杯水 พร้อมพินอิน มีป้าย “แปลบนอุปกรณ์ · ไม่ใช้เครือข่าย” ใต้แถบแจ้งว่า Tova ใช้งานออฟไลน์ในจีนได้โดยไม่ต้องใช้ VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/</loc>
@@ -1977,7 +1989,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/china-no-vpn/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -1997,7 +2009,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/china-travel-checklist/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
@@ -2111,7 +2123,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/order-food-in-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
@@ -2130,7 +2142,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/read-chinese-characters/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
@@ -2157,7 +2169,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/top-places-to-visit-china/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/top-places-to-visit-china/"/>
@@ -2206,7 +2218,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/zh-tw/translate/best-translator-app-for-china/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/best-translator-app-for-china/"/>
@@ -2222,15 +2234,15 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://tovatranslate.app/pt/translate/best-translator-app-for-china/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://tovatranslate.app/id/translate/best-translator-app-for-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示英文翻譯「Welcome — please come in」</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是英文菜名</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/keyboard.webp</image:loc><image:caption>聊天畫面中開啟的 Tova 鍵盤：一則英文訊息翻成中文，附上拼音、一行「Means:」和 Replace 按鈕</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/screen-ios.webp</image:loc><image:caption>iPhone 上的大陸外送 App，上方的 Tova 視窗用英文顯示下方的店名和排行</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova 把「Can I have a glass of water?」翻譯成「请给我一杯水」並附上拼音，標示「Translated on-device · no network used」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/read-signs.webp</image:loc><image:caption>Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示繁體譯文「歡迎光臨」</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/menu-scan.webp</image:loc><image:caption>Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是繁體菜名</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/keyboard.webp</image:loc><image:caption>聊天畫面中開啟的 Tova 鍵盤：「請問，最近的地鐵站在哪裡？」被轉成簡體中文，附上拼音、一行「意思：」和取代按鈕</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/screen-ios.webp</image:loc><image:caption>iPhone 上的大陸外送 App，上方的 Tova 視窗用繁體中文顯示下方的店名和排行</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/china-offline.webp</image:loc><image:caption>Tova 把「可以給我一杯水嗎？」翻譯成「请给我一杯水」並附上拼音，標示「裝置端翻譯 · 未使用網路」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/zh-tw/translate/china-no-vpn/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/china-no-vpn/"/>
@@ -2244,13 +2256,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/china-no-vpn/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/china-no-vpn/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova 把「Can I have a glass of water?」翻譯成「请给我一杯水」並附上拼音，標示「Translated on-device · no network used」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tova 的離線語言包畫面：簡體中文、粵語和日文已下載，韓文和泰文可以下載，下方有 Download all 按鈕</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/read-signs.webp</image:loc><image:caption>Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示英文翻譯「Welcome — please come in」</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/china-offline.webp</image:loc><image:caption>Tova 把「可以給我一杯水嗎？」翻譯成「请给我一杯水」並附上拼音，標示「裝置端翻譯 · 未使用網路」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/packs.webp</image:loc><image:caption>Tova 的離線語言包畫面：簡體中文、粵語和日文已下載，韓文和泰文可以下載，下方有 Download all 按鈕</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/read-signs.webp</image:loc><image:caption>Tova 相機畫面對準紅色「欢迎光临」招牌，每個字上方標有拼音 huān yíng guāng lín，下方面板顯示繁體譯文「歡迎光臨」</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/zh-tw/translate/chinese-menu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/chinese-menu/"/>
@@ -2264,13 +2276,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/chinese-menu/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/chinese-menu/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/menu-scan.webp</image:loc><image:caption>Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是英文菜名</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova 把「Can I have a glass of water?」翻譯成「请给我一杯水」並附上拼音，標示「Translated on-device · no network used」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/saved.webp</image:loc><image:caption>Tova 的收藏分頁有四個詞句：附漢語拼音的「你好」、附粵拼的「你好」、附羅馬拼音的「こんにちは」和附韓文羅馬拼音的「안녕하세요」，每個都有播放按鈕</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/menu-scan.webp</image:loc><image:caption>Tova 相機畫面讀取大陸菜單上的宫保鸡丁、小笼包和麻婆豆腐，每道菜的字上方都有拼音，下方是繁體菜名</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/china-offline.webp</image:loc><image:caption>Tova 把「可以給我一杯水嗎？」翻譯成「请给我一杯水」並附上拼音，標示「裝置端翻譯 · 未使用網路」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/saved.webp</image:loc><image:caption>Tova 的收藏分頁有四個詞句：附漢語拼音的「你好」、附粵拼的「你好」、附羅馬拼音的「こんにちは」和附韓文羅馬拼音的「안녕하세요」，每個都有播放按鈕</image:caption></image:image>
   </url>
   <url>
     <loc>https://tovatranslate.app/zh-tw/translate/offline-translator-china/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/offline-translator-china/"/>
@@ -2284,8 +2296,8 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tovatranslate.app/zh-tw/translate/offline-translator-china/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://tovatranslate.app/th/translate/offline-translator-china/"/>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/packs.webp</image:loc><image:caption>Tova 的離線語言包畫面：簡體中文、粵語和日文已下載，韓文和泰文可以下載，下方有 Download all 按鈕</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/languages.webp</image:loc><image:caption>Tova 的「翻譯成」語言清單，可搜尋 118 種語言，畫面上有簡體中文、繁體中文、粵語、日文、韓文、泰文、越南文和阿拉伯文</image:caption></image:image>
-    <image:image><image:loc>https://tovatranslate.app/media/app/china-offline.webp</image:loc><image:caption>Tova 把「Can I have a glass of water?」翻譯成「请给我一杯水」並附上拼音，標示「Translated on-device · no network used」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/packs.webp</image:loc><image:caption>Tova 的離線語言包畫面：簡體中文、粵語和日文已下載，韓文和泰文可以下載，下方有 Download all 按鈕</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/languages.webp</image:loc><image:caption>Tova 的「翻譯成」語言清單，可搜尋 118 種語言，畫面上有簡體中文、繁體中文、粵語、日文、韓文、泰文、越南文和阿拉伯文</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/zh-tw/china-offline.webp</image:loc><image:caption>Tova 把「可以給我一杯水嗎？」翻譯成「请给我一杯水」並附上拼音，標示「裝置端翻譯 · 未使用網路」，上方橫幅說明 Tova 在中國可離線使用、不用 VPN</image:caption></image:image>
   </url>
 </urlset>
