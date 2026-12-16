@@ -10,6 +10,12 @@
  *
  * Self-contained: its own strings for the 14 site languages (picked from
  * <html lang>) and its own styles, so it does not touch tool.js.
+ *
+ * Thai page only (2026-12-16): when the box holds Thai and no Chinese, the
+ * button becomes "แปลเป็นภาษาจีน". It sends {source:'th', target:'zh-CN'}, puts
+ * the Chinese answer into the box and fires an input event, so tool.js shows
+ * pinyin + the Thai reading for it. The Thai the user typed stays visible in
+ * a line under the box. Other pages are unchanged.
  */
 (function () {
   'use strict';
@@ -21,6 +27,7 @@
     ? 'http://localhost:3011/api/web/translate'
     : 'https://api.tovatranslate.app/api/web/translate';
   var MAX = 300;
+  var THAI = /[\u0E00-\u0E7F]/;
   var HAN = /[⺀-⿟㐀-䶿一-鿿豈-﫿]|[\uD840-\uD87E][\uDC00-\uDFFF]/;
 
   // Target languages offered (server accepts exactly these), each in its own name.
@@ -106,6 +113,12 @@
   var langAttr = (document.documentElement.lang || 'en').toLowerCase();
   var code = /^zh-(hant|tw|hk)/.test(langAttr) ? 'zh-tw' : /^zh/.test(langAttr) ? 'zh-cn' : langAttr.split('-')[0];
   var t = S[code] || S.en;
+  // Thai → Chinese mode, Thai page only.
+  var thaiMode = code === 'th';
+  var TH = { go: 'แปลเป็นภาษาจีน', going: 'กำลังแปลเป็นภาษาจีน…', from: 'แปลจากภาษาไทย: ',
+    hint: 'กด “แปลเป็นภาษาจีน” แล้วจะได้ภาษาจีนพร้อมพินอินและคำอ่านไทย ข้อความจะถูกส่งไปที่เซิร์ฟเวอร์ของ Tova เฉพาะตอนกดปุ่มนี้',
+    needText: 'พิมพ์ภาษาไทยหรือภาษาจีนก่อน', fail: 'ตอนนี้แปลเป็นภาษาจีนไม่ได้ ลองใหม่อีกครั้ง' };
+  function isThaiOnly(v) { return thaiMode && THAI.test(v) && !HAN.test(v); }
   var defTarget = { 'zh-cn': 'en', 'zh-tw': 'en', ja: 'ja', ko: 'ko', es: 'es', fr: 'fr', de: 'de', pt: 'pt',
     it: 'it', th: 'th', vi: 'vi', id: 'id', tl: 'tl' }[code] || 'en';
   var storedTarget = null;
@@ -122,6 +135,9 @@
     '.tvtr-go:disabled{opacity:.5;cursor:default}' +
     '.tvtr-note{font-size:12.5px;color:var(--muted);margin:8px 0 0}' +
     '.tvtr-msg{font-size:13.5px;color:#9a3412;margin:8px 0 0;min-height:0}' +
+    '.tvtr-src{font-size:14px;color:#33424c;margin:0 0 10px;overflow-wrap:anywhere}.tvtr-src[hidden],.tvtr [hidden]{display:none}' +
+    // Thai-only box on the Thai page: the pinyin results would just repeat the Thai, so hide them until it is Chinese.
+    '.toolcard.tvth .outhead,.toolcard.tvth .outhead~:not(.tvtr):not(.privacy){display:none!important}' +
     '.tvtr-out{margin-top:10px;border:1.5px solid var(--border);border-radius:13px;padding:12px 14px;background:#FBFDFE}' +
     '.tvtr-out[hidden]{display:none}' +
     '.tvtr-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}' +
@@ -139,12 +155,14 @@
   box.innerHTML =
     '<div class="tvtr-row"><label for="tvtr-target"></label><select id="tvtr-target">' + opts + '</select>' +
     '<button type="button" class="tvtr-go"></button></div>' +
-    '<p class="tvtr-note"></p><p class="tvtr-msg" role="status" aria-live="polite"></p>' +
+    '<p class="tvtr-src" hidden></p><p class="tvtr-note"></p><p class="tvtr-msg" role="status" aria-live="polite"></p>' +
     '<div class="tvtr-out" hidden><div class="tvtr-head"><div class="eyebrow"></div>' +
     '<button type="button" class="copy tvtr-copy"></button></div><p class="tvtr-text"></p></div>';
   card.appendChild(box);
 
   var sel = box.querySelector('select'), go = box.querySelector('.tvtr-go'), msg = box.querySelector('.tvtr-msg');
+  var srcLine = box.querySelector('.tvtr-src'), noteEl = box.querySelector('.tvtr-note');
+  var fromThaiZh = null;
   var out = box.querySelector('.tvtr-out'), outText = box.querySelector('.tvtr-text'), copyBtn = box.querySelector('.tvtr-copy');
   box.querySelector('label').textContent = t.into;
   box.querySelector('.tvtr-note').textContent = t.note;
@@ -157,7 +175,14 @@
   function reset() {
     if (input.value.trim() !== lastText) { out.hidden = true; outText.textContent = ''; lastText = null; }
     msg.textContent = '';
-    go.disabled = busy || !HAN.test(input.value);
+    // The "from Thai" line stays only while the box still holds that answer.
+    if (fromThaiZh !== null && input.value.trim() !== fromThaiZh) { fromThaiZh = null; srcLine.hidden = true; }
+    var th = isThaiOnly(input.value);
+    sel.hidden = th; box.querySelector('label').hidden = th;
+    card.classList.toggle('tvth', th);
+    noteEl.textContent = th ? TH.hint : t.note;
+    if (!busy) go.textContent = th ? TH.go : t.go;
+    go.disabled = busy || !(HAN.test(input.value) || th);
   }
   input.addEventListener('input', reset);
   // Sample chips and Clear set the box from tool.js without an input event.
@@ -173,7 +198,8 @@
   go.addEventListener('click', function () {
     var text = input.value.trim();
     msg.textContent = '';
-    if (!HAN.test(text)) { msg.textContent = t.needZh; return; }
+    if (isThaiOnly(text)) { toChinese(text); return; }
+    if (!HAN.test(text)) { msg.textContent = thaiMode ? TH.needText : t.needZh; return; }
     if (Array.from(text).length > MAX) { msg.textContent = t.long; return; }
     busy = true; go.disabled = true; go.textContent = t.going;
     fetch(API, {
@@ -197,9 +223,39 @@
     }).catch(function () {
       msg.textContent = t.fail;
     }).then(function () {
-      busy = false; go.textContent = t.go; go.disabled = !HAN.test(input.value);
+      busy = false; reset();
     });
   });
+
+  function toChinese(text) {
+    if (Array.from(text).length > MAX) { msg.textContent = t.long; return; }
+    busy = true; go.disabled = true; go.textContent = TH.going;
+    fetch(API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: text, source: 'th', target: 'zh-CN' })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
+    }).then(function (res) {
+      if (res.ok && res.j.translation) {
+        fromThaiZh = res.j.translation.trim();
+        srcLine.textContent = TH.from + text;
+        srcLine.hidden = false;
+        input.value = res.j.translation;
+        busy = false;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        try { if (window.gtag) window.gtag('event', 'tool_translate', { target: 'zh-CN', source: 'th' }); } catch (_) {}
+        return;
+      }
+      var c = res.j.code;
+      msg.textContent = c === 'rate' ? t.rate : c === 'daily' ? t.daily : c === 'budget' ? t.busy
+        : c === 'length' ? t.long : TH.fail;
+    }).catch(function () {
+      msg.textContent = TH.fail;
+    }).then(function () {
+      busy = false; reset();
+    });
+  }
 
   copyBtn.addEventListener('click', function () {
     var s = outText.textContent;
