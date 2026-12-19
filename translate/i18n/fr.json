@@ -1165,6 +1165,10 @@
     {
       "q": "Peut-on traduire Taobao ou Meituan en français ?",
       "a": "Oui, avec « Traduire l'écran » dans Tova. Une petite fenêtre flotte au-dessus de l'application et affiche dans votre langue la partie de l'écran située en dessous ; sur Android, une bulle superpose la traduction à chaque ligne. Cinq minutes par jour sont gratuites, sans limite avec Pro, et il faut une connexion. Certaines de ces applications ont une interface en partie en anglais, mais les noms de plats, les noms de boutiques et les avis restent en chinois."
+    },
+    {
+      "q": "L'application traduit-elle directement du français vers le chinois ?",
+      "a": "Oui, dans les deux sens : du français vers le chinois et du chinois vers le français. Vous tapez, dictez ou photographiez le texte, et le côté chinois s'affiche avec le pinyin au-dessus de chaque caractère. L'interface de Tova est disponible en français."
     }
   ],
   "toolCta": {

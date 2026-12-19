@@ -3137,6 +3137,10 @@
       {
         "q": "Which languages work offline?",
         "a": "Tova covers 118 languages for voice and text and 11 camera scripts; the on-device fallback handles common travel pairs (including English and Chinese) when servers are unreachable."
+      },
+      {
+        "q": "Can I use it as an offline Chinese translator outside China?",
+        "a": "Yes. The on-device fallback runs on your phone, so it works the same anywhere you have no signal: on a flight, in the countryside or at sea, for common pairs including English and Chinese. Set it up with a connection first, as above, and the pinyin above each character still appears offline."
       }
     ],
     "updated": "2026-11-28",

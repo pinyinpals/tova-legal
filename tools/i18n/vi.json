@@ -177,6 +177,10 @@
         {
           "q": "Mỗi lần chuyển được bao nhiêu chữ?",
           "a": "Tối đa 5.000 ký tự mỗi lần. Văn bản dài hơn thì dán theo từng phần."
+        },
+        {
+          "q": "Có dịch tiếng Việt sang tiếng Trung kèm pinyin được không?",
+          "a": "Công cụ này chỉ đọc chữ Hán, nên không dịch câu tiếng Việt sang tiếng Trung. Muốn có câu tiếng Trung kèm pinyin, hãy dùng ứng dụng Tova Translate: gõ câu tiếng Việt, chọn dịch sang tiếng Trung, và pinyin sẽ hiện trên từng chữ trong kết quả. Ứng dụng miễn phí trên iPhone và Android, có giao diện tiếng Việt. Nếu bạn đã có sẵn câu tiếng Trung, hãy dán vào đây để xem pinyin."
         }
       ],
       "siblingName": "Chuyển đổi Jyutping",
