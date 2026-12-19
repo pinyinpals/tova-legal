@@ -986,12 +986,12 @@
   },
   {
     "slug": "china-no-vpn",
-    "title": "Does Google Translate Work in China? What Works (2026)",
-    "metaDesc": "No, not online. Here's what does work inside mainland China, what to set up before you fly, and what to do if you've already landed. Tested on a Chinese network.",
+    "title": "Does Google Translate Work in China? Only Offline (2026)",
+    "metaDesc": "Not on a Chinese network. Its offline packs still work if you download them before you fly: how to set that up, what fails, and the apps that do work.",
     "keywords": "translate in China no VPN, offline translator China, China travel translator, Google Translate blocked China, translator without VPN",
     "breadcrumb": "Translate in China without a VPN",
     "h1": "Does Google Translate work in China?",
-    "lede": "No, not online. Google Translate's servers are blocked in mainland China, so the app cannot translate over a Chinese network. Its offline packs still work if you downloaded them before you flew, and Apple Translate works without a VPN. Tova falls back to on-device translation when servers are unreachable, so it keeps working without a VPN and without signal.",
+    "lede": "No, not online. Google Translate's servers are blocked in mainland China, so the app cannot translate over a Chinese network. Its offline packs still work if you downloaded them before you flew, and Apple Translate works without a VPN. Tova falls back to on-device translation when servers are unreachable, so it keeps working without a VPN and without signal. Below: how to set Google Translate up so it still works there, what fails, and which apps work on a Chinese network.",
     "query": "translate in China without a VPN",
     "steps": [
       "Download Tova before you travel so the on-device translation models are ready.",
@@ -1008,7 +1008,11 @@
         "a": "Google's translation servers are blocked by the Great Firewall, so the app can't reach them without a VPN. Tova avoids the problem because it can run translation on your phone when a server is unreachable, instead of going dark."
       },
       {
-        "q": "Is Google Translate banned in China?",
+        "q": "Can I use Google Translate in China?",
+        "a": "Yes, if you set it up before you land. Download Chinese in the app so it works offline; keep data roaming on your home SIM or use a travel eSIM that routes outside China, which usually lets it connect; or install and test a VPN before you fly, since one installed after you arrive is likely to be blocked. On a local Chinese SIM or hotel Wi-Fi with none of these, it will not translate."
+      },
+      {
+        "q": "Is Google Translate banned or blocked in China?",
         "a": "Its servers are blocked rather than the app being taken off your phone. If Google Translate is already installed it stays there, but on a Chinese network it cannot connect. Google also closed its China-only site, translate.google.cn, in October 2022."
       },
       {
@@ -1040,7 +1044,7 @@
         "a": "No. Tova is built so the core translation never depends on a server you can't reach inside China. There is nothing to configure."
       }
     ],
-    "updated": "2026-09-30",
+    "updated": "2026-12-19",
     "sections": [
       {
         "h2": "Why your translation app stops working when you land",
@@ -1053,7 +1057,7 @@
       {
         "h2": "What works inside mainland China",
         "p": [
-          "Tested on an iPhone on a mainland Chinese network in September 2026. Treat it as a starting point rather than gospel: what is reachable changes, sometimes within a single week. For the full side-by-side, see [Tova vs Google Translate in China](/translate/tova-vs-google-translate-china/) and [Tova vs Pleco](/translate/tova-vs-pleco/)."
+          "Tested on an iPhone on a mainland Chinese network in September 2026, and checked again against current reports in December 2026: nothing in the table has changed. Treat it as a starting point rather than gospel: what is reachable changes, sometimes within a single week. For the full side-by-side, see [Tova vs Google Translate in China](/translate/tova-vs-google-translate-china/) and [Tova vs Pleco](/translate/tova-vs-pleco/)."
         ],
         "table": {
           "head": [
