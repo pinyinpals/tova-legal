@@ -278,7 +278,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/privacy/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
@@ -1348,11 +1348,12 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/de/translate/tova-vs-google-translate-china/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tovatranslate.app/es/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tovatranslate.app/de/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
@@ -1444,6 +1445,23 @@
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
     <image:image><image:loc>https://tovatranslate.app/media/app/es/packs.webp</image:loc><image:caption>Pantalla Offline packs de Tova, con chino (simplificado), cantonés y japonés descargados, coreano y tailandés listos para descargar y un botón Download all</image:caption></image:image>
     <image:image><image:loc>https://tovatranslate.app/media/app/es/languages.webp</image:loc><image:caption>Lista Translate into de Tova, con búsqueda entre 118 idiomas, que muestra chino simplificado y tradicional, cantonés, japonés, coreano, tailandés, vietnamita y árabe</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://tovatranslate.app/es/translate/tova-vs-google-translate-china/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tovatranslate.app/es/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tovatranslate.app/de/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
+    <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/keyboard.webp</image:loc><image:caption>El teclado Tova abierto en un chat: un mensaje en español traducido al chino, con pinyin, una línea «Significa:» y el botón Reemplazar</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/screen-ios.webp</image:loc><image:caption>Una app china de comida a domicilio en un iPhone con la ventana de Tova arriba, que muestra en español los nombres de las tiendas y las clasificaciones</image:caption></image:image>
+    <image:image><image:loc>https://tovatranslate.app/media/app/es/read-signs.webp</image:loc><image:caption>Pantalla de cámara de Tova apuntando a un cartel rojo con 欢迎光临, con el pinyin huān yíng guāng lín encima de cada carácter y la traducción al español «Bienvenido — pase» en el panel de abajo</image:caption></image:image>
     <image:image><image:loc>https://tovatranslate.app/media/app/es/china-offline.webp</image:loc><image:caption>Tova traduciendo «¿Me pone un vaso de agua?» a 请给我一杯水 con pinyin, con la etiqueta «Traducido en el dispositivo · sin red», bajo un aviso de que Tova funciona sin conexión en China y sin VPN</image:caption></image:image>
   </url>
   <url>
@@ -1724,11 +1742,12 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tovatranslate.app/es/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tovatranslate.app/de/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
@@ -1849,11 +1868,12 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tovatranslate.app/es/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tovatranslate.app/de/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
@@ -1973,7 +1993,7 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://tovatranslate.app/media/tova-icon-72.png</image:loc><image:caption></image:caption></image:image>
@@ -2218,11 +2238,12 @@
   </url>
   <url>
     <loc>https://tovatranslate.app/translate/tova-vs-google-translate-china/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tovatranslate.app/translate/tova-vs-google-translate-china/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tovatranslate.app/es/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://tovatranslate.app/de/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tovatranslate.app/ja/translate/tova-vs-google-translate-china/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://tovatranslate.app/ko/translate/tova-vs-google-translate-china/"/>
