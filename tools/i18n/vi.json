@@ -147,6 +147,10 @@
           "a": "Với phần pinyin thì không. Từ điển chỉ tải về trình duyệt một lần, còn việc chuyển đổi diễn ra ngay trên máy bạn, nên đoạn tiếng Trung bạn dán vào không được gửi tới máy chủ. Ngoại lệ duy nhất là nút Dịch: nếu bạn bấm, đoạn văn bản đó sẽ được gửi tới máy chủ của Tova để dịch và bản dịch hiện ra bên dưới. Nếu bạn không bao giờ bấm, không có gì rời khỏi trình duyệt của bạn."
         },
         {
+          "q": "Dịch tiếng Trung sang pinyin thế nào?",
+          "a": "Dán đoạn chữ Hán vào ô ở trên: pinyin có dấu thanh hiện ngay trên từng chữ, không cần bấm gì thêm. Muốn biết nghĩa thì bấm Dịch để xem bản dịch tiếng Việt bên dưới. Công cụ đọc chữ Hán, nên đoạn đã viết sẵn bằng pinyin thì không cần dịch lại ở đây."
+        },
+        {
           "q": "Có dịch nghĩa sang tiếng Việt được không?",
           "a": "Có. Dán đoạn chữ Hán, xem pinyin hiện trên từng chữ, rồi bấm Dịch để xem nghĩa tiếng Việt bên dưới. Đoạn văn chỉ được gửi tới máy chủ của Tova khi bạn bấm nút này; phần pinyin vẫn chạy trên trình duyệt. Công cụ cần chữ Hán: đoạn chỉ có pinyin mà không có chữ Hán thì không dịch được ở đây."
         },
