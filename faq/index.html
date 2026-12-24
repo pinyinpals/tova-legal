@@ -221,6 +221,22 @@
     },
     {
       "@type": "Question",
+      "name": "What is Listen mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Listen mode (marked Experimental in the app) is for when you can't keep passing the phone back and forth. On the Speak tab, tap Listen, pick the language you hear and the language they speak, then hand your phone to the other person or hold it out. They speak normally and you hear the translation in your earbuds, while the screen shows them a line in their own language. To talk both ways, share your earbuds, one each: each of you hears the other in your own language. Hold the stop button for a second to end, and you can read the whole conversation back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Listen mode free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You get 3 free minutes a day (the count resets at midnight US Pacific time); Tova Pro has no daily limit. It works on iPhone and Android. Your phone's own speech recognition turns speech into text; Tova sends only the text for translation and doesn't store audio."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Tova said \"no Thai / Vietnamese / Khmer voice installed.\"",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -352,7 +368,7 @@
       "name": "Does my voice get sent to a server?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Voice transcription runs entirely on your phone via OpenAI's Whisper Tiny model, which Tova downloads once on first use. Audio never leaves the device. This is the main reason Tova picked an on-device voice engine over a cloud API."
+        "text": "Not by Tova. Your phone's own speech recognition turns speech into text: on iPhone on the device when the language supports it, otherwise Apple's speech service; on Android the phone's speech service (usually Google), under its provider's terms. Auto-detect uses OpenAI's Whisper model running on your phone instead. Tova sends only the recognised text for translation and never stores audio."
       }
     },
     {
@@ -925,6 +941,16 @@
       </div>
 
       <div class="qa">
+        <h3 class="q">What is Listen mode?</h3>
+        <p class="a"><strong>Listen mode</strong> (marked Experimental in the app) is for when you can&rsquo;t keep passing the phone back and forth. On the Speak tab, tap <strong>Listen</strong>, pick the language you hear and the language they speak, then hand your phone to the other person or hold it out. They speak normally and you hear the translation in your earbuds, while the screen shows them a line in their own language. To talk both ways, share your earbuds, one each: each of you hears the other in your own language. Hold the stop button for a second to end, and you can read the whole conversation back.</p>
+      </div>
+
+      <div class="qa">
+        <h3 class="q">Is Listen mode free?</h3>
+        <p class="a">You get <strong>3 free minutes a day</strong> (the count resets at midnight US Pacific time); Tova Pro has no daily limit. It works on iPhone and Android. Your phone&rsquo;s own speech recognition turns speech into text; Tova sends only the text for translation and doesn&rsquo;t store audio.</p>
+      </div>
+
+      <div class="qa">
         <h3 class="q">Tova said "no Thai / Vietnamese / Khmer voice installed."</h3>
         <p class="a">iOS doesn't pre-install every voice. Open <strong>iOS Settings → Accessibility → Spoken Content → Voices</strong> → tap the language → pick a voice and let it download. Tova will use it the next time you tap Listen. This is an iOS limitation; not specific to Tova.</p>
       </div>
@@ -1116,7 +1142,7 @@
 
       <div class="qa">
         <h3 class="q">Does my voice get sent to a server?</h3>
-        <p class="a"><strong>No.</strong> Voice transcription runs entirely on your phone via OpenAI's Whisper Tiny model, which Tova downloads once on first use. Audio never leaves the device. This is the main reason Tova picked an on-device voice engine over a cloud API.</p>
+        <p class="a"><strong>Not by Tova.</strong> Your phone&rsquo;s own speech recognition turns speech into text: on iPhone on the device when the language supports it, otherwise Apple&rsquo;s speech service; on Android the phone&rsquo;s speech service (usually Google), under its provider&rsquo;s terms. Auto-detect uses OpenAI&rsquo;s Whisper model running on your phone instead. Tova sends only the recognised text for translation and never stores audio.</p>
       </div>
 
       <div class="qa">

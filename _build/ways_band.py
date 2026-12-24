@@ -333,6 +333,54 @@ MAC_GET = {
 }
 EXT_ICON = '<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 8h20M8 21h8M12 18v3"/>'
 
+# Listen mode (1.5.11, live on iOS and Android 2026-12-24). Wording from the app's own strings (lib/l10n/listen_translations.dart:
+# ls_title, ls_badge, ls_intro, ls_share_title; tab_speak for the tab). pt is Brazilian here (the app's pt is European).
+LISTEN_ICON = '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/>'
+LISTEN = {
+"en": ("Listen mode (Experimental)",
+  "Hand your phone to the other person. They speak normally, and you hear the translation in your earbuds. Or share your earbuds, one each, and each of you hears the other in your own language.",
+  "iPhone and Android · on the Speak tab, tap Listen · 3 free minutes a day, unlimited with Tova Pro"),
+"de": ("Zuhörmodus (Experimentell)",
+  "Gib dein Telefon der anderen Person. Sie spricht ganz normal, und du hörst die Übersetzung in deinen Ohrhörern. Oder teilt euch die Ohrhörer, je einer, und jeder hört den anderen in seiner eigenen Sprache.",
+  "iPhone und Android · im Tab Sprechen auf Zuhören tippen · 3 kostenlose Minuten pro Tag, unbegrenzt mit Tova Pro"),
+"es": ("Modo escucha (Experimental)",
+  "Dale tu teléfono a la otra persona. Habla con normalidad y tú oyes la traducción en tus auriculares. O comparte los auriculares, uno cada uno, y cada quien oye al otro en su propio idioma.",
+  "iPhone y Android · en la pestaña Hablar, toca Escuchar · 3 minutos gratis al día, ilimitado con Tova Pro"),
+"fr": ("Mode écoute (Expérimental)",
+  "Donnez votre téléphone à l’autre personne. Elle parle normalement, et vous entendez la traduction dans vos écouteurs. Ou partagez les écouteurs, un chacun : chacun entend l’autre dans sa propre langue.",
+  "iPhone et Android · dans l’onglet Parler, touchez Écoute · 3 minutes gratuites par jour, illimité avec Tova Pro"),
+"id": ("Mode Listen (eksperimental)",
+  "Berikan ponsel Anda kepada lawan bicara. Mereka berbicara seperti biasa, dan Anda mendengar terjemahannya di earbud. Atau bagi earbud, satu untuk masing-masing, dan setiap orang mendengar yang lain dalam bahasanya sendiri.",
+  "iPhone dan Android · di tab Speak, ketuk Listen · gratis 3 menit per hari, tanpa batas dengan Tova Pro"),
+"it": ("Modalità ascolto (Sperimentale)",
+  "Passa il telefono all’altra persona. Parla normalmente e tu senti la traduzione negli auricolari. Oppure condividete gli auricolari, uno a testa, e ognuno sente l’altro nella propria lingua.",
+  "iPhone e Android · nella scheda Parla, tocca Ascolto · 3 minuti gratis al giorno, illimitata con Tova Pro"),
+"ja": ("聞き取りモード（実験的機能）",
+  "スマートフォンを相手に渡してください。相手が普段どおり話すと、翻訳がイヤホンから聞こえます。イヤホンを片方ずつ共有すれば、お互いの言葉がそれぞれの言語で聞こえます。",
+  "iPhone・Android · 「発音」タブで「聞き取り」をタップ · 1日3分まで無料、Tova Pro なら無制限"),
+"ko": ("듣기 모드(실험 기능)",
+  "휴대폰을 상대방에게 건네주세요. 상대방이 평소처럼 말하면 이어폰으로 번역을 들을 수 있어요. 이어폰을 한쪽씩 나눠 쓰면 서로의 말을 각자의 언어로 들을 수 있어요.",
+  "iPhone·Android · 「말하기」 탭에서 「듣기」를 탭 · 하루 3분 무료, Tova Pro는 무제한"),
+"pt": ("Modo escuta (Experimental)",
+  "Passe o celular para a outra pessoa. Ela fala normalmente e você ouve a tradução nos fones de ouvido. Ou dividam os fones, um para cada, e cada um ouve o outro no próprio idioma.",
+  "iPhone e Android · na aba Falar, toque em Escuta · 3 minutos grátis por dia, ilimitado com o Tova Pro"),
+"th": ("โหมดฟังแปล (ทดลองใช้)",
+  "ส่งโทรศัพท์ให้อีกฝ่าย เขาพูดตามปกติ แล้วคุณจะได้ยินคำแปลในหูฟัง หรือแบ่งหูฟังกันคนละข้าง แต่ละคนจะได้ยินอีกฝ่ายเป็นภาษาของตัวเอง",
+  "iPhone และ Android · ในแท็บ พูด แตะ ฟังแปล · ฟรีวันละ 3 นาที ไม่จำกัดด้วย Tova Pro"),
+"tl": ("Listen mode (Experimental)",
+  "Iabot ang phone mo sa kausap mo. Normal lang siyang magsasalita, at maririnig mo ang translation sa earbuds mo. O hatiin ang earbuds, tig-isa, at maririnig ng bawat isa ang kausap sa sarili niyang wika.",
+  "iPhone at Android · sa Magsalita tab, i-tap ang Listen · 3 minutong libre bawat araw, walang limit gamit ang Tova Pro"),
+"vi": ("Chế độ lắng nghe (Thử nghiệm)",
+  "Đưa điện thoại cho người kia. Họ nói bình thường, còn bạn nghe bản dịch qua tai nghe. Hoặc dùng chung tai nghe, mỗi người một bên, để mỗi người nghe người kia bằng ngôn ngữ của mình.",
+  "iPhone và Android · trong thẻ Nói, chạm Lắng nghe · miễn phí 3 phút mỗi ngày, không giới hạn với Tova Pro"),
+"zh-cn": ("聆听模式（实验功能）",
+  "把手机交给对方。对方正常说话，你就能在耳机里听到翻译。也可以共用耳机，一人一只，各自用自己的语言听到对方的话。",
+  "iPhone 和 Android · 在「朗读」页点「聆听」 · 每天免费 3 分钟，Tova Pro 不限时"),
+"zh-tw": ("聆聽模式（實驗功能）",
+  "把手機交給對方。對方正常說話，你就能在耳機裡聽到翻譯。也可以共用耳機，一人一隻，各自用自己的語言聽到對方的話。",
+  "iPhone 和 Android · 在「朗讀」頁點「聆聽」 · 每天免費 3 分鐘，Tova Pro 不限時"),
+}
+
 KB_LINK = {"en": "See how Tova Keyboard works →", "zh-cn": "看看 Tova 键盘怎么用 →", "ko": "Tova 키보드 사용법 보기 →"}
 
 def item(icon, title, body, note=None, lead=False, pic=""):
@@ -360,7 +408,9 @@ def block(lang):
     pic = f'\n          <img class="ways-ext" src="/media/app/browser-word-card.webp" width="918" height="558" loading="lazy" decoding="async" alt="{html.escape(ealt, quote=True)}">'
     if lang == "en" and (ROOT / "browser-extension" / "index.html").exists():
         en_ += ' · <a href="/browser-extension/">See how it works →</a>'
+    lt, lb, ln = LISTEN[lang]
     items = [item(EXT_ICON, et, eb, en_, lead=True, pic=pic),
+             item(LISTEN_ICON, lt, lb, ln),
              item(KB_ICON, t["kb_t"], t["kb_b"], kb_note)]
     if LOCK:
         items.append(item(ICON["lock"], t["lk_t"], t["lk_b"]))
@@ -384,7 +434,8 @@ def block(lang):
     <!-- WAYS:end -->
 '''
 
-FEAT = ['"Tova Keyboard: translate inside WhatsApp, Messages, WeChat and any other app, with readings (iPhone and Android)"',
+FEAT = ['"Listen mode: hand over the phone and hear the other person translated in your earbuds, or share earbuds one each (iPhone and Android)"',
+        '"Tova Keyboard: translate inside WhatsApp, Messages, WeChat and any other app, with readings (iPhone and Android)"',
         '"Apple Watch app (Pro)"',
         '"Siri and Shortcuts: translate the clipboard"']
 FEAT_LOCK = '"Lock Screen and Control Center button that opens a chosen screen (iOS 18)"'

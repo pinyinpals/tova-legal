@@ -9,6 +9,7 @@
 ## What it does
 - Camera: reads signs, menus and documents in 11 scripts and shows the translation with the reading above each character. Handwriting, vertical text and multi-column pages are supported; Thai, Lao, Burmese, Khmer, Tamil, Bengali, Arabic and Hebrew are read when you tap the shutter.
 - Speak: two-way voice translation between two people. Boardroom (Pro) adds a third person and a third language.
+- Listen mode (experimental, iPhone and Android): hand the phone to the other person, or hold it out; they speak normally and you hear the translation in your earbuds. Two people can share earbuds, one each, and each hears the other in their own language.
 - Translate: type or paste text, 118 languages, with readings and Common Replies (Pro: the answers you are likely to hear back).
 - Explain this menu (Pro): what each dish usually is and which allergens to ask about. A guide, not a guarantee.
 - Offline: when there is no connection, translation runs on the phone (Apple Translation on iPhone, Google ML Kit on Android) for the languages you downloaded, and Chinese keeps its pinyin. 29 offline phrase packs and the CC-CEDICT Chinese dictionary are free downloads. Screen translate and Tova Keyboard need a connection.
@@ -23,8 +24,8 @@
 - How to set these up: https://tovatranslate.app/faq/#keyboard
 
 ## Plans (US prices; the stores show local prices)
-- Free, with ads: all 118 languages, camera scanning with readings, two-way voice, offline translation and phrase packs, five saved phrases, five Tova Keyboard translations a day, five minutes of screen translate a day.
-- Pro, $7.99 a month or $49.99 a year: no ads; unlimited saved phrases, keyboard translations and screen translate; Common Replies; Explain this menu; Boardroom three-way conversations; document and PDF reading; DeepL, OpenAI and Baidu engines; Apple Watch app.
+- Free, with ads: all 118 languages, camera scanning with readings, two-way voice, offline translation and phrase packs, five saved phrases, five Tova Keyboard translations a day, five minutes of screen translate a day, three minutes of Listen mode a day.
+- Pro, $7.99 a month or $49.99 a year: no ads; unlimited saved phrases, keyboard translations, screen translate and Listen mode; Common Replies; Explain this menu; Boardroom three-way conversations; document and PDF reading; DeepL, OpenAI and Baidu engines; Apple Watch app.
 - 7-Day Travel Pass, $4.99 paid once: everything in Pro for one week; it ends by itself.
 
 ## Free browser tools
