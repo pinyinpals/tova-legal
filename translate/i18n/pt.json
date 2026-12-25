@@ -27,6 +27,7 @@
   }
  },
  "plates": {
+  "boardroom": {"alt": "O modo Boardroom do Tova, entre três pessoas que falam inglês, chinês e japonês: 我们同意，但需要折扣 com pinyin e o inglês “Agreed — but we need a discount”", "caption": "Três pessoas, três idiomas, uma conversa."},
   "speak": {"alt": "A tela Falar do Tova com a pergunta ouvida 洗手间在哪里?, o pinyin xǐ shǒu jiān zài nǎ lǐ, a tradução “Onde fica o banheiro?” e um botão Ouvir", "caption": "O que dizem em chinês aparece em português, com o pinyin para você repetir."},
   "read_signs": {
    "alt": "Tela da câmera do Tova apontada para uma placa vermelha com 欢迎光临, com o pinyin huān yíng guāng lín acima de cada caractere e a tradução em português “Bem-vindo — entre” no painel de baixo",
@@ -2048,6 +2049,152 @@
     "title": "Conversor de pinyin grátis",
     "text": "Cole um texto em chinês que você já consegue copiar e leia com o Hanyu Pinyin acima de cada caractere. Roda no seu navegador e só envia o texto se você tocar em “Traduzir”."
   }
-}
-}
+},
+  "canton-fair": {
+   "title": "Feira de Cantão 2027: guia para quem vai pela primeira vez",
+   "metaDesc": "A Feira de Cantão 2027 vai de 15 de abril a 5 de maio em Guangzhou. Datas, cadastro grátis, visto, como chegar e como falar com fornecedores sem intérprete.",
+   "keywords": "Feira de Cantão 2027, Canton Fair 2027, datas da Feira de Cantão, cadastro Feira de Cantão, crachá Feira de Cantão, visto para a Feira de Cantão, hotel Feira de Cantão, intérprete Feira de Cantão, tradutor para a Feira de Cantão, vale a pena ir à Feira de Cantão",
+   "breadcrumb": "Feira de Cantão",
+   "h1": "Feira de Cantão 2027: guia para o comprador de primeira viagem",
+   "lede": "A Feira de Cantão (Canton Fair) de primavera de 2027 vai de 15 de abril a 5 de maio em Guangzhou, em três fases. Aqui está o que resolver antes de embarcar — cadastro, crachá e visto —, como chegar aos pavilhões e como falar com fornecedores, ler catálogos e dar seguimento depois sem falar chinês.",
+   "steps": [
+    "Faça o pré-cadastro online como comprador, receba o seu QR code e peça uma carta-convite se o seu visto exigir.",
+    "Retire o crachá grátis em Guangzhou com o QR code, o passaporte original e um cartão de visita.",
+    "Vá à fase que mostra os seus produtos e use o celular para falar com fornecedores, ler catálogos e dar seguimento depois."
+   ],
+   "sections": [
+    {
+     "h2": "Feira de Cantão 2027: datas e fases",
+     "p": [
+      "A 141ª Feira de Importação e Exportação da China, a Feira de Cantão, acontece em Guangzhou de **15 de abril a 5 de maio de 2027** ([CCTV via Sina](https://finance.sina.cn/2026-11-05/detail-inixsfae6173213.d.html)). Como em todas as edições recentes, ela é dividida em três fases, cada uma com produtos diferentes e dois dias de troca entre elas ([comunicado dos organizadores](https://www.shobserver.cn/sgh/detail?id=4088781))."
+     ],
+     "table": {
+      "head": [
+       "Fase",
+       "Datas (2027)",
+       "O que mostrou em 2026"
+      ],
+      "rows": [
+       [
+        "Fase 1",
+        "15–19 de abril",
+        "Manufatura avançada: máquinas, ferragens e ferramentas, eletrônicos e eletrodomésticos, novas energias, automação industrial"
+       ],
+       [
+        "Fase 2",
+        "23–27 de abril",
+        "Vida doméstica de qualidade: materiais de construção e móveis, utilidades domésticas, presentes e decoração"
+       ],
+       [
+        "Fase 3",
+        "1–5 de maio",
+        "Vida melhor: saúde e lazer, brinquedos, bebês e gestantes, moda"
+       ]
+      ]
+     },
+     "callout": "A lista de produtos de cada fase da edição de 2027 é publicada pelos organizadores algumas semanas antes da feira; os temas de 2026 acima servem de referência ([apresentação da 140ª edição](https://kr.mofcom.gov.cn/zhxx/art/2026/art_d8dbc67e59824d8591d6a554a175b0bd.html)). Confira a lista oficial antes de comprar passagens para uma fase."
+    },
+    {
+     "h2": "Vale a pena ir à Feira de Cantão?",
+     "p": [
+      "Se você compra produtos físicos, é o maior evento para conhecer fabricantes chineses pessoalmente num só lugar. A edição de outono de 2026 reuniu cerca de 352 mil compradores estrangeiros de 219 países e regiões e mais de 32 mil expositores ([People’s Daily](https://en.people.cn/n3/2026/1105/c90000-20515899.html)). Vale a pena quando os seus produtos estão numa fase só — vá a essa — e quando você chega preparado para comparar fornecedores, recolher catálogos e dar seguimento depois. É muita caminhada e muita conversa, a maioria em chinês ou num inglês simples."
+     ]
+    },
+    {
+     "h2": "Cadastre-se como comprador e retire o crachá (é grátis)",
+     "ol": [
+      "**Faça o pré-cadastro online** no Buyer Service System, em [buyer.cantonfair.org.cn](https://buyer.cantonfair.org.cn/), ou no app oficial, **Canton Fair (CIEF)**, que está em inglês e chinês ([App Store](https://apps.apple.com/app/id6479602933)). Você envia uma foto do passaporte e recebe um QR code.",
+      "**Peça uma carta-convite** no mesmo sistema se precisar dela para um visto de negócios.",
+      "**Retire o crachá** com o QR code, o passaporte original e um cartão de visita. Já houve pontos de retirada no Aeroporto de Baiyun, na estação Guangzhou South, em hotéis credenciados e no próprio complexo da feira ([guia de pré-cadastro da Feira de Cantão](https://cmsfile.cantonfair.org.cn/fileserver/hk/2026-09/202609300929152915391.pdf)).",
+      "**Não pague ninguém por isso.** Pedir, substituir ou renovar o crachá é grátis, e a feira diz que nunca autorizou terceiros a vender serviços de crachá ([governo de Guangzhou](https://www.gz.gov.cn/guangzhouinternational/the137thcantonfair/content/post_10203823.html))."
+     ]
+    },
+    {
+     "h2": "Visto: as três formas mais comuns de entrar",
+     "ul": [
+      "**Entrada sem visto**, se o seu passaporte está na lista de isenção de visto da China. Em 2026, ela permitia estadias de até 30 dias a negócios para cidadãos de dezenas de países, incluindo boa parte da Europa, a Austrália, a Nova Zelândia, o Reino Unido e o Canadá ([consulado chinês](https://adelaide.china-consulate.gov.cn/eng/gg_1_1/202511/t20251104_11746678.htm)). A lista e a data de validade mudam, então confira a lista atual no site da embaixada chinesa do seu país antes de reservar.",
+      "**Trânsito sem visto de 240 horas**, se você segue viagem para um terceiro país: cidadãos de 57 países, incluindo os Estados Unidos, podem ficar até dez dias entrando por um porto credenciado como o Aeroporto de Baiyun, em Guangzhou, com uma passagem de saída confirmada ([Administração Nacional de Imigração](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)).",
+      "**Um visto de negócios (M)** com a carta-convite da Feira de Cantão, que as embaixadas chinesas listam como documento de convite aceito ([Embaixada da China no Paquistão](https://pk.china-embassy.gov.cn/eng/lsfw/va/202504/t20250428_11606290.htm))."
+     ]
+    },
+    {
+     "h2": "Como chegar aos pavilhões e como pagar",
+     "p": [
+      "A feira acontece no China Import and Export Fair Complex, em Pazhou, no distrito de Haizhu. A Linha 8 do metrô (estação Xingangdong) e as Linhas 8 e 11 (estação Pazhou) param nos pavilhões, e as catracas do metrô de Guangzhou aceitam aproximação de cartão bancário internacional ([governo de Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10768255.html)). Durante a feira, hotéis e o aeroporto têm ônibus gratuitos até o complexo ([Southern Daily / newsgd](https://info.newsgd.com/node_73b7112307/72d3fdd0ae.shtml)).",
+      "Para pagar, o Alipay e o WeChat Pay aceitam cartões Visa e Mastercard vinculados por usuários estrangeiros ([gov.cn](https://english.www.gov.cn/news/202403/02/content_WS65e26742c6d0868f4e8e4881.html)). Configure e teste os dois antes de embarcar — veja o [checklist de viagem para a China](/translate/china-travel-checklist/)."
+     ]
+    },
+    {
+     "h2": "Preciso de tradutor na Feira de Cantão?",
+     "p": [
+      "Muitos expositores têm alguém que fala um pouco de inglês, mas conversas sobre especificações, materiais e pedido mínimo vão mais longe em chinês. Você tem três opções: contratar um intérprete, usar um aparelho de tradução ou usar o celular.",
+      "Um intérprete que você leva por conta própria precisa de um crachá de assistente ou de intérprete, que só o comprador estrangeiro pode pedir, com pelo menos dois dias de antecedência; nas edições de 2026 custava RMB 300 por dia mais RMB 50 pelo crachá, e o intérprete precisa de uma qualificação reconhecida ([governo de Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10759981.html)).",
+      "O celular dá conta da maioria das conversas no estande se funcionar numa rede chinesa sem VPN — muitos tradutores não funcionam (veja [o Google Tradutor funciona na China?](/translate/china-no-vpn/)). Com o Tova você pode:"
+     ],
+     "ul": [
+      "**Conversar nos dois sentidos**: você fala em inglês, o fornecedor ouve e lê em chinês, e responde.",
+      "**Incluir um colega**: o modo Boardroom (Pro) traduz entre três pessoas em três idiomas ao mesmo tempo.",
+      "**Manter o tom formal**: o “Modo negócios” (Pro) usa a forma educada 您, que combina com uma negociação.",
+      "**Ler o que entregam a você**: aponte a câmera para um catálogo, uma tabela de preços, um cartão de visita ou a placa de um estande para ver o significado, com o pinyin acima de cada caractere para você conseguir repetir o nome de um produto ou de uma empresa.",
+      "**Se virar em Guangzhou**: é uma cidade onde se fala cantonês, e o Tova fala e escreve cantonês com Jyutping para táxis e restaurantes; no jantar com um fornecedor, o “Explicar este cardápio” (Pro) descreve os pratos."
+     ]
+    },
+    {
+     "h2": "Depois da feira: como dar seguimento com os fornecedores",
+     "p": [
+      "Os fornecedores que você conhecer podem passar um contato de WeChat para dar seguimento. Com o Teclado Tova, você escreve a mensagem em inglês dentro do WeChat e envia em chinês, com uma linha que mostra o que o chinês diz (5 traduções por dia grátis, ilimitadas com o Pro). A tradução de tela lê apps e páginas em chinês na tela do celular (5 minutos por dia grátis). Guarde os catálogos que você fotografou: depois, dá para escaneá-los de novo a partir das suas fotos."
+     ]
+    },
+    {
+     "h2": "O que levar e o que vestir",
+     "p": [
+      "Conselhos de visitantes experientes ([That’s](https://www.thatsmags.com/china/post/18544/10-tips-to-help-you-survive-the-canton-fair)), que continuam valendo:"
+     ],
+     "ul": [
+      "Sapatos confortáveis e uma pequena mala de rodinhas: os pavilhões são enormes e os catálogos pesam.",
+      "Bastante cartão de visita, com chinês de um lado, se possível.",
+      "Um carregador portátil e algum jeito de fazer anotações, para lembrar qual estande disse o quê.",
+      "Almoce cedo: as filas do almoço são longas.",
+      "Confira a empresa por trás do estande: a placa nem sempre corresponde à empresa com quem você vai negociar."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quando é a Feira de Cantão 2027?",
+     "a": "A 141ª Feira de Cantão vai de 15 de abril a 5 de maio de 2027 em Guangzhou: Fase 1 de 15 a 19 de abril, Fase 2 de 23 a 27 de abril e Fase 3 de 1 a 5 de maio."
+    },
+    {
+     "q": "Preciso de tradutor na Feira de Cantão?",
+     "a": "Nem sempre. Muitos estandes têm alguém que fala um pouco de inglês, e um app de tradução que funciona em redes chinesas sem VPN dá conta da maioria das conversas. Para negociações longas, você pode levar um intérprete, que precisa de um crachá de intérprete pedido antes pelo comprador."
+    },
+    {
+     "q": "Como se cadastrar na Feira de Cantão como comprador estrangeiro?",
+     "a": "Faça o pré-cadastro no Buyer Service System, em buyer.cantonfair.org.cn, ou no app Canton Fair (CIEF), e depois retire o crachá em Guangzhou com o QR code, o passaporte original e um cartão de visita."
+    },
+    {
+     "q": "O crachá de comprador da Feira de Cantão é grátis?",
+     "a": "Sim. Pedir, substituir ou renovar o crachá é grátis, e a feira diz que não autorizou ninguém a vender serviços de crachá."
+    },
+    {
+     "q": "Preciso de visto para a Feira de Cantão?",
+     "a": "Depende do seu passaporte. Talvez você possa entrar sem visto se o seu país estiver na lista atual da China, usar o trânsito sem visto de 240 horas se seguir viagem para um terceiro país, ou pedir um visto de negócios (M) com a carta-convite da Feira de Cantão. Confira o site da embaixada chinesa do seu país antes de reservar."
+    },
+    {
+     "q": "Qual fase da Feira de Cantão devo visitar?",
+     "a": "A que mostra os seus produtos. Em 2026, a Fase 1 foi de manufatura e eletrônicos, a Fase 2 de casa, móveis e presentes, e a Fase 3 de saúde, brinquedos, produtos para bebês e moda. Confira a lista oficial de 2027 antes de reservar."
+    },
+    {
+     "q": "Que roupa usar na Feira de Cantão?",
+     "a": "Esporte fino e, acima de tudo, sapatos confortáveis: você vai andar por horas. Leve cartões de visita, um carregador portátil e uma pequena mala de rodinhas para os catálogos."
+    }
+   ],
+   "toolCta": {
+    "href": "/tools/pinyin-converter/",
+    "title": "Conversor de pinyin grátis",
+    "text": "Cole o nome de um produto, de uma empresa ou a mensagem de um fornecedor e leia tudo com o Hanyu Pinyin acima de cada caractere. Roda no seu navegador; o seu texto só é enviado se você tocar em “Traduzir”."
+   },
+   "publishOn": "2027-04-07"
+  }
+ }
 }

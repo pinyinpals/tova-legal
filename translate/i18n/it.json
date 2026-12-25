@@ -2893,6 +2893,152 @@
     "title": "Convertitore pinyin gratuito",
     "text": "Incolla un testo cinese che puoi già copiare e rileggilo con l'Hanyu Pinyin sopra ogni carattere. Funziona nel browser e invia il testo solo se premi «Traduci»."
   }
-}
-}
+},
+  "canton-fair": {
+   "title": "Fiera di Canton 2027: guida per chi ci va la prima volta",
+   "metaDesc": "La Fiera di Canton 2027 va dal 15 aprile al 5 maggio a Guangzhou. Fasi, registrazione gratuita, visto, come arrivare e parlare ai fornitori senza interprete.",
+   "keywords": "Fiera di Canton 2027, Canton Fair 2027, date Fiera di Canton, registrazione Fiera di Canton, badge Fiera di Canton, visto Fiera di Canton, interprete Fiera di Canton, traduttore Fiera di Canton, consigli Fiera di Canton prima volta, conviene andare alla Fiera di Canton",
+   "breadcrumb": "Fiera di Canton",
+   "h1": "Fiera di Canton 2027: guida per il buyer alla prima visita",
+   "lede": "L'edizione di primavera 2027 della Fiera di Canton (in inglese Canton Fair) si tiene dal 15 aprile al 5 maggio a Guangzhou, in tre fasi. Ecco cosa sistemare prima di partire (registrazione, badge e visto), come arrivare ai padiglioni e come parlare con i fornitori, leggere i cataloghi e ricontattarli dopo, se non parli cinese.",
+   "steps": [
+    "Registrati online in anticipo come buyer, ottieni il tuo codice QR e chiedi una lettera d'invito se ti serve per il visto.",
+    "Ritira il badge gratuito a Guangzhou con il codice QR, il passaporto originale e un biglietto da visita.",
+    "Vai alla fase in cui sono esposti i tuoi prodotti e usa il telefono per parlare con i fornitori, leggere i cataloghi e ricontattarli."
+   ],
+   "sections": [
+    {
+     "h2": "Date e fasi della Fiera di Canton 2027",
+     "p": [
+      "La 141ª China Import and Export Fair, la Fiera di Canton, si terrà a Guangzhou dal **15 aprile al 5 maggio 2027** ([CCTV tramite Sina](https://finance.sina.cn/2026-11-05/detail-inixsfae6173213.d.html)). Come in tutte le edizioni recenti è divisa in tre fasi, ognuna con prodotti diversi, separate da due giorni di cambio allestimento ([comunicato degli organizzatori](https://www.shobserver.cn/sgh/detail?id=4088781))."
+     ],
+     "table": {
+      "head": [
+       "Fase",
+       "Date (2027)",
+       "Cosa esponeva nel 2026"
+      ],
+      "rows": [
+       [
+        "Fase 1",
+        "15–19 aprile",
+        "Manifattura avanzata: macchinari, ferramenta e utensili, elettronica ed elettrodomestici, nuove energie, automazione industriale"
+       ],
+       [
+        "Fase 2",
+        "23–27 aprile",
+        "Casa di qualità: materiali da costruzione e mobili, articoli per la casa, regali e decorazioni"
+       ],
+       [
+        "Fase 3",
+        "1–5 maggio",
+        "Vivere meglio: salute e tempo libero, giocattoli, prodotti per neonati e maternità, moda"
+       ]
+      ]
+     },
+     "callout": "L'elenco dei prodotti di ogni fase dell'edizione 2027 viene pubblicato dagli organizzatori qualche settimana prima della fiera; i temi 2026 qui sopra sono un'indicazione ([presentazione della 140ª edizione](https://kr.mofcom.gov.cn/zhxx/art/2026/art_d8dbc67e59824d8591d6a554a175b0bd.html)). Controlla l'elenco ufficiale prima di prenotare i voli per una sola fase."
+    },
+    {
+     "h2": "Conviene andare alla Fiera di Canton?",
+     "p": [
+      "Se acquisti prodotti fisici, è il posto più grande in cui incontrare di persona i produttori cinesi. L'edizione d'autunno 2026 ha attirato circa 352.000 buyer esteri da 219 Paesi e regioni e oltre 32.000 espositori ([People’s Daily](https://en.people.cn/n3/2026/1105/c90000-20515899.html)). Conviene se i tuoi prodotti sono in una sola fase (vai a quella) e se arrivi preparato a confrontare fornitori, raccogliere cataloghi e ricontattarli dopo. Si cammina molto e si parla con tante persone, quasi sempre in cinese o in un inglese semplice."
+     ]
+    },
+    {
+     "h2": "Registrati come buyer e ritira il badge (è gratis)",
+     "ol": [
+      "**Registrati online in anticipo** nel Buyer Service System su [buyer.cantonfair.org.cn](https://buyer.cantonfair.org.cn/), oppure nell'app ufficiale, **Canton Fair (CIEF)**, in inglese e cinese ([App Store](https://apps.apple.com/app/id6479602933)). Carichi una foto del passaporto e ricevi un codice QR.",
+      "**Chiedi una lettera d'invito** nello stesso sistema se ti serve per un visto d'affari.",
+      "**Ritira il badge** con il codice QR, il passaporto originale e un biglietto da visita. Tra i punti di ritiro ci sono stati l'aeroporto di Baiyun, la stazione di Guangzhou South, alcuni hotel convenzionati e il complesso fieristico stesso ([guida alla preregistrazione della Fiera di Canton](https://cmsfile.cantonfair.org.cn/fileserver/hk/2026-09/202609300929152915391.pdf)).",
+      "**Non pagare nessuno per averlo.** Richiedere, sostituire o rinnovare il badge è gratis, e la fiera dichiara di non aver mai autorizzato terzi a vendere servizi per il badge ([governo di Guangzhou](https://www.gz.gov.cn/guangzhouinternational/the137thcantonfair/content/post_10203823.html))."
+     ]
+    },
+    {
+     "h2": "Visto: i tre modi più comuni per entrare",
+     "ul": [
+      "**Ingresso senza visto**, se il tuo passaporto è nella lista dei Paesi esenti della Cina. Nel 2026 consentiva soggiorni fino a 30 giorni per affari ai cittadini di decine di Paesi, tra cui gran parte dell'Europa, l'Australia, la Nuova Zelanda, il Regno Unito e il Canada ([consolato cinese](https://adelaide.china-consulate.gov.cn/eng/gg_1_1/202511/t20251104_11746678.htm)). La lista e la sua scadenza cambiano: controlla quella in vigore sul sito dell'ambasciata cinese del tuo Paese prima di prenotare.",
+      "**Transito senza visto di 240 ore**, se prosegui verso un Paese terzo: i cittadini di 57 Paesi, tra cui gli Stati Uniti, possono restare fino a dieci giorni entrando da un punto di ingresso designato come l'aeroporto di Guangzhou Baiyun, con un biglietto di proseguimento confermato ([National Immigration Administration](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)).",
+      "**Un visto d'affari (M)** con la lettera d'invito della Fiera di Canton, che le ambasciate cinesi indicano tra i documenti d'invito accettati ([ambasciata cinese in Pakistan](https://pk.china-embassy.gov.cn/eng/lsfw/va/202504/t20250428_11606290.htm))."
+     ]
+    },
+    {
+     "h2": "Come arrivare ai padiglioni e come pagare",
+     "p": [
+      "La fiera si tiene al China Import and Export Fair Complex di Pazhou, nel distretto di Haizhu. La linea 8 della metro (stazione Xingangdong) e le linee 8 e 11 (stazione Pazhou) fermano ai padiglioni, e i tornelli della metro di Guangzhou accettano il pagamento contactless con una carta bancaria internazionale ([governo di Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10768255.html)). Durante la fiera, hotel e aeroporto offrono navette gratuite per il complesso ([Southern Daily / newsgd](https://info.newsgd.com/node_73b7112307/72d3fdd0ae.shtml)).",
+      "Per pagare, Alipay e WeChat Pay accettano le carte Visa e Mastercard collegate dagli utenti stranieri ([gov.cn](https://english.www.gov.cn/news/202403/02/content_WS65e26742c6d0868f4e8e4881.html)). Configurale entrambe e provale prima di partire: vedi la [checklist per il viaggio in Cina](/translate/china-travel-checklist/)."
+     ]
+    },
+    {
+     "h2": "Serve un interprete alla Fiera di Canton?",
+     "p": [
+      "Molti espositori hanno qualcuno che parla un po' d'inglese, ma le conversazioni su specifiche, materiali e ordini minimi vanno più lontano in cinese. Hai tre possibilità: assumere un interprete, usare un dispositivo di traduzione o usare il telefono.",
+      "Un interprete che porti tu ha bisogno di un badge da assistente o interprete, che può richiedere solo il buyer estero, almeno due giorni prima della visita; per le edizioni 2026 costava RMB 300 al giorno più RMB 50 per il badge, e l'interprete deve avere una qualifica riconosciuta ([governo di Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10759981.html)).",
+      "Il telefono basta per gran parte delle conversazioni allo stand, se funziona su una rete cinese senza VPN, cosa che molti traduttori non fanno (vedi [Google Translate funziona in Cina?](/translate/china-no-vpn/)). Con Tova puoi:"
+     ],
+     "ul": [
+      "**Parlare nei due sensi**: parli in inglese, il fornitore sente e legge in cinese e ti risponde.",
+      "**Coinvolgere un collega**: la modalità Boardroom (Pro) traduce tra tre persone in tre lingue contemporaneamente.",
+      "**Mantenere un tono formale**: la modalità business (Pro) usa la forma di cortesia 您, adatta a una trattativa.",
+      "**Leggere quello che ti consegnano**: inquadra con la fotocamera un catalogo, un listino prezzi, un biglietto da visita o l'insegna di uno stand per vederne il significato, con il pinyin sopra ogni carattere per poter ripetere il nome di un prodotto o di un'azienda.",
+      "**Muoverti a Guangzhou**: è una città di lingua cantonese, e Tova parla e scrive il cantonese con il Jyutping per taxi e ristoranti; a cena con un fornitore, «Spiega questo menu» (Pro) descrive i piatti."
+     ]
+    },
+    {
+     "h2": "Dopo la fiera: ricontattare i fornitori",
+     "p": [
+      "I fornitori che incontri possono darti un contatto WeChat per sentirvi dopo. Con la tastiera Tova scrivi il messaggio in inglese dentro WeChat e lo invii in cinese, con una riga che mostra cosa dice il cinese (5 traduzioni al giorno gratis, illimitate con Pro). Traduci schermo legge le app e le pagine cinesi sullo schermo del telefono (5 minuti al giorno gratis). Conserva i cataloghi che hai fotografato: puoi scansionarli di nuovo dalle tue foto in seguito."
+     ]
+    },
+    {
+     "h2": "Cosa portare e come vestirsi",
+     "p": [
+      "Consigli di visitatori esperti ([That’s](https://www.thatsmags.com/china/post/18544/10-tips-to-help-you-survive-the-canton-fair)), validi ancora oggi:"
+     ],
+     "ul": [
+      "Scarpe comode e un piccolo trolley: i padiglioni sono enormi e i cataloghi pesano.",
+      "Tanti biglietti da visita, se possibile con il cinese su un lato.",
+      "Un power bank e qualcosa per prendere appunti, così ricordi quale stand ti ha detto cosa.",
+      "Pranza presto: le code a mezzogiorno sono lunghe.",
+      "Verifica l'azienda dietro uno stand: l'insegna non sempre corrisponde alla società con cui tratterai."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quando si tiene la Fiera di Canton 2027?",
+     "a": "La 141ª Fiera di Canton si tiene dal 15 aprile al 5 maggio 2027 a Guangzhou: fase 1 dal 15 al 19 aprile, fase 2 dal 23 al 27 aprile e fase 3 dal 1° al 5 maggio."
+    },
+    {
+     "q": "Serve un interprete alla Fiera di Canton?",
+     "a": "Non sempre. Molti stand hanno qualcuno che parla un po' d'inglese, e un'app di traduzione che funziona sulle reti cinesi senza VPN copre gran parte delle conversazioni. Per trattative lunghe puoi portare un interprete, che ha bisogno di un badge da interprete richiesto in anticipo dal buyer."
+    },
+    {
+     "q": "Come si registra un buyer straniero alla Fiera di Canton?",
+     "a": "Registrati in anticipo nel Buyer Service System su buyer.cantonfair.org.cn o nell'app Canton Fair (CIEF), poi ritira il badge a Guangzhou con il codice QR, il passaporto originale e un biglietto da visita."
+    },
+    {
+     "q": "Il badge buyer della Fiera di Canton è gratuito?",
+     "a": "Sì. Richiedere, sostituire o rinnovare il badge è gratis, e la fiera dichiara di non aver autorizzato nessuno a vendere servizi per il badge."
+    },
+    {
+     "q": "Serve il visto per la Fiera di Canton?",
+     "a": "Dipende dal passaporto. Potresti entrare senza visto se il tuo Paese è nella lista attuale della Cina, usare il transito senza visto di 240 ore se prosegui verso un Paese terzo, oppure chiedere un visto d'affari (M) con la lettera d'invito della Fiera di Canton. Controlla il sito dell'ambasciata cinese del tuo Paese prima di prenotare."
+    },
+    {
+     "q": "A quale fase della Fiera di Canton conviene andare?",
+     "a": "A quella in cui sono esposti i tuoi prodotti. Nel 2026 la fase 1 era dedicata a manifattura ed elettronica, la fase 2 ad articoli per la casa, mobili e regali e la fase 3 a salute, giocattoli, prodotti per neonati e moda. Controlla l'elenco ufficiale 2027 prima di prenotare."
+    },
+    {
+     "q": "Come vestirsi alla Fiera di Canton?",
+     "a": "Business casual e, soprattutto, scarpe comode: camminerai per ore. Porta biglietti da visita, un power bank e un piccolo trolley per i cataloghi."
+    }
+   ],
+   "toolCta": {
+    "href": "/tools/pinyin-converter/",
+    "title": "Convertitore pinyin gratuito",
+    "text": "Incolla il nome di un prodotto, di un'azienda o il messaggio di un fornitore e rileggilo con l'Hanyu Pinyin sopra ogni carattere. Funziona nel browser e invia il testo solo se premi «Traduci»."
+   },
+   "publishOn": "2027-03-29"
+  }
+ }
 }

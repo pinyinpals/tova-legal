@@ -27,6 +27,7 @@
   }
  },
  "plates": {
+  "boardroom": {"alt": "Boardroom mode tiga arah di Tova dengan penutur bahasa Inggris, Mandarin dan Jepang: 我们同意，但需要折扣 dengan pinyin dan terjemahan Inggris “Agreed — but we need a discount”", "caption": "Tiga orang, tiga bahasa, satu percakapan."},
   "speak": {"alt": "Layar Speak Tova dengan pertanyaan yang terdengar 洗手间在哪里?, pinyin xǐ shǒu jiān zài nǎ lǐ, terjemahan “Toiletnya di mana?” dan tombol Listen", "caption": "Ucapan berbahasa Mandarin tampil dalam bahasa Indonesia, dengan pinyin untuk Anda tirukan."},
   "read_signs": {
    "alt": "Layar kamera Tova diarahkan ke papan merah bertuliskan 欢迎光临, dengan pinyin huān yíng guāng lín di atas setiap karakter dan terjemahan bahasa Indonesia “Selamat datang — silakan masuk” di panel bawah",
@@ -2048,6 +2049,152 @@
     "title": "Konverter pinyin gratis",
     "text": "Tempel teks Mandarin yang sudah bisa Anda salin dan baca dengan Hanyu Pinyin di atas setiap karakter. Berjalan di browser, dan teks hanya dikirim jika Anda menekan Terjemahkan."
   }
-}
-}
+},
+  "canton-fair": {
+   "title": "Panduan Canton Fair 2027 untuk Pembeli Pertama Kali",
+   "metaDesc": "Canton Fair 2027: 15 April – 5 Mei di Guangzhou. Jadwal per fase, pendaftaran pembeli gratis, visa, transportasi, dan bicara dengan pemasok tanpa penerjemah.",
+   "keywords": "Canton Fair 2027, tanggal Canton Fair 2027, tips Canton Fair, pendaftaran Canton Fair, badge Canton Fair, visa Canton Fair, hotel Canton Fair, penerjemah Canton Fair, Pameran Kanton Guangzhou, apakah Canton Fair layak dikunjungi",
+   "breadcrumb": "Canton Fair",
+   "h1": "Canton Fair 2027: panduan untuk pembeli yang baru pertama kali datang",
+   "lede": "Canton Fair musim semi 2027 (sering juga disebut Pameran Kanton) berlangsung dari 15 April sampai 5 Mei di Guangzhou, dalam tiga fase. Berikut yang perlu diurus sebelum berangkat — pendaftaran, badge dan visa — cara menuju aula pameran, serta cara berbicara dengan pemasok, membaca katalog dan menindaklanjuti setelahnya jika Anda tidak bisa bahasa Mandarin.",
+   "steps": [
+    "Daftar lebih dulu secara online sebagai pembeli, dapatkan kode QR, dan minta surat undangan jika visa Anda memerlukannya.",
+    "Ambil badge gratis Anda di Guangzhou dengan kode QR, paspor asli dan kartu nama.",
+    "Datanglah ke fase yang menampilkan produk Anda, dan pakai ponsel untuk berbicara dengan pemasok, membaca katalog dan menindaklanjuti."
+   ],
+   "sections": [
+    {
+     "h2": "Tanggal dan fase Canton Fair 2027",
+     "p": [
+      "China Import and Export Fair ke-141, yaitu Canton Fair, akan digelar di Guangzhou pada **15 April sampai 5 Mei 2027** ([CCTV via Sina](https://finance.sina.cn/2026-11-05/detail-inixsfae6173213.d.html)). Seperti semua sesi belakangan ini, pameran dibagi menjadi tiga fase yang masing-masing menampilkan produk berbeda, dengan jeda pergantian dua hari di antaranya ([pengumuman penyelenggara](https://www.shobserver.cn/sgh/detail?id=4088781))."
+     ],
+     "table": {
+      "head": [
+       "Fase",
+       "Tanggal (2027)",
+       "Yang ditampilkan pada 2026"
+      ],
+      "rows": [
+       [
+        "Fase 1",
+        "15–19 April",
+        "Manufaktur maju: mesin, perkakas dan alat, elektronik dan peralatan rumah tangga, energi baru, otomasi industri"
+       ],
+       [
+        "Fase 2",
+        "23–27 April",
+        "Kehidupan rumah berkualitas: bahan bangunan dan furnitur, perlengkapan rumah, hadiah dan dekorasi"
+       ],
+       [
+        "Fase 3",
+        "1–5 Mei",
+        "Hidup lebih baik: kesehatan dan rekreasi, mainan, bayi dan ibu hamil, fesyen"
+       ]
+      ]
+     },
+     "callout": "Daftar produk tiap fase untuk sesi 2027 diumumkan penyelenggara beberapa minggu sebelum pameran; tema 2026 di atas hanya sebagai gambaran ([pengantar sesi ke-140](https://kr.mofcom.gov.cn/zhxx/art/2026/art_d8dbc67e59824d8591d6a554a175b0bd.html)). Periksa daftar resminya sebelum memesan tiket pesawat untuk satu fase."
+    },
+    {
+     "h2": "Apakah Canton Fair layak dikunjungi?",
+     "p": [
+      "Jika Anda mencari produk fisik, inilah tempat terbesar untuk bertemu langsung dengan produsen China. Sesi musim gugur 2026 didatangi sekitar 352.000 pembeli luar negeri dari 219 negara dan wilayah, dengan lebih dari 32.000 peserta pameran ([People’s Daily](https://en.people.cn/n3/2026/1105/c90000-20515899.html)). Pameran ini layak jika produk Anda ada di satu fase — datanglah ke fase itu — dan jika Anda datang siap membandingkan pemasok, mengumpulkan katalog dan menindaklanjuti setelahnya. Anda akan banyak berjalan kaki dan banyak bercakap, sebagian besar dalam bahasa Mandarin atau bahasa Inggris sederhana."
+     ]
+    },
+    {
+     "h2": "Daftar sebagai pembeli dan ambil badge Anda (gratis)",
+     "ol": [
+      "**Daftar lebih dulu secara online** di Buyer Service System di [buyer.cantonfair.org.cn](https://buyer.cantonfair.org.cn/), atau di aplikasi resminya, **Canton Fair (CIEF)**, yang tersedia dalam bahasa Inggris dan Mandarin ([App Store](https://apps.apple.com/app/id6479602933)). Anda mengunggah foto paspor dan mendapat kode QR.",
+      "**Minta surat undangan** di sistem yang sama jika Anda memerlukannya untuk visa bisnis.",
+      "**Ambil badge Anda** dengan kode QR, paspor asli dan kartu nama. Titik pengambilan badge pernah mencakup Bandara Baiyun, stasiun Guangzhou South, hotel-hotel yang ditunjuk dan kompleks pameran itu sendiri ([panduan pra-pendaftaran Canton Fair](https://cmsfile.cantonfair.org.cn/fileserver/hk/2026-09/202609300929152915391.pdf)).",
+      "**Jangan membayar siapa pun untuk badge.** Pengajuan, penggantian dan perpanjangan badge gratis, dan pihak pameran menyatakan tidak pernah memberi wewenang kepada pihak ketiga untuk menjual layanan badge ([Pemerintah Guangzhou](https://www.gz.gov.cn/guangzhouinternational/the137thcantonfair/content/post_10203823.html))."
+     ]
+    },
+    {
+     "h2": "Visa: tiga cara masuk yang umum",
+     "ul": [
+      "**Masuk bebas visa**, jika paspor Anda ada di daftar bebas visa China. Untuk 2026, kebijakan ini mengizinkan tinggal hingga 30 hari untuk bisnis bagi warga puluhan negara, termasuk sebagian besar Eropa, Australia, Selandia Baru, Inggris dan Kanada ([Konsulat China](https://adelaide.china-consulate.gov.cn/eng/gg_1_1/202511/t20251104_11746678.htm)). Daftar dan tanggal berakhirnya bisa berubah, jadi periksa daftar terbaru di situs kedutaan China di negara Anda sebelum memesan.",
+      "**Transit bebas visa 240 jam**, jika Anda melanjutkan penerbangan ke negara ketiga: warga 57 negara, termasuk Amerika Serikat, boleh tinggal hingga sepuluh hari jika masuk lewat pelabuhan yang ditunjuk seperti Bandara Baiyun Guangzhou, dengan tiket lanjutan yang sudah pasti ([National Immigration Administration](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)).",
+      "**Visa bisnis (M)** dengan surat undangan Canton Fair, yang tercantum di kedutaan-kedutaan China sebagai dokumen undangan yang diterima ([Kedutaan China di Pakistan](https://pk.china-embassy.gov.cn/eng/lsfw/va/202504/t20250428_11606290.htm))."
+     ]
+    },
+    {
+     "h2": "Menuju aula pameran dan cara membayar",
+     "p": [
+      "Pameran digelar di China Import and Export Fair Complex di Pazhou, Distrik Haizhu. Metro Jalur 8 (stasiun Xingangdong) serta Jalur 8 dan 11 (stasiun Pazhou) berhenti di aula pameran, dan gerbang metro Guangzhou menerima tap kartu bank internasional ([Pemerintah Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10768255.html)). Selama pameran, hotel dan bandara menyediakan shuttle gratis ke kompleks pameran ([Southern Daily / newsgd](https://info.newsgd.com/node_73b7112307/72d3fdd0ae.shtml)).",
+      "Untuk pembayaran, Alipay dan WeChat Pay menerima kartu Visa dan Mastercard yang ditautkan oleh pengguna asing ([gov.cn](https://english.www.gov.cn/news/202403/02/content_WS65e26742c6d0868f4e8e4881.html)). Atur dan uji keduanya sebelum berangkat — lihat [daftar periksa perjalanan ke China](/translate/china-travel-checklist/)."
+     ]
+    },
+    {
+     "h2": "Apakah Anda perlu penerjemah di Canton Fair?",
+     "p": [
+      "Banyak peserta pameran punya staf yang bisa sedikit bahasa Inggris, tetapi pembicaraan soal spesifikasi, bahan dan jumlah pesanan minimum lebih lancar dalam bahasa Mandarin. Anda punya tiga pilihan: menyewa juru bahasa, memakai alat penerjemah, atau memakai ponsel.",
+      "Juru bahasa yang Anda bawa sendiri memerlukan badge asisten atau juru bahasa, yang hanya bisa diajukan oleh pembeli luar negeri, paling lambat dua hari sebelum kunjungan; biayanya RMB 300 per hari ditambah RMB 50 untuk badge pada sesi 2026, dan juru bahasa harus punya kualifikasi yang diakui ([Pemerintah Guangzhou](https://www.gz.gov.cn/guangzhouinternational/Canton%20Fair/content/post_10759981.html)).",
+      "Ponsel Anda bisa menangani sebagian besar percakapan di stan jika aplikasinya berfungsi di jaringan China tanpa VPN — banyak penerjemah tidak bisa (lihat [apakah Google Translate bisa dipakai di China?](/translate/china-no-vpn/)). Dengan Tova Anda bisa:"
+     ],
+     "ul": [
+      "**Bicara dua arah**: Anda berbicara dalam bahasa Inggris, pemasok mendengar dan membaca dalam bahasa Mandarin, lalu membalas.",
+      "**Ajak rekan kerja ikut serta**: Boardroom mode (Pro) menerjemahkan antara tiga orang dalam tiga bahasa sekaligus.",
+      "**Tetap formal**: Business mode (Pro) memakai bentuk sopan 您, cocok untuk negosiasi.",
+      "**Baca apa yang mereka berikan**: arahkan kamera ke katalog, daftar harga, kartu nama atau papan stan untuk melihat artinya, dengan pinyin di atas setiap karakter agar Anda bisa mengucapkan kembali nama produk atau perusahaan.",
+      "**Berkeliling Guangzhou**: kota ini berbahasa Kanton, dan Tova bisa berbicara dan menulis bahasa Kanton dengan Jyutping untuk taksi dan restoran; saat makan malam dengan pemasok, Explain this menu (Pro) menjelaskan hidangannya."
+     ]
+    },
+    {
+     "h2": "Setelah pameran: menindaklanjuti pemasok",
+     "p": [
+      "Pemasok yang Anda temui mungkin memberi kontak WeChat untuk tindak lanjut. Dengan Tova Keyboard Anda bisa menulis pesan dalam bahasa Inggris di dalam WeChat dan mengirimnya dalam bahasa Mandarin, dengan satu baris yang menunjukkan arti teks Mandarinnya (5 terjemahan per hari gratis, tanpa batas dengan Pro). Screen translate membaca aplikasi dan halaman berbahasa Mandarin di layar ponsel Anda (5 menit per hari gratis). Simpan katalog yang Anda foto: Anda bisa memindainya lagi dari galeri foto nanti."
+     ]
+    },
+    {
+     "h2": "Apa yang perlu dibawa dan dipakai",
+     "p": [
+      "Saran dari pengunjung berpengalaman ([That’s](https://www.thatsmags.com/china/post/18544/10-tips-to-help-you-survive-the-canton-fair)), yang masih relevan hingga kini:"
+     ],
+     "ul": [
+      "Sepatu yang nyaman dan tas troli kecil: aulanya sangat luas dan katalog itu berat.",
+      "Kartu nama yang banyak, kalau bisa dengan bahasa Mandarin di satu sisi.",
+      "Power bank dan sarana untuk mencatat, agar Anda ingat stan mana mengatakan apa.",
+      "Makan lebih awal: antrean makan siang panjang.",
+      "Periksa perusahaan di balik sebuah stan: papan namanya tidak selalu sama dengan perusahaan yang akan Anda ajak bertransaksi."
+     ]
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kapan Canton Fair 2027 diadakan?",
+     "a": "Canton Fair ke-141 berlangsung dari 15 April sampai 5 Mei 2027 di Guangzhou: Fase 1 pada 15–19 April, Fase 2 pada 23–27 April dan Fase 3 pada 1–5 Mei."
+    },
+    {
+     "q": "Apakah saya perlu penerjemah di Canton Fair?",
+     "a": "Tidak selalu. Banyak stan punya staf yang bisa sedikit bahasa Inggris, dan aplikasi penerjemah yang berfungsi di jaringan China tanpa VPN bisa menangani sebagian besar percakapan. Untuk negosiasi panjang Anda bisa membawa juru bahasa, yang memerlukan badge juru bahasa yang diajukan pembeli sebelumnya."
+    },
+    {
+     "q": "Bagaimana cara mendaftar Canton Fair sebagai pembeli asing?",
+     "a": "Daftar lebih dulu di Buyer Service System di buyer.cantonfair.org.cn atau di aplikasi Canton Fair (CIEF), lalu ambil badge Anda di Guangzhou dengan kode QR, paspor asli dan kartu nama."
+    },
+    {
+     "q": "Apakah badge pembeli Canton Fair gratis?",
+     "a": "Ya. Pengajuan, penggantian dan perpanjangan badge gratis, dan pihak pameran menyatakan tidak memberi wewenang kepada siapa pun untuk menjual layanan badge."
+    },
+    {
+     "q": "Apakah perlu visa untuk ke Canton Fair?",
+     "a": "Tergantung paspor Anda. Anda mungkin bisa masuk bebas visa jika negara Anda ada di daftar China yang berlaku, memakai transit bebas visa 240 jam jika melanjutkan penerbangan ke negara ketiga, atau mengajukan visa bisnis (M) dengan surat undangan Canton Fair. Periksa situs kedutaan China di negara Anda sebelum memesan."
+    },
+    {
+     "q": "Fase Canton Fair mana yang sebaiknya saya datangi?",
+     "a": "Fase yang menampilkan produk Anda. Pada 2026, Fase 1 untuk manufaktur dan elektronik, Fase 2 untuk barang rumah tangga, furnitur dan hadiah, dan Fase 3 untuk kesehatan, mainan, produk bayi dan fesyen. Periksa daftar resmi 2027 sebelum memesan."
+    },
+    {
+     "q": "Pakaian apa yang cocok untuk ke Canton Fair?",
+     "a": "Bisnis kasual dan, yang terpenting, sepatu yang nyaman: Anda akan berjalan berjam-jam. Bawa kartu nama, power bank dan tas troli kecil untuk katalog."
+    }
+   ],
+   "toolCta": {
+    "href": "/tools/pinyin-converter/",
+    "title": "Konverter pinyin gratis",
+    "text": "Tempel nama produk, nama perusahaan atau pesan dari pemasok, lalu baca dengan Hanyu Pinyin di atas setiap karakter. Berjalan di browser Anda; teks hanya dikirim jika Anda menekan Terjemahkan."
+   },
+   "publishOn": "2027-04-10"
+  }
+ }
 }
