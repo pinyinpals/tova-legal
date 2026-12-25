@@ -9069,5 +9069,1397 @@
       "cantonese-jyutping",
       "chinese-menu"
     ]
+  },
+  {
+    "slug": "chinese-apps-in-english",
+    "publishOn": "2027-05-31",
+    "title": "Chinese Apps in English: Taobao, Meituan, DiDi and More",
+    "metaDesc": "Which Chinese apps have English — Alipay, WeChat, DiDi, Meituan, Dianping, Taobao, RedNote, Amap, 12306 — where to switch it on, and what to do when they don’t.",
+    "keywords": "Chinese apps in English, Taobao English version, Meituan in English, how to use DiDi in English, Xiaohongshu English, RedNote English, Dianping English, Amap English, 12306 English, best apps for China travel, WeChat translate mini program",
+    "breadcrumb": "Chinese apps in English",
+    "h1": "Using Chinese apps in English: what works for visitors",
+    "lede": "China runs on a handful of apps: Alipay and WeChat to pay, DiDi for taxis, Meituan for food delivery, Dianping for reviews, Taobao for shopping, Xiaohongshu for tips, Amap for directions and 12306 for trains. Some now have a proper English version, some translate on request, and some are still Chinese only. Here is which is which, where the language setting is, and what to do when an app won’t switch.",
+    "query": "Chinese apps in English",
+    "updated": "2026-12-25",
+    "type": "howto",
+    "tested": false,
+    "steps": [
+      "Install Alipay, WeChat, DiDi, Amap and Trip.com at home, switch each to English and link your card while you can still receive texts on your usual number.",
+      "Open Meituan, Dianping or Taobao inside Alipay or WeChat where you can, and use the app’s own translate button on the Chinese pages.",
+      "When a screen stays in Chinese, start Tova’s Screen translate over it, or screenshot it and open the screenshot in Tova’s Camera tab."
+    ],
+    "sections": [
+      {
+        "h2": "The short answer",
+        "p": [
+          "As of late 2026, **Alipay, DiDi, Amap and 12306** have an English interface, and **Trip.com** works in English. **WeChat** can be switched to English and can translate messages and most mini-program pages. **Dianping and RedNote (Xiaohongshu)** list English among their languages on the App Store, but most of what you read in them is written by Chinese users in Chinese. **Taobao** only offers English to accounts set to regions such as Hong Kong, Macao or Singapore, and **Meituan** is still, in practice, a Chinese app.",
+          "Paying is easier than reading. Alipay and WeChat Pay both accept foreign cards, and almost everything else on this page — food delivery, taxis, ticket mini-programs — pays through one of those two. The table sums it up; each app has its own section below."
+        ],
+        "table": {
+          "head": [
+            "App",
+            "What it’s for",
+            "English?",
+            "Easiest way in for a visitor"
+          ],
+          "rows": [
+            [
+              "Alipay 支付宝",
+              "Paying, plus taxis, tickets and food inside it",
+              "Yes, 16 languages",
+              "The app, with a foreign card linked"
+            ],
+            [
+              "WeChat 微信",
+              "Messages, paying, mini-programs",
+              "Yes, plus a translate button",
+              "The app; mini-programs via ··· → Translate"
+            ],
+            [
+              "DiDi 滴滴出行",
+              "Taxis and ride-hailing",
+              "Yes",
+              "The DiDi app, or DiDi inside Alipay"
+            ],
+            [
+              "Meituan 美团",
+              "Food delivery, bikes, deals",
+              "Not in practice",
+              "Meituan inside Alipay or WeChat, translated"
+            ],
+            [
+              "Dianping 大众点评",
+              "Restaurant reviews and deals",
+              "Interface yes, reviews mostly Chinese",
+              "The app, with screen translation for reviews"
+            ],
+            [
+              "Taobao 淘宝",
+              "Online shopping",
+              "Only for some regions",
+              "Screen translation"
+            ],
+            [
+              "Xiaohongshu 小红书 (RedNote)",
+              "Travel tips, photos, reviews",
+              "Interface yes, built-in translate",
+              "The app"
+            ],
+            [
+              "Amap 高德地图",
+              "Maps, transit, taxis",
+              "Yes, 16 languages",
+              "The international version from your home app store"
+            ],
+            [
+              "12306 铁路12306",
+              "Official train tickets",
+              "Yes",
+              "The app or 12306.cn/en, or Trip.com"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Apps to install before you fly",
+        "plain": true,
+        "p": [
+          "Do this at home. Most of these apps send a code by text or voice call when you sign up, and on Android, Google Play can’t be reached from mainland China, so an app you forgot is hard to add later. Our [China travel checklist](/translate/china-travel-checklist/) has the rest of the setup."
+        ],
+        "apps": [
+          {
+            "icon": "alipay",
+            "name": "Alipay",
+            "text": "Pay with a foreign card, and open DiDi, Meituan and ticket services without installing them."
+          },
+          {
+            "icon": "wechat",
+            "name": "WeChat",
+            "text": "How hotels, hosts and drivers will contact you. WeChat Pay is a second way to pay."
+          },
+          {
+            "icon": "didi",
+            "name": "DiDi",
+            "text": "Taxis in English, with in-app chat that translates between you and the driver."
+          },
+          {
+            "icon": "amap",
+            "name": "Amap",
+            "text": "China’s most used map, now with English place names. Google Maps is blocked."
+          },
+          {
+            "icon": "tripcom",
+            "name": "Trip.com",
+            "text": "Trains, hotels and flights in English, paid with a foreign card."
+          },
+          {
+            "icon": "tova",
+            "name": "Tova Translate",
+            "text": "Our own app. Screen translate reads Chinese apps on your screen in English, and Tova Keyboard writes your messages in Chinese."
+          }
+        ]
+      },
+      {
+        "h3": "The Chinese words for the language setting",
+        "p": [
+          "In an app that opens in Chinese, the language switch is usually under **Me → Settings → General**. These are the words to look for; the menu names differ slightly from app to app."
+        ],
+        "table": {
+          "head": [
+            "Look for",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "我的",
+              "wǒ de",
+              "Me (the profile tab)"
+            ],
+            [
+              "设置",
+              "shèzhì",
+              "Settings (often a gear icon)"
+            ],
+            [
+              "通用",
+              "tōngyòng",
+              "General"
+            ],
+            [
+              "语言 / 多语言",
+              "yǔyán / duō yǔyán",
+              "Language / Multi-language"
+            ],
+            [
+              "国家/地区",
+              "guójiā / dìqū",
+              "Country / region"
+            ],
+            [
+              "英文 / English",
+              "Yīngwén",
+              "English"
+            ],
+            [
+              "翻译",
+              "fānyì",
+              "Translate"
+            ],
+            [
+              "保存 / 确定",
+              "bǎocún / quèdìng",
+              "Save / OK"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Alipay: in English, and the way into other apps",
+        "p": [
+          "Alipay is the app to set up first. It accepts international cards including Visa and Mastercard ([Shanghai government, March 2024](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240319/54f54d7686b44fafbb7ff24060f75a25.html)), and foreigners can open it with an overseas phone number ([People’s Daily, via the People’s Bank of China](https://www.pbc.gov.cn/en/3688006/5275451/5275458/2025080817515864625/index.html)). Since 2024 the app itself, including scan-to-pay, has been available in 16 languages, among them English, French, German, Japanese, Korean, Spanish, Thai and Arabic ([Beijing government, August 2024](https://english.beijing.gov.cn/latest/news/202408/t20240825_3781045.html)).",
+          "Its translation covers more than the menus: ride-hailing, hotel booking, attraction tickets, public transport and exchange rates are all included ([People’s Daily](https://www.pbc.gov.cn/en/3688006/5275451/5275458/2025080817515864625/index.html)). For mini-programs that stay in Chinese, turn on the floating translate button under **Me → Settings → General → Translation Tool**, then tap it on any Chinese page ([City News Service, June 2025](https://www.citynewsservice.cn/articles/cns/explainer-your-guide-to-wechat-alipay-mini-program-translation-tools-zmz8x6qm)).",
+          "The useful part for visitors is that Alipay opens other companies’ services as mini-programs. Search inside Alipay for **滴滴出行** (DiDi), **美团** (Meituan) or a city’s metro, and they open without a separate download, a separate account or a separate card."
+        ]
+      },
+      {
+        "h2": "WeChat: switch the language, translate the rest",
+        "p": [
+          "WeChat is the one app everyone you meet will ask for. Its language is under **Me → Settings → General → Language**, and the same screen has **Translation**, which controls its built-in translator ([City News Service, June 2025](https://www.citynewsservice.cn/articles/cns/explainer-your-guide-to-wechat-alipay-mini-program-translation-tools-zmz8x6qm)). To read a Chinese message, long-press it and choose the translate option from the menu.",
+          "Since October 2024 WeChat mini-programs — the small apps restaurants, museums and shops run inside WeChat — have a translate button: tap **···** at the top right of the mini-program and choose **Translate** to switch the page to English ([City News Service](https://www.citynewsservice.cn/articles/cns/explainer-your-guide-to-wechat-alipay-mini-program-translation-tools-zmz8x6qm)). It translates the text on the page; words that are part of a picture, such as a photographed menu, stay as they are.",
+          "Weixin Pay (WeChat Pay) accepts cards issued by Visa, Mastercard, American Express, Discover, JCB, Diners Club and UnionPay. Since March 2026 every payment under 200 yuan made with an international card is free of the usual 3% fee, and first-time card users get the fee waived on payments under 1,000 yuan for 60 days ([Beijing government, March 2026](https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html)). One limit worth knowing: a foreign card can’t be used for red packets or transfers to friends, only for paying ([The Paper, 2024](https://www.thepaper.cn/newsDetail_forward_28272732))."
+        ]
+      },
+      {
+        "h2": "DiDi: how to use it in English",
+        "p": [
+          "DiDi is China’s main ride-hailing app, and the version on international app stores, **DiDi China: Ride Hailing**, was made for visitors. Its listing promises an English interface, sign-up with a phone number from any country, payment by international bank card, 24-hour English customer service in the app, and chat with the driver that translates between English and Chinese both ways. It covers mainland China and Hong Kong ([App Store listing, read December 2026](https://apps.apple.com/app/id554499054)).",
+          "You can also book a DiDi from inside Alipay by searching 滴滴出行, which needs no new account. In 2024 that mini-program was only partly translated, and one visitor in Shanghai gave up on it and installed the DiDi app instead ([The Paper](https://www.thepaper.cn/newsDetail_forward_28272732)). If you will take more than a couple of rides, install the app.",
+          "Whichever you use, set the destination by searching the place name in Chinese if you can: an English name may not find the right place. Copy the Chinese name from your booking confirmation or from Amap. The driver usually calls or messages when they arrive; the app’s chat translates, a phone call doesn’t."
+        ]
+      },
+      {
+        "h3": "Taxi phrases",
+        "table": {
+          "head": [
+            "Say or show",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "我在门口",
+              "wǒ zài ménkǒu",
+              "I’m at the entrance"
+            ],
+            [
+              "我马上到",
+              "wǒ mǎshàng dào",
+              "I’ll be right there"
+            ],
+            [
+              "请在这里停",
+              "qǐng zài zhèlǐ tíng",
+              "Please stop here"
+            ],
+            [
+              "我不会说中文",
+              "wǒ bú huì shuō Zhōngwén",
+              "I don’t speak Chinese"
+            ],
+            [
+              "请发文字消息",
+              "qǐng fā wénzì xiāoxi",
+              "Please send a text message"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Meituan in English: food delivery for visitors",
+        "p": [
+          "Meituan is how most people in China order food, book bikes and buy restaurant deals. Its App Store listing now names English among its languages ([App Store, read December 2026](https://apps.apple.com/app/id423084029)), but when reporters checked in Shanghai in 2024 the app had no English or other language option in its settings, ([The Paper, 2024](https://www.thepaper.cn/newsDetail_forward_28272732)). A review on its own App Store page puts it plainly: you need to know Chinese to use it.",
+          "The route that works is Meituan inside Alipay or WeChat. In Alipay, search **美团**, turn on Alipay’s translation tool and tap the floating button to turn the page into English ([City News Service, June 2025](https://www.citynewsservice.cn/articles/cns/explainer-your-guide-to-wechat-alipay-mini-program-translation-tools-zmz8x6qm)); in WeChat, use **··· → Translate**. You pay with the card you have already linked to Alipay or WeChat.",
+          "Delivery addresses are the hard part. A rider needs a Chinese address and will often call. Ask your hotel to write the address for you in Chinese, save it in the app, and add your room number. The phrases below cover the rest."
+        ]
+      },
+      {
+        "h3": "Food delivery phrases",
+        "table": {
+          "head": [
+            "Say or show",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "请帮我写一下酒店地址",
+              "qǐng bāng wǒ xiě yíxià jiǔdiàn dìzhǐ",
+              "Please write the hotel address for me"
+            ],
+            [
+              "外卖",
+              "wàimài",
+              "Food delivery"
+            ],
+            [
+              "放在前台",
+              "fàng zài qiántái",
+              "Leave it at the front desk"
+            ],
+            [
+              "不要辣",
+              "bú yào là",
+              "Not spicy"
+            ],
+            [
+              "少辣",
+              "shǎo là",
+              "A little spicy"
+            ],
+            [
+              "我在大堂等",
+              "wǒ zài dàtáng děng",
+              "I’ll wait in the lobby"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Dianping in English: reviews and restaurant deals",
+        "p": [
+          "Dianping (大众点评) is China’s restaurant review app, run by Meituan. On international app stores it appears as **Dianping: Discover Good Places**, and its listing names English, Japanese, Korean and both Chinese scripts as its languages ([App Store, read December 2026](https://apps.apple.com/app/id351091731)). Look for the language option (语言, yǔyán) in its settings.",
+          "The reviews are a different matter. They are written by Dianping’s users, almost all of them Chinese, and photos of menus and signs stay in Chinese whatever the setting. Read them with a screen translator (see below), or screenshot a menu photo and open it in a camera translator. The [Chinese menu guide](/translate/chinese-menu/) teaches the forty-odd characters that do most of the work on a menu."
+        ]
+      },
+      {
+        "h2": "Is there an English version of Taobao?",
+        "p": [
+          "Yes, but not for a mainland China account. Taobao launched an English interface for Singapore in September 2024, with Malaysia next, though CNBC found the translations often literal ([CNBC, via NBC New York](https://www.nbcnewyork.com/news/business/money-report/alibabas-taobao-shopping-app-launches-ai-powered-english-version-in-singapore-jumps-to-first-place-in-apples-app-store/5791922/)). In February 2025 it added English for accounts set to Hong Kong or Macao, under **Me → Settings → country/region, language and currency**; users in mainland China and Taiwan were left out ([Macao News, February 2025](https://macaonews.org/news/greater-bay-area/taobao-e-commerce-english-language-option/)).",
+          "So the English option depends on the region your account is set to, and changing the region also changes where Taobao delivers and in which currency. For a visitor who wants something sent to a hotel in China, the practical way is to keep the Chinese interface and read it with screen translation, or to ask your hotel’s front desk for help with the address."
+        ]
+      },
+      {
+        "h2": "Xiaohongshu (RedNote) in English",
+        "p": [
+          "Xiaohongshu, known in English as RedNote, is where Chinese travellers share restaurant finds, photo spots and queue warnings, so it is worth a look even if you can’t read it. Its App Store listing names English and 11 more languages for the interface ([App Store, read December 2026](https://apps.apple.com/us/app/rednote/id741292507)), and in January 2025 it added a built-in translator for posts and comments, between Chinese and English and other languages ([TechNode, January 2025](https://technode.com/2025/01/20/xiaohongshu-rolls-out-ai-powered-translation-feature-likely-using-gpt-4/)).",
+          "Text inside photos — the most common way people post a menu or a price list — isn’t covered by that translator. Screenshot the photo and open it in a camera translator to read it. To search, type the place name in Chinese: 上海 美食 (Shànghǎi měishí, Shanghai food) finds far more than the English."
+        ]
+      },
+      {
+        "h2": "Amap in English: maps and taxis",
+        "p": [
+          "Google Maps is blocked in mainland China, and Amap (高德地图, Gāodé Dìtú) is the map most people there use. In January 2025 it released an English version for international visitors on overseas app stores, with English names for sights, restaurants and hotels and lane-level navigation ([Shanghai government, January 2025](https://english.shanghai.gov.cn/en-InFocus/20250123/78d115a256af4c29a607b3d326ac2d8a.html)). In July 2025 it added 14 more languages, plus walking, cycling and public-transport directions and an English ride-hailing screen that books cars from several companies at once ([Shanghai government, July 2025](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250711/8f2fcf3c6b624a56a6b2c0d8152ea2f2.html)).",
+          "Download it from your home app store before you go; on the US App Store it is listed as **AMap Global** ([App Store](https://apps.apple.com/app/id461703208)). On an iPhone, Apple Maps also works in China."
+        ]
+      },
+      {
+        "h2": "Train tickets: 12306 and Trip.com",
+        "p": [
+          "The official railway app, **铁路12306**, lists English and Simplified Chinese ([App Store](https://apps.apple.com/us/app/铁路12306/id564818797)). It opens in Chinese: tap **我的** (Me), the settings icon at the top right, then **Language Settings** and English. To register, scan or type your passport details, name surname first, activate the account from the email it sends, and complete identity verification; if that fails, re-upload a photo of your passport and one of you holding it, or verify in person at a station ([MTR High Speed Rail guide](https://www.highspeed.mtr.com.hk/en/latest-news/ticketing-via-12306-account-registration.html)). The [12306 English website](https://www.12306.cn/en/index.html) books the same trains.",
+          "Trip.com also sells Chinese train tickets in English. Its app comes in English and 24 other languages and takes credit and debit cards, PayPal, Google Pay and Apple Pay ([App Store listing, read December 2026](https://apps.apple.com/us/app/trip-com-hotels-flights-trains/id681752345)). Either way the ticket is tied to your passport, so book with the number of the passport you will carry and have it with you at the station. Since November 2023 passport holders can verify their details online on 12306 instead of at a station counter ([Beijing government, November 2023](https://english.beijing.gov.cn/latest/news/202311/t20231130_3328877.html)). Big cities have several stations with near-identical names; the [train stations guide](/translate/chinese-train-stations/) shows how to tell them apart."
+        ]
+      },
+      {
+        "h2": "When an app stays in Chinese: screen translate and the camera",
+        "p": [
+          "Some screens won’t switch, whatever you try: a Meituan shop page, a Taobao product, a Dianping review, a ticket mini-program, a form at a hotel. You need a translator that reads the screen itself. Tova has two ways to do it."
+        ],
+        "ol": [
+          "**Screen translate.** In Tova, go to **Settings → Translate any screen** and start it. On iPhone a small window floats over the app you are using and shows the part of the screen under it in English, line by line. On Android a bubble lays the English over each line. Scroll the Chinese app as normal. It reads Chinese, Japanese, Korean and English, needs a connection, and sends only the recognised text for translation, not a picture of your screen. Five minutes a day are free; unlimited with Tova Pro.",
+          "**Screenshot and Camera.** Take a screenshot, open Tova’s **Camera** tab and pick it from your photos. Every line comes back in English with Hanyu Pinyin above each character, so you can also say a dish or a street name out loud. This works offline too, and it is the way to read text inside photos, such as a menu someone posted on Dianping or Xiaohongshu.",
+          "**Typing back.** When a driver, a host or a restaurant messages you in WeChat, switch to **Tova Keyboard**, type your answer in English and send it in Chinese. A “Means:” line shows what the Chinese says before you send, and **Translate copied** reads a copied message into your language. Five translations a day are free."
+        ]
+      },
+      {
+        "p": [
+          "Google Translate can’t reach its servers in mainland China without a VPN; Tova’s can, and when there is no signal it translates on the phone. [Translating in China without a VPN](/translate/china-no-vpn/) explains what works there and what doesn’t."
+        ]
+      },
+      {
+        "h2": "A one-stop option in Beijing",
+        "p": [
+          "If Beijing is on your route, the city launched **GO BEIJING** in April 2026: one platform in 16 languages with 39 services for visitors, including ride-hailing, attraction tickets, hotel booking, multilingual navigation, card payments and tax refunds ([Beijing government, April 2026](https://english.beijing.gov.cn/specials/paymentservices/news/202604/t20260430_4624215.html)). It doesn’t replace the apps above, but it gathers many visitor services in one place."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there an English version of Taobao?",
+        "a": "Only for some regions. Taobao added English for Singapore in 2024 and for accounts set to Hong Kong or Macao in February 2025, under Settings → country/region, language and currency. Accounts in mainland China and Taiwan don’t get it, so most visitors in China read Taobao with a screen translator."
+      },
+      {
+        "q": "Can I use Meituan in English?",
+        "a": "Not reliably in the Meituan app itself. The way in is Meituan inside Alipay or WeChat: search 美团, then use Alipay’s floating translate button or WeChat’s ··· → Translate to read the pages in English. You pay with the card linked to Alipay or WeChat."
+      },
+      {
+        "q": "How do I use DiDi in English?",
+        "a": "Install DiDi China: Ride Hailing from your home app store. It has an English interface, accepts phone numbers from any country and international bank cards, has English customer service, and translates chat with the driver. You can also book DiDi inside Alipay by searching 滴滴出行, though that version is less fully translated."
+      },
+      {
+        "q": "Is Xiaohongshu (RedNote) available in English?",
+        "a": "The interface is: its App Store listing names English and 11 more languages. Since January 2025 it also translates posts and comments. Text inside photos isn’t translated, so screenshot those and read them with a camera translator."
+      },
+      {
+        "q": "Does Dianping have an English version?",
+        "a": "Yes, the interface can be set to English, Japanese or Korean. The reviews are written by Chinese users in Chinese, and menu photos stay in Chinese, so you still need a translator for the most useful part."
+      },
+      {
+        "q": "What are the best apps for travelling in China?",
+        "a": "Alipay to pay (and to open DiDi and Meituan), WeChat to message and pay, DiDi for taxis, Amap for directions, Trip.com or 12306 for trains, and a translator that works in China without a VPN. Install and set them up before you fly."
+      },
+      {
+        "q": "Can foreigners use Alipay and WeChat Pay?",
+        "a": "Yes. Both let visitors link foreign cards such as Visa and Mastercard and sign up with an overseas phone number. Since March 2026 WeChat Pay charges no fee on international card payments under 200 yuan."
+      }
+    ],
+    "toolCta": {
+      "href": "/tools/pinyin-converter/",
+      "title": "Free pinyin converter",
+      "text": "Paste a shop name, an address or a message from a driver and read it back with Hanyu Pinyin above each character. Runs in your browser; your text is sent only if you press Translate."
+    },
+    "images": [
+      {
+        "plate": "screen_ios",
+        "after": 14
+      },
+      {
+        "plate": "keyboard",
+        "after": 14
+      }
+    ],
+    "related": [
+      "china-travel-checklist",
+      "order-food-in-china",
+      "china-no-vpn",
+      "chinese-train-stations",
+      "best-translator-app-for-china"
+    ]
+  },
+  {
+    "slug": "translate-wechat-messages",
+    "publishOn": "2027-06-03",
+    "title": "How to Translate WeChat Messages: Chat, Voice, Images",
+    "metaDesc": "Use WeChat’s own Translate button, auto-translation and voice-to-text, switch the app to English, and reply in Chinese even if you can’t write a character.",
+    "keywords": "how to translate WeChat messages, WeChat translate not working, translate WeChat voice message, how to change WeChat to English, reply in Chinese on WeChat, WeChat auto translate, translate WeChat images, WeChat mini program English",
+    "breadcrumb": "Translate WeChat messages",
+    "h1": "How to translate WeChat messages when you don’t read Chinese",
+    "lede": "WeChat has its own translator: long-press a message and tap Translate, or turn on automatic translation and every incoming message arrives in your language. Here is how that works for text, voice messages, images and Moments, what to do when Translate does not appear, and how to reply in Chinese when you cannot write it.",
+    "query": "how to translate WeChat messages",
+    "updated": "2026-12-25",
+    "type": "howto",
+    "tested": false,
+    "steps": [
+      "Set WeChat to English in Me → Settings → General → Language, so its translations come out in English.",
+      "Long-press a Chinese message and tap Translate, or turn on automatic translation in Settings → General → Translation.",
+      "To reply, write in English with Tova Keyboard, check the “Means:” line, tap Replace and send the Chinese."
+    ],
+    "sections": [
+      {
+        "h2": "The short answer",
+        "p": [
+          "WeChat translates messages itself. **Long-press a message and tap Translate**, and the translation appears under the original, in the language your WeChat is set to ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11915214137487)). Since version 8.0.56 you can also turn on **automatic translation** in **Settings → General → Translation**, so incoming messages are translated without a long-press ([Guangdong’s newsgd.com, July 2025](https://info.newsgd.com/node_9c0fe5b9f4/c4298116c2.shtml)).",
+          "So the first thing to check is your interface language: if WeChat is in Chinese, it will not translate Chinese for you. Voice messages can be turned into text, images can be read with a camera translator, and Moments posts have their own Translate option. What WeChat does not translate is the pages inside it, such as mini-programs and many official-account menus. Those, and replying in Chinese, are covered further down."
+        ]
+      },
+      {
+        "h2": "Translate one message",
+        "ol": [
+          "**Open the chat** and find the message in Chinese.",
+          "**Press and hold the message.** A menu appears above it.",
+          "**Tap Translate.** The translation appears under the original, in your WeChat interface language ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11915214137487)).",
+          "**To change the language,** long-press the translated message and tap **Change Language**, then pick another one ([newsgd.com](https://info.newsgd.com/node_9c0fe5b9f4/c4298116c2.shtml))."
+        ],
+        "p": [
+          "If **Translate** is missing from the menu, the message is probably already in your interface language: WeChat’s Chinese help page says the option (翻译, fānyì) does not appear in that case ([WeChat Help Center, Chinese](https://cs.help.wechat.com/hc/zh-cn/articles/11917597845007)). The English version of the same page calls the menu item **Convert to Text** ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11917597845007-How-to-Translate-a-Message-in-a-Chat)), so look for either label."
+        ]
+      },
+      {
+        "h2": "Turn on automatic translation",
+        "p": [
+          "Long-pressing every message gets old in a busy group. In WeChat 8.0.56 or later, go to **Me → Settings → General → Translation**, switch it on and choose your language. Incoming messages in another language are then translated as they arrive ([newsgd.com, July 2025](https://info.newsgd.com/node_9c0fe5b9f4/c4298116c2.shtml); [Guangming Daily, March 2025](https://m.gmw.cn/2025-03/31/content_1304004218.htm), which gives the Chinese label 自动翻译聊天中收到的消息, “automatically translate messages received in chats”).",
+          "Two limits: a message already in your chosen language is left alone, and the feature only covers messages you receive, not what you type. If you do not see **Translation** under **General**, update WeChat from the App Store or Google Play first."
+        ]
+      },
+      {
+        "h2": "How to change WeChat to English",
+        "p": [
+          "WeChat’s translations go into the language its menus are in, so set the interface language first. Go to **Me → Settings → General → Language** and pick English ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11975692045071)). If your WeChat is already in Chinese, the same path is 我 → 设置 → 通用 → 多语言:"
+        ],
+        "table": {
+          "head": [
+            "Chinese label",
+            "Pinyin",
+            "English"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "我",
+              "wǒ",
+              "Me (the tab at the bottom right)"
+            ],
+            [
+              "设置",
+              "shèzhì",
+              "Settings"
+            ],
+            [
+              "通用",
+              "tōngyòng",
+              "General"
+            ],
+            [
+              "多语言",
+              "duō yǔyán",
+              "Language"
+            ],
+            [
+              "翻译",
+              "fānyì",
+              "Translate / Translation"
+            ],
+            [
+              "转文字",
+              "zhuǎn wénzì",
+              "Convert to Text"
+            ]
+          ]
+        }
+      },
+      {
+        "p": [
+          "Not every language is offered. WeChat dropped Hebrew, Hindi and Polish as interface languages from version 6.6.2, and accounts that used them were moved to English ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11900978866575)). If yours is not listed, choose English and translate from there."
+        ]
+      },
+      {
+        "h2": "Translate a WeChat voice message",
+        "p": [
+          "Voice messages are everywhere in WeChat, and they are the hardest part for a visitor: up to 60 seconds of fast speech ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11915240382863)). The route is to turn the voice into text first, then translate the text."
+        ],
+        "ul": [
+          "**A voice message you received:** press and hold it and look for **Convert to Text** (转文字). The words appear under the bubble.",
+          "**If the text comes out in Chinese,** copy it and translate it: paste it into a translator, or use Tova Keyboard’s **Translate copied** button described below.",
+          "**Your own voice message:** while holding **Hold to Talk**, slide your finger up and to the right and let go, and WeChat converts what you said to text before sending ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11917834863247))."
+        ]
+      },
+      {
+        "p": [
+          "Voice-to-text has limits. WeChat’s help page says conversion while recording supports only Mandarin, English and Cantonese ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11917834863247)). In December 2026 WeChat added transcription for 14 groups of Chinese dialects, including Min, Xiang, Hakka and Cantonese, covering 171 cities and areas ([Guangming Daily, 14 December 2026](https://m.gmw.cn/2026-12/14/content_1304594945.htm)). Even so, a noisy, rambling clip will come back patchy. The simplest fix is social: ask for text."
+        ],
+        "callout": "**Ask for text instead.** 可以打字吗？(kěyǐ dǎzì ma?, “Can you type it?”) is a normal thing to send. Most people will switch to text for you."
+      },
+      {
+        "h2": "Translate images and screenshots in a chat",
+        "p": [
+          "Photos of menus, tickets and notices arrive as images. To read the text in one:"
+        ],
+        "ol": [
+          "**Save the image** from the chat, or take a screenshot.",
+          "**Open Tova, go to the Camera tab and pick it from your photos.** Each line comes back in English with pinyin above every character.",
+          "**Zoom in on one part** and tap **Translate this view**, or use **Crop & Translate** for a single line, such as a dish name or a station you need to say out loud."
+        ]
+      },
+      {
+        "h2": "Moments and articles",
+        "p": [
+          "In Moments, long-press the text of a post or a comment and tap **Translate**. It goes into your interface language, and nothing happens if the post is already in that language ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11973315926287)).",
+          "Articles from official accounts are web pages, not messages. Screenshot the part you need and open it in the Camera tab, or use Screen translate (below) to read the article as you scroll."
+        ]
+      },
+      {
+        "h2": "When WeChat Translate isn’t working",
+        "ul": [
+          "**Your WeChat is in the same language as the message.** The Translate option does not appear when a message matches your interface language ([WeChat Help Center, Chinese](https://cs.help.wechat.com/hc/zh-cn/articles/11917597845007)). If your WeChat is in Chinese, switch it to English.",
+          "**Your app is out of date.** Automatic translation needs 8.0.56 or later ([newsgd.com](https://info.newsgd.com/node_9c0fe5b9f4/c4298116c2.shtml)). Update WeChat from the App Store or Google Play and try again.",
+          "**The words are inside a picture.** Text in an image, a sticker or a file is not a text message. Save it or take a screenshot and read it with a camera translator, as above.",
+          "**It needs a connection.** WeChat uses translation services in the cloud ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/11975646622863)), so on a weak signal translations may not load. Try again on Wi-Fi.",
+          "**The translation makes no sense.** Slang, typing shortcuts and mixed Chinese and English confuse every translator. Ask the sender to rephrase, or check the pinyin of the key words in a second app."
+        ]
+      },
+      {
+        "h2": "How to reply in Chinese on WeChat",
+        "p": [
+          "Reading is half of it. To write back you have three options."
+        ],
+        "ul": [
+          "**WeChat’s own write-and-translate,** 边写边译 (biān xiě biān yì). You type in your language and the translation appears above the text box, in Simplified or Traditional Chinese, English, Japanese or Korean. The phone app has had it for some time; the desktop app added it in its 4.1.10 test version, where you right-click the text box to turn it on ([Guangming Daily, May 2026](https://m.gmw.cn/2026-05/24/content_1304468917.htm)). Not every phone shows it.",
+          "**Tova Keyboard.** Switch to it with the 🌐 key inside WeChat, type in your language and tap **Translate**. The Chinese appears with its pinyin and a **Means:** line that translates it back to you, so you can see it says what you meant. Tap **Replace** and send. A **Polite** switch helps when you write to a host, a driver or a shop.",
+          "**Copy and paste.** Write your reply in a translator, copy the Chinese and paste it into WeChat. It works with any app, but you lose the check that the meaning survived."
+        ]
+      },
+      {
+        "p": [
+          "Tova Keyboard also reads incoming messages. A keyboard cannot see your chats, so copy the message you received and tap **Translate copied**: Tova shows it in your language with the reading, and leaves your draft alone. Set it up in the Tova app under **Settings → Keyboard → Tova Keyboard**; on iPhone, turn on Allow Full Access so it can reach the translation server. Five translations a day are free, unlimited with Pro. The [Tova Keyboard page](/keyboard/) has the details."
+        ]
+      },
+      {
+        "h3": "Short replies worth knowing",
+        "p": [
+          "Chinese chats run on short replies. These are the ones you will send and see most."
+        ],
+        "table": {
+          "head": [
+            "Chinese",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "你好",
+              "nǐ hǎo",
+              "Hello"
+            ],
+            [
+              "谢谢",
+              "xièxie",
+              "Thank you"
+            ],
+            [
+              "好的",
+              "hǎo de",
+              "OK"
+            ],
+            [
+              "收到",
+              "shōudào",
+              "Got it (seen and understood)"
+            ],
+            [
+              "稍等",
+              "shāo děng",
+              "One moment"
+            ],
+            [
+              "在吗？",
+              "zài ma?",
+              "Are you there? (a common opener)"
+            ],
+            [
+              "我不会说中文",
+              "wǒ bú huì shuō Zhōngwén",
+              "I don’t speak Chinese"
+            ],
+            [
+              "我在用翻译软件",
+              "wǒ zài yòng fānyì ruǎnjiàn",
+              "I’m using a translation app"
+            ],
+            [
+              "可以打字吗？",
+              "kěyǐ dǎzì ma?",
+              "Can you type it instead of a voice message?"
+            ],
+            [
+              "发个定位",
+              "fā gè dìngwèi",
+              "Send me the location"
+            ],
+            [
+              "哈哈",
+              "hāhā",
+              "Ha ha"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Mini-programs and official accounts",
+        "p": [
+          "Much of China’s daily life runs on mini-programs, small apps that open inside WeChat for ordering food, booking tickets or paying for parking, and on official accounts that send menus and notices. These are pages, not messages, so long-press Translate does not reach their buttons. They are run by Tencent’s Weixin side or by third parties rather than by WeChat itself ([WeChat Help Center](https://cs.help.wechat.com/hc/en-us/articles/14419883233807)), and many are only in Chinese.",
+          "For the rest, Tova’s **Screen translate** reads the app on your screen while you use it. On iPhone a small window floats over WeChat and shows the part of the screen under it in your language, line by line; on Android a bubble lays the translation over each line. Start it in Tova under **Settings → Translate any screen**. Five minutes a day are free, unlimited with Pro. For a single page, a screenshot opened in the Camera tab does the same job. The [QR menu guide](/translate/order-food-in-china/) walks through ordering food this way."
+        ]
+      },
+      {
+        "h2": "Before you rely on it",
+        "p": [
+          "WeChat and Tova both need a connection for these features. Tova’s servers can be reached from mainland China without a VPN, and the app itself falls back to on-device translation when there is no signal, but the keyboard and screen translate need to be online. [Translating in China without a VPN](/translate/china-no-vpn/) explains what works there, and the [China travel checklist](/translate/china-travel-checklist/) covers setting up WeChat and payments before you fly."
+        ],
+        "callout": "**Check numbers yourself.** Prices, times, dates, addresses and amounts in a transfer are where a wrong translation costs you. Read the digits in the original message, and ask the other person to confirm anything that matters."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I translate a WeChat message?",
+        "a": "Press and hold the message and tap Translate. The translation appears under the original, in the language your WeChat is set to. To translate every incoming message automatically, go to Me → Settings → General → Translation and switch it on (WeChat 8.0.56 or later)."
+      },
+      {
+        "q": "Why is WeChat translate not working?",
+        "a": "The usual reason is that your WeChat interface is in the same language as the message, so there is nothing to translate: set WeChat to English under Me → Settings → General → Language. Otherwise update WeChat and check your connection. Text inside a picture is not a message: screenshot it and read it with a camera translator."
+      },
+      {
+        "q": "Can WeChat translate voice messages?",
+        "a": "Not directly. Long-press the voice message and choose Convert to Text, then translate the text. WeChat’s voice-to-text handles Mandarin, English and Cantonese, plus a growing list of Chinese dialects. If the clip is noisy or long, ask the sender to type instead: 可以打字吗？(kěyǐ dǎzì ma?)."
+      },
+      {
+        "q": "How do I change WeChat to English?",
+        "a": "Go to Me → Settings → General → Language and choose English. In Chinese the path is 我 → 设置 → 通用 → 多语言. WeChat then translates messages into English too."
+      },
+      {
+        "q": "How do I reply in Chinese on WeChat if I can’t write Chinese?",
+        "a": "Use WeChat’s write-and-translate (边写边译) if your app shows it, or a translation keyboard such as Tova Keyboard: type in your language, tap Translate, check the “Means:” line that translates it back, then tap Replace and send. Copying a translation from another app also works."
+      },
+      {
+        "q": "Can I translate WeChat mini-programs?",
+        "a": "WeChat’s Translate works on messages, not on mini-program pages. Use a screen translator such as Tova’s Screen translate, which shows the app on your screen in your language while you use it, or take a screenshot and open it in a camera translator."
+      }
+    ],
+    "toolCta": {
+      "href": "/tools/pinyin-converter/",
+      "title": "Free pinyin converter",
+      "text": "Paste a WeChat message, a contact’s name or a shop address and read it back with Hanyu Pinyin above each character. Runs in your browser; your text is sent only if you press Translate."
+    },
+    "images": [
+      {
+        "plate": "keyboard",
+        "after": 11
+      },
+      {
+        "plate": "screen_ios",
+        "after": 13
+      }
+    ],
+    "related": [
+      "china-travel-checklist",
+      "order-food-in-china",
+      "china-no-vpn",
+      "best-translator-app-for-china",
+      "tova-vs-google-translate-china"
+    ]
+  },
+  {
+    "slug": "bargaining-in-china",
+    "publishOn": "2027-06-06",
+    "title": "How to Bargain in China: Phrases, Numbers and Hand Signs",
+    "metaDesc": "Where you can bargain in China and where you can’t, how much to offer, Chinese numbers with pinyin, the one-hand number signs, and the phrases for haggling.",
+    "keywords": "how to bargain in China, do you bargain in China, Chinese number hand signs, how to say too expensive in Chinese, Chinese numbers for shopping, haggling in China, bargaining phrases Chinese, how much in Chinese, Cantonese numbers",
+    "breadcrumb": "Bargaining in China",
+    "h1": "How to bargain in China",
+    "lede": "In China you bargain at markets and street stalls, not in shops with price tags, supermarkets or restaurants. Here is where haggling is normal, how far prices usually come down, the Chinese numbers and hand signs you need to follow a price, the phrases for the back-and-forth, and how to pay once you agree.",
+    "query": "how to bargain in China",
+    "updated": "2026-12-25",
+    "type": "howto",
+    "tested": false,
+    "steps": [
+      "Ask the price with 多少钱？ (duōshao qián?) and get the number onto a screen or a piece of paper, so nobody mishears it.",
+      "Offer a lower number, typed on your phone’s calculator or shown with your fingers, and use 太贵了 (tài guì le, too expensive) and 便宜一点吧 (piányi yìdiǎn ba, a bit cheaper) as you go.",
+      "When you agree, pay by scanning the stall’s QR code with Alipay or WeChat Pay, or in cash."
+    ],
+    "sections": [
+      {
+        "h2": "Do you bargain in China?",
+        "p": [
+          "Yes, at markets, street stalls and small independent shops. No, in malls, chain stores, supermarkets and restaurants. A Shenzhen city guide puts it in two lines: street vendors, family-owned stores and small businesses can be bargained with; large malls and corporate chains cannot, and you never bargain over food at a restaurant ([Eye Shenzhen](https://www.eyeshenzhen.com/content/2016-07/16/content_13610836.htm)). A guide from NYU Shanghai adds that prices are set at Western retail stores and some clothing boutiques, and that you aren’t really supposed to haggle much over fruit ([NYU Shanghai, 2013](https://shanghai.nyu.edu/node/780)).",
+          "Where bargaining is the norm, the first price is an opening offer, not the price. Beijing’s official English site says of Silk Street, the city’s best-known market for visitors, that bargaining is essential and that opening prices can be anywhere from 2 to 20 times what the stallholder will accept ([Beijing municipal government, 2020](https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html)). The Hong Kong Tourism Board says the same of the Ladies’ Market: don’t accept the seller’s first offer ([Discover Hong Kong](https://www.discoverhongkong.com/eng/explore/shopping/iconic-street-market.html))."
+        ]
+      },
+      {
+        "h2": "Where to bargain and where not to",
+        "table": {
+          "head": [
+            "Place",
+            "Bargain?",
+            "What to expect"
+          ],
+          "rows": [
+            [
+              "Tourist markets (Silk Street in Beijing, the Ladies’ Market and Temple Street in Hong Kong)",
+              "Yes, expected",
+              "High opening prices; compare a few stalls first"
+            ],
+            [
+              "Souvenir streets and street stalls",
+              "Yes",
+              "Smaller amounts, same rules"
+            ],
+            [
+              "Small independent shops, clothes and jade sellers",
+              "Usually",
+              "Ask politely; a no is a no"
+            ],
+            [
+              "Wholesale markets (Yiwu, Guangzhou)",
+              "Yes",
+              "Prices are negotiated, often written down"
+            ],
+            [
+              "Fruit and vegetable stalls",
+              "Not really",
+              "Haggling much over fruit isn’t expected"
+            ],
+            [
+              "Malls, chain stores, supermarkets",
+              "No",
+              "Fixed prices on tags; look for sale signs instead"
+            ],
+            [
+              "Restaurants and food stalls",
+              "No",
+              "Pay what the menu says"
+            ]
+          ]
+        },
+        "p": [
+          "Hong Kong’s tourism board describes Temple Street Night Market as a place to compare prices at several stalls and haggle, and Apliu Street in Sham Shui Po as another place to take your time haggling; for fixed prices it points to the Golden Computer Arcade nearby ([Discover Hong Kong](https://www.discoverhongkong.com/eng/explore/shopping/iconic-street-market.html)).",
+          "Wholesale markets work differently. Sellers quote by the piece and expect you to buy many, so the conversation is about quantity as much as price. A 2023 report from Yiwu, the huge small-goods market in Zhejiang, describes a seller writing her lowest prices in marker on the floor next to the goods while a buyer negotiated ([The World of Chinese](https://theworldofchinese.com/2023/07/welcome-to-chinas-most-international-small-town)). If you are buying for a business, the [Canton Fair guide](/translate/canton-fair/) covers trade fairs and talking to suppliers."
+        ]
+      },
+      {
+        "h2": "How much to offer",
+        "p": [
+          "There is no fixed rule, and the sources disagree, because the right number depends on the market and on how inflated the first price was. Three data points:"
+        ],
+        "ul": [
+          "**Hong Kong’s Ladies’ Market:** the tourism board says skilful haggling can get items 20 to 30 per cent off the original price ([Discover Hong Kong](https://www.discoverhongkong.com/eng/explore/shopping/iconic-street-market.html)).",
+          "**Shanghai markets:** NYU Shanghai’s student guide suggests opening at about half the asking price and aiming to pay no more than 75 per cent of it ([NYU Shanghai, 2013](https://shanghai.nyu.edu/node/780)).",
+          "**Beijing’s Silk Street:** the city government warns that opening prices can be 2 to 20 times the real one, so a first offer far below the asking price is normal there ([Beijing municipal government, 2020](https://english.beijing.gov.cn/livinginbeijing/DiningShopping/202006/t20200616_1925709.html))."
+        ]
+      },
+      {
+        "p": [
+          "Some habits help everywhere:"
+        ],
+        "ul": [
+          "**Look at two or three stalls before you start.** The Hong Kong Tourism Board gives the same advice for Temple Street. Similar goods often sit at several stalls in the same lane.",
+          "**Decide your top price before you ask.** It keeps the haggling short and stops you being talked up.",
+          "**Keep it friendly.** NYU Shanghai’s guide suggests treating it as a conversation: smile, make a joke, ask how business is going, and try some Chinese, since sellers tend to be nicer to people who make the effort.",
+          "**Only bargain if you mean to buy.** Once the seller agrees to your number, buy it.",
+          "**Check what the price covers.** Ask whether it is for one piece or for the set: 一个还是一套？ (yí gè háishi yí tào?, one or the whole set?).",
+          "**Walking away is a real answer.** If you can’t agree, say thank you and leave. Sometimes the seller calls you back with a lower price, sometimes not."
+        ]
+      },
+      {
+        "h2": "Chinese numbers for shopping",
+        "p": [
+          "You need numbers to follow a price, even if you show your own offer on a screen. These are the Mandarin readings in Hanyu Pinyin ([The Open University, Beginners’ Chinese](https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-6)). The tone marks matter: 四 sì (four) and 十 shí (ten) are easy to mix up, which is one reason people use hand signs as well ([That’s Shenzhen, 2017](https://www.thatsmags.com/shenzhen/post/17604/if-you-didn-t-already-know-china-uses-hand-signs-to-express-numbers))."
+        ],
+        "table": {
+          "head": [
+            "Number",
+            "Characters",
+            "Pinyin"
+          ],
+          "hanCols": [
+            1
+          ],
+          "romCols": [
+            2
+          ],
+          "rows": [
+            [
+              "0",
+              "零",
+              "líng"
+            ],
+            [
+              "1",
+              "一",
+              "yī"
+            ],
+            [
+              "2",
+              "二 / 两",
+              "èr / liǎng (liǎng before a measure word: 两块 liǎng kuài, ¥2)"
+            ],
+            [
+              "3",
+              "三",
+              "sān"
+            ],
+            [
+              "4",
+              "四",
+              "sì"
+            ],
+            [
+              "5",
+              "五",
+              "wǔ"
+            ],
+            [
+              "6",
+              "六",
+              "liù"
+            ],
+            [
+              "7",
+              "七",
+              "qī"
+            ],
+            [
+              "8",
+              "八",
+              "bā"
+            ],
+            [
+              "9",
+              "九",
+              "jiǔ"
+            ],
+            [
+              "10",
+              "十",
+              "shí"
+            ],
+            [
+              "15",
+              "十五",
+              "shíwǔ"
+            ],
+            [
+              "20",
+              "二十",
+              "èrshí"
+            ],
+            [
+              "38",
+              "三十八",
+              "sānshíbā"
+            ],
+            [
+              "100",
+              "一百",
+              "yìbǎi"
+            ],
+            [
+              "105",
+              "一百零五",
+              "yìbǎi líng wǔ"
+            ],
+            [
+              "150",
+              "一百五（十）",
+              "yìbǎi wǔ(shí)"
+            ],
+            [
+              "200",
+              "两百",
+              "liǎngbǎi"
+            ],
+            [
+              "1,000",
+              "一千",
+              "yìqiān"
+            ],
+            [
+              "10,000",
+              "一万",
+              "yíwàn"
+            ],
+            [
+              "15,000",
+              "一万五",
+              "yíwàn wǔ"
+            ]
+          ]
+        }
+      },
+      {
+        "p": [
+          "Two things catch visitors out. First, Chinese counts in ten-thousands: 10,000 is 一万 (yíwàn), so 20,000 is 两万, not “twenty thousand”. Second, a missing last unit is understood: 一百五 (yìbǎi wǔ) is 150, while 105 needs a 零 (líng) in the middle, 一百零五. If a number with 百 or 万 comes up, ask for it on a screen."
+        ]
+      },
+      {
+        "h3": "How prices are said: 块, 元 and 毛",
+        "p": [
+          "The currency is the yuan. On price tags and receipts it is written 元 (yuán) or ¥, but in speech people say 块 (kuài) for a yuan and 毛 (máo) for a tenth of a yuan ([MIT, Learning Chinese, via LibreTexts](https://human.libretexts.org/Under_Construction/Learning_Chinese_-_A_Foundation_Course_in_Mandarin_I_()/07%3A_Unit_3/7.09%3A_Money)). 钱 (qián) means money and often comes at the end: 两块钱 (liǎng kuài qián), two yuan. The question is 多少钱？ (duōshao qián?), how much money?",
+          "At a market stall you will mostly hear whole numbers of 块; the unit is often dropped altogether, so a seller may just say 三十五 (sānshíwǔ), thirty-five."
+        ],
+        "table": {
+          "head": [
+            "You see",
+            "You hear",
+            "Pinyin",
+            "Amount"
+          ],
+          "hanCols": [
+            1
+          ],
+          "romCols": [
+            2
+          ],
+          "rows": [
+            [
+              "¥5 / 5元",
+              "五块",
+              "wǔ kuài",
+              "5 yuan"
+            ],
+            [
+              "¥25",
+              "二十五块",
+              "èrshíwǔ kuài",
+              "25 yuan"
+            ],
+            [
+              "¥2.50",
+              "两块五",
+              "liǎng kuài wǔ",
+              "2.50 yuan"
+            ],
+            [
+              "¥3.50",
+              "三块五毛",
+              "sān kuài wǔ máo",
+              "3.50 yuan"
+            ],
+            [
+              "¥0.50",
+              "五毛",
+              "wǔ máo",
+              "0.50 yuan"
+            ],
+            [
+              "¥120",
+              "一百二",
+              "yìbǎi èr",
+              "120 yuan"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Chinese number hand signs",
+        "p": [
+          "Chinese has a one-hand counting system from one to ten. One to five look like Western counting; six to ten are different, and they are the ones you will see when a seller holds up a hand ([The Open University](https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-6); [That’s Shenzhen](https://www.thatsmags.com/shenzhen/post/17604/if-you-didn-t-already-know-china-uses-hand-signs-to-express-numbers))."
+        ],
+        "table": {
+          "head": [
+            "Number",
+            "Sign"
+          ],
+          "rows": [
+            [
+              "1",
+              "Index finger up"
+            ],
+            [
+              "2",
+              "Index and middle fingers up"
+            ],
+            [
+              "3",
+              "Index, middle and ring fingers up; thumb and little finger folded"
+            ],
+            [
+              "4",
+              "All four fingers up, thumb folded"
+            ],
+            [
+              "5",
+              "Whole hand open"
+            ],
+            [
+              "6",
+              "Thumb and little finger out, the three middle fingers folded"
+            ],
+            [
+              "7",
+              "Fingertips pinched together, either all five or just the thumb, index and middle finger"
+            ],
+            [
+              "8",
+              "Thumb and index finger out in an L shape, the rest folded"
+            ],
+            [
+              "9",
+              "Index finger bent into a hook (The Open University draws it as a C shape with index finger and thumb)"
+            ],
+            [
+              "10",
+              "A fist, or the index and middle fingers crossed; with two hands, both index fingers crossed like 十"
+            ]
+          ]
+        },
+        "callout": "**The signs for 7, 8 and 10 vary by region.** That’s Shenzhen notes that people from Guangdong and Hong Kong may read the pinched 7 as 8, and that the L-shaped 8 can be read as 7 in Taiwan, Guangdong, Hong Kong, Malaysia and Singapore; a fist can also mean zero. Use the signs to follow a price, then confirm the final number in writing."
+      },
+      {
+        "h2": "Phrases for haggling",
+        "p": [
+          "Say these, or show them on your screen. If the seller types a number on a calculator or a phone, answer the same way. 太贵了 (tài guì le) is the one you will use most ([Eye Shenzhen](https://www.eyeshenzhen.com/content/2016-07/16/content_13610836.htm))."
+        ],
+        "table": {
+          "head": [
+            "Say this",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "多少钱？",
+              "duōshao qián?",
+              "How much is it?"
+            ],
+            [
+              "这个多少钱？",
+              "zhège duōshao qián?",
+              "How much is this one?"
+            ],
+            [
+              "太贵了",
+              "tài guì le",
+              "That’s too expensive"
+            ],
+            [
+              "便宜一点吧",
+              "piányi yìdiǎn ba",
+              "A bit cheaper, please"
+            ],
+            [
+              "能便宜点吗？",
+              "néng piányi diǎn ma?",
+              "Can you make it cheaper?"
+            ],
+            [
+              "最低多少钱？",
+              "zuì dī duōshao qián?",
+              "What’s your lowest price?"
+            ],
+            [
+              "能打折吗？",
+              "néng dǎzhé ma?",
+              "Can you give me a discount?"
+            ],
+            [
+              "三十块，可以吗？",
+              "sānshí kuài, kěyǐ ma?",
+              "Thirty yuan, OK?"
+            ],
+            [
+              "两个多少钱？",
+              "liǎng gè duōshao qián?",
+              "How much for two?"
+            ],
+            [
+              "我买两个，便宜点吧",
+              "wǒ mǎi liǎng gè, piányi diǎn ba",
+              "I’ll take two, so make it cheaper"
+            ],
+            [
+              "我再看看",
+              "wǒ zài kànkan",
+              "I’ll keep looking"
+            ],
+            [
+              "我去别家看看",
+              "wǒ qù bié jiā kànkan",
+              "I’ll look at other stalls"
+            ],
+            [
+              "好，就这个价",
+              "hǎo, jiù zhège jià",
+              "OK, deal at that price"
+            ],
+            [
+              "一共多少钱？",
+              "yígòng duōshao qián?",
+              "How much altogether?"
+            ]
+          ]
+        }
+      },
+      {
+        "h3": "What the seller may say back",
+        "table": {
+          "head": [
+            "You hear",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "你给多少？",
+              "nǐ gěi duōshao?",
+              "How much will you pay?"
+            ],
+            [
+              "已经很便宜了",
+              "yǐjīng hěn piányi le",
+              "It’s already cheap"
+            ],
+            [
+              "最低了",
+              "zuì dī le",
+              "That’s the lowest"
+            ],
+            [
+              "不卖",
+              "bú mài",
+              "I won’t sell at that price"
+            ],
+            [
+              "一口价",
+              "yìkǒujià",
+              "One price, no haggling"
+            ],
+            [
+              "好吧，给你",
+              "hǎo ba, gěi nǐ",
+              "Fine, it’s yours"
+            ],
+            [
+              "扫这里",
+              "sǎo zhèlǐ",
+              "Scan here (to pay)"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Paying: Alipay, WeChat Pay or cash",
+        "p": [
+          "Most stalls in mainland China take payment by QR code. China’s central bank sums up the system as “bank cards for large value payment, QR codes for small value payment, and no refusal to accept cash” ([People’s Bank of China briefing, March 2024](https://www.pbc.gov.cn/en/3688241/3688663/3688666/2025080817504215799/index.html)). The stall usually has a printed code: open Alipay or WeChat, tap Scan, enter the agreed amount, and show the seller the payment screen. Agree the price first; the amount you type is what you pay.",
+          "Visitors can link foreign cards, including Visa and Mastercard, to both Alipay and WeChat Pay ([gov.cn, April 2024](https://english.www.gov.cn/news/202404/11/content_WS6617c858c6d0868f4e8e5f4d.html)). Set them up at home, where the verification text reaches your usual number; the [China travel checklist](/translate/china-travel-checklist/) walks through it.",
+          "Carry some cash in small notes as well. The same central-bank briefing says merchants who refuse cash face penalties, and that banks should keep a supply of small change for customers. Cash is also handy for haggling: handing over the exact amount ends the conversation cleanly."
+        ],
+        "table": {
+          "head": [
+            "Say this",
+            "Pinyin",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "可以用支付宝吗？",
+              "kěyǐ yòng Zhīfùbǎo ma?",
+              "Can I pay with Alipay?"
+            ],
+            [
+              "可以用微信付吗？",
+              "kěyǐ yòng Wēixìn fù ma?",
+              "Can I pay with WeChat?"
+            ],
+            [
+              "可以付现金吗？",
+              "kěyǐ fù xiànjīn ma?",
+              "Can I pay cash?"
+            ],
+            [
+              "我扫你",
+              "wǒ sǎo nǐ",
+              "I’ll scan your code"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Using your phone at the market",
+        "p": [
+          "You don’t need much Chinese to bargain, but a phone fills the gaps. Your phone’s own calculator is the simplest tool: type your offer and turn the screen round.",
+          "In Tova, the **Speak** tab handles the talking. Say “Can you do two for fifty?” in English and the Chinese comes up on screen with pinyin above each character; tap **Listen** to have the phone say it, or read the pinyin and try it yourself. The seller can answer into the same screen in Chinese, and you read it in English.",
+          "The **Camera** tab reads what is written: a price list on a stall, a label on a box, a sign that says 一口价 or 不讲价 (bù jiǎngjià, no bargaining). Point the camera at it and the English appears with the pinyin above every character, so you can also say the name of what you want. If the signal is weak, Tova translates on the phone instead; [translating in China without a VPN](/translate/china-no-vpn/) explains what to set up before you go."
+        ]
+      },
+      {
+        "h2": "Cantonese numbers for Guangzhou and Hong Kong",
+        "p": [
+          "In Guangzhou, Hong Kong and Macau the everyday language is Cantonese, and its numbers sound different from Mandarin. Prices in Hong Kong are in Hong Kong dollars. A dollar is 蚊 (man1) and ten cents is 毫 (hou4); you put them after the number ([Education University of Hong Kong, Cantonese Survival Package](https://www.eduhk.hk/cle/resources/cep/cantonese-survival-package/unit5.html)). The readings below are in Jyutping, with the tone number after each syllable; the [Cantonese and Jyutping guide](/translate/cantonese-jyutping/) explains the tones."
+        ],
+        "table": {
+          "head": [
+            "Characters",
+            "Jyutping",
+            "Meaning"
+          ],
+          "hanCols": [
+            0
+          ],
+          "romCols": [
+            1
+          ],
+          "rows": [
+            [
+              "一 二 三 四 五",
+              "jat1 ji6 saam1 sei3 ng5",
+              "1 2 3 4 5"
+            ],
+            [
+              "六 七 八 九 十",
+              "luk6 cat1 baat3 gau2 sap6",
+              "6 7 8 9 10"
+            ],
+            [
+              "兩",
+              "loeng5",
+              "two (before a measure word)"
+            ],
+            [
+              "一百 / 一千 / 一萬",
+              "jat1 baak3 / jat1 cin1 / jat1 maan6",
+              "100 / 1,000 / 10,000"
+            ],
+            [
+              "十蚊",
+              "sap6 man1",
+              "ten dollars"
+            ],
+            [
+              "五毫",
+              "ng5 hou4",
+              "fifty cents"
+            ],
+            [
+              "幾多錢？",
+              "gei2 do1 cin2?",
+              "How much is it?"
+            ],
+            [
+              "太貴喇",
+              "taai3 gwai3 laa3",
+              "Too expensive"
+            ],
+            [
+              "平啲啦",
+              "peng4 di1 laa1",
+              "Cheaper, please"
+            ],
+            [
+              "唔要喇，唔該",
+              "m4 jiu3 laa3, m4 goi1",
+              "I don’t want it, thanks"
+            ]
+          ]
+        }
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do you bargain in China?",
+        "a": "Yes at markets, street stalls and small independent shops, where the first price is an opening offer. No in malls, chain stores, supermarkets and restaurants, where prices are fixed."
+      },
+      {
+        "q": "How much should I offer when bargaining in China?",
+        "a": "It depends on the market. Hong Kong’s tourism board says haggling at the Ladies’ Market can get 20 to 30 per cent off; a NYU Shanghai guide suggests opening at about half and paying no more than 75 per cent; Beijing’s government warns that Silk Street opening prices can be 2 to 20 times the real price. Compare a few stalls first and decide your top price before you start."
+      },
+      {
+        "q": "How do you say “too expensive” in Chinese?",
+        "a": "太贵了 (tài guì le). To ask for a lower price, add 便宜一点吧 (piányi yìdiǎn ba), a bit cheaper, please. In Cantonese it is 太貴喇 (taai3 gwai3 laa3) and 平啲啦 (peng4 di1 laa1)."
+      },
+      {
+        "q": "What are the Chinese number hand signs for 6 to 10?",
+        "a": "Six is the thumb and little finger out; seven is the fingertips pinched together; eight is the thumb and index finger in an L; nine is the index finger bent into a hook; ten is a fist or crossed fingers. Seven, eight and ten vary by region, so confirm the final number in writing."
+      },
+      {
+        "q": "How do you say “how much” in Chinese?",
+        "a": "多少钱？ (duōshao qián?). Point at the item, or say 这个多少钱？ (zhège duōshao qián?), how much is this one? In Cantonese: 幾多錢？ (gei2 do1 cin2?)."
+      },
+      {
+        "q": "Can I pay a market stall with a foreign card?",
+        "a": "Usually not directly, but you can link a Visa or Mastercard to Alipay or WeChat Pay and scan the stall’s QR code. Carry some cash too: China’s central bank says merchants may not refuse it."
+      },
+      {
+        "q": "Can Tova help me bargain?",
+        "a": "It helps with the language. The Speak tab turns what you say into Chinese with pinyin and can read it aloud, and the camera reads price lists and labels. For the numbers themselves, your phone’s calculator is the quickest way to show an offer."
+      }
+    ],
+    "toolCta": {
+      "href": "/tools/pinyin-converter/",
+      "title": "Free pinyin converter",
+      "text": "Paste any Chinese text, such as a phrase to practise or a price list, and read it back with Hanyu Pinyin above each character. Runs in your browser; your text is sent only if you press Translate."
+    },
+    "images": [
+      {
+        "plate": "speak",
+        "after": 11
+      },
+      {
+        "plate": "cantonese",
+        "after": 12
+      }
+    ],
+    "related": [
+      "order-food-in-china",
+      "china-travel-checklist",
+      "cantonese-jyutping",
+      "china-no-vpn",
+      "chinese-signs"
+    ]
   }
 ]
