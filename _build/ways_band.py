@@ -462,6 +462,10 @@ for lang in T:
     assert len(kb.findall(s)) == 1, (lang, "hero rail keyboard image")
     kimg = f"/media/app/keyboard-{IMG[lang]}.webp" if lang in IMG else "/media/app/keyboard.webp"
     s = kb.sub(lambda m: f'<img class="rail-phone rail-kb" src="{kimg}"{m.group(1)} alt="{T[lang]["alt"]}">', s)
+    # the Listen card in the hero rail: localized real render where one exists
+    LS = {"zh-cn", "zh-tw", "ja", "ko", "es", "fr", "de", "pt", "it", "th"}
+    limg = f"/media/app/listen-{lang}.webp" if lang in LS else "/media/app/listen.webp"
+    s = re.sub(r'(<img class="rail-phone rail-ls" src=")[^"]*"', lambda m: m.group(1) + limg + '"', s)
     # JSON-LD featureList (English in every page)
     want = FEAT + ([FEAT_LOCK] if LOCK else [])
     for f in FEAT + [FEAT_LOCK]:

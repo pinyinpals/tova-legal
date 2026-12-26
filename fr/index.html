@@ -1051,7 +1051,7 @@
   .hero-get .reassurance { flex-direction: column; gap: 6px; margin-top: 14px; }
   .hero .wrap { max-width: 1240px; }
   .wrap.rail-wrap { padding-top: 28px; }
-  .rail { display: grid; grid-template-columns: repeat(6, minmax(0, 196px)); justify-content: space-between; gap: 18px; }
+  .rail { display: grid; grid-template-columns: repeat(7, minmax(0, 176px)); justify-content: space-between; gap: 16px; }
   .rail-card { display: flex; flex-direction: column; min-width: 0; }
   .rail-t { display: flex; align-items: flex-end; min-height: 2.4em; margin: 0 0 10px; font-size: 16px; font-weight: 800;
     line-height: 1.2; letter-spacing: -0.01em; color: #fff; }
@@ -1060,6 +1060,7 @@
   .rail-dev img.rail-phone { width: 100%; border-radius: 22px; border: 5px solid #0B2536; background: #fff; }
   .rail-dev img.rail-watch { width: 86%; border-radius: 34px; border: 5px solid #23272E; background: #000; }
   .rail-b { margin: 12px 0 0; font-size: 13.5px; line-height: 1.45; color: #fff; }
+  :lang(ja) .rail-t { word-break: auto-phrase; }
   @media (max-width: 1100px) {
     .rail { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 32px;
       margin: 0 -32px; padding: 0 32px 18px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -1267,6 +1268,11 @@
         <h2 class="rail-t" data-t="shot1_strong">Lire le menu</h2>
         <div class="rail-dev"><img class="rail-phone" src="/media/app/menu-scan.webp" width="280" height="607" fetchpriority="high" decoding="async" alt="Écran caméra de Tova lisant un menu chinois — 宫保鸡丁, 小笼包 et 麻婆豆腐 — avec le pinyin au-dessus des caractères et le nom du plat en anglais en dessous" data-ta="shot1_alt"></div>
         <p class="rail-b" data-t="shot1_body">Visez le menu : pinyin et anglais s’affichent pour chaque plat.</p>
+      </div>
+      <div class="rail-card">
+        <h2 class="rail-t" data-t="hr_ls_t">La traduction dans vos écouteurs</h2>
+        <div class="rail-dev"><img class="rail-phone rail-ls" src="/media/app/listen-fr.webp" width="280" height="607" decoding="async" alt="Le mode écoute de Tova en pleine conversation : en haut ce que dit l’autre personne, en dessous les traductions, et un bouton pour arrêter" data-ta="hr_ls_alt"></div>
+        <p class="rail-b" data-t="hr_ls_b">Tendez votre téléphone : l’autre parle, vous entendez la traduction dans vos écouteurs.</p>
       </div>
       <div class="rail-card">
         <h2 class="rail-t" data-t="hr_st_t">Traduisez d’autres apps</h2>

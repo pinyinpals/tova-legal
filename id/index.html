@@ -1051,7 +1051,7 @@
   .hero-get .reassurance { flex-direction: column; gap: 6px; margin-top: 14px; }
   .hero .wrap { max-width: 1240px; }
   .wrap.rail-wrap { padding-top: 28px; }
-  .rail { display: grid; grid-template-columns: repeat(6, minmax(0, 196px)); justify-content: space-between; gap: 18px; }
+  .rail { display: grid; grid-template-columns: repeat(7, minmax(0, 176px)); justify-content: space-between; gap: 16px; }
   .rail-card { display: flex; flex-direction: column; min-width: 0; }
   .rail-t { display: flex; align-items: flex-end; min-height: 2.4em; margin: 0 0 10px; font-size: 16px; font-weight: 800;
     line-height: 1.2; letter-spacing: -0.01em; color: #fff; }
@@ -1060,6 +1060,7 @@
   .rail-dev img.rail-phone { width: 100%; border-radius: 22px; border: 5px solid #0B2536; background: #fff; }
   .rail-dev img.rail-watch { width: 86%; border-radius: 34px; border: 5px solid #23272E; background: #000; }
   .rail-b { margin: 12px 0 0; font-size: 13.5px; line-height: 1.45; color: #fff; }
+  :lang(ja) .rail-t { word-break: auto-phrase; }
   @media (max-width: 1100px) {
     .rail { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 32px;
       margin: 0 -32px; padding: 0 32px 18px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
@@ -1267,6 +1268,11 @@
         <h2 class="rail-t" data-t="shot1_strong">Baca menunya</h2>
         <div class="rail-dev"><img class="rail-phone" src="/media/app/menu-scan.webp" width="280" height="607" fetchpriority="high" decoding="async" alt="Layar kamera Tova membaca menu Mandarin — 宫保鸡丁, 小笼包, dan 麻婆豆腐 — dengan pinyin di atas karakter dan nama hidangan bahasa Inggris di bawahnya" data-ta="shot1_alt"></div>
         <p class="rail-b" data-t="shot1_body">Arahkan ke menu — lihat pinyin dan bahasa Inggris untuk tiap hidangan.</p>
+      </div>
+      <div class="rail-card">
+        <h2 class="rail-t" data-t="hr_ls_t">Dengar terjemahan di earbud</h2>
+        <div class="rail-dev"><img class="rail-phone rail-ls" src="/media/app/listen.webp" width="280" height="607" decoding="async" alt="Mode Listen Tova saat percakapan: di atas ucapan lawan bicara, di bawahnya terjemahan, dan tombol berhenti" data-ta="hr_ls_alt"></div>
+        <p class="rail-b" data-t="hr_ls_b">Berikan ponsel Anda: lawan bicara berbicara, Anda mendengar terjemahannya di earbud.</p>
       </div>
       <div class="rail-card">
         <h2 class="rail-t" data-t="hr_st_t">Terjemahkan aplikasi lain</h2>
