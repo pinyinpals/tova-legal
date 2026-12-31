@@ -4,7 +4,7 @@ Input, from a `_build/due.py` line of KIND `page`: SLUG (column 3), TITLE (colum
 UTC). The queue entry is in `_build/queue_pages.json`. The page waits, fully built, on BRANCH (based on main), with its
 generator `_build/<something>_page.py` and a note `_build/page-notes/SLUG.md` that says which live pages get a link to it
 today and which URLs to ping. Only merge, link and publish as the note says. Do not edit the page's wording or data.
-One new page per release, on purpose (the owner paces new pages to avoid looking like scaled content).
+At most two new pages per release, on purpose (the owner paces new pages to avoid looking like scaled content): since 30 Dec 2026 an English guide may share a date with a translation. Each recipe keeps only its own pages, so run them one after the other, each on a fresh copy of main.
 If any check fails, do not push, and end your reply with "NOT PUBLISHED:" and the reason.
 
 1. `git fetch origin` and `git checkout -B publish origin/main`.

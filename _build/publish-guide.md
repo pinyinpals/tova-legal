@@ -3,7 +3,7 @@
 The routine prompt gives: SLUG (guide slug), TITLE and DATE (YYYY-MM-DD), and optionally FACTCHECK (facts to confirm first).
 The guide is already on main in `translate/_guides.json` with `"publishOn": DATE`; `translate/build.js` only builds it (page,
 hub card, related links) once that date has arrived (UTC). Only build and publish. Do not edit wording or data.
-One new page per release, on purpose (the owner paces new pages to avoid looking like scaled content).
+At most two new pages per release, on purpose (the owner paces new pages to avoid looking like scaled content): since 30 Dec 2026 an English guide may share a date with a translation. Each recipe keeps only its own pages, so run them one after the other, each on a fresh copy of main.
 If any check fails, do not push, and end your reply with "NOT PUBLISHED:" and the reason.
 
 0. FACTCHECK (only if the prompt gives one): open each official source named in the prompt and compare with what the guide says

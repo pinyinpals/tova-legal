@@ -3,7 +3,7 @@
 The routine prompt gives: SLUG (guide slug), TITLE, LANG (one language folder code, e.g. `ko`) and DATE (YYYY-MM-DD).
 The translation is already on main in `translate/i18n/LANG.json` with `"publishOn": DATE`; `translate/build.js` only
 builds a translation once that date has arrived (UTC). Only build and publish. Do not edit wording or data.
-One new page per release, on purpose (the owner paces new pages to avoid looking like scaled content).
+At most two new pages per release, on purpose (the owner paces new pages to avoid looking like scaled content): since 30 Dec 2026 an English guide may share a date with a translation. Each recipe keeps only its own pages, so run them one after the other, each on a fresh copy of main.
 If any check fails, do not push, and end your reply with "NOT PUBLISHED:" and the reason.
 A failed day is not retried by `due.py` (it only prints today's date), and every later language of the same SLUG then
 fails too (its hreflang points at the missing page). So a failure needs a person: fix the cause, then move the dates.

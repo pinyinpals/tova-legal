@@ -7,7 +7,8 @@ publishing routine (2026-12-01); the dates themselves live in the data:
   _build/queue_pages.json     [{date, slug, title, branch}] -> KIND page:        _build/publish-page.md
      (a new hand-built English page waiting on its own branch, e.g. /screen-translate/ on page/screen-translate;
       the branch's _build/page-notes/<slug>.md says which live pages get a link on publish day)
-Reordering the queue = editing those dates; nothing else needs to change. One item per date.
+Reordering the queue = editing those dates; nothing else needs to change. At most two items per date
+(since 30 Dec 2026: an English guide may share a date with a translation; the routine runs each in turn).
 
     python3 _build/due.py              # today
     python3 _build/due.py 2027-03-02   # any date
