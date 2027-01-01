@@ -435,7 +435,7 @@ def footer(prefix, src):
         f'<li><a href="/press/">{esc(t["press"])}</a></li><li><a href="/privacy/">{esc(t["privacy"])}</a></li>'
         f'<li><a href="/terms/">{esc(t["terms"])}</a></li></ul></div>'
         f'<div><p class="tv-ftr-h">{esc(t["languages"])}</p><div class="tv-ftr-langs">{langs}</div></div>'
-        '</div><div class="tv-ftr-base">© 2026 Tova Translate · '
+        '</div><div class="tv-ftr-base">© 2027 Tova Translate · '
         f'<a href="https://zetstudios.ca/apps/tova/">{esc(t["made"])}</a></div></footer>')
 
 

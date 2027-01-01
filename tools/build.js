@@ -300,7 +300,7 @@ function siteFooter(loc, ui, pathAfterPrefix) {
 <a href="${PLAY}" target="_blank" rel="noopener">Google Play</a></div>
 ${langBar(loc.code, pathAfterPrefix)}
 <div class="portfolio">${esc(ui.footerTagline)}</div>
-<div class="portfolio">&copy; 2026 <a href="https://zetstudios.ca/apps/tova/">ZET Studios</a></div>
+<div class="portfolio">&copy; 2027 <a href="https://zetstudios.ca/apps/tova/">ZET Studios</a></div>
 </footer><!--zet-beacon--><script>(function(){try{var u="https://zet-scan.fly.dev/api/hit",d=JSON.stringify({p:"tovatranslate.app"+location.pathname,r:document.referrer||"",s:new URLSearchParams(location.search).get("src")||""});if(!(navigator.sendBeacon&&navigator.sendBeacon(u,new Blob([d],{type:"text/plain"}))))fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors",headers:{"content-type":"text/plain"}});}catch(e){}})();</script></body></html>`;
 }
 
